@@ -1,0 +1,25 @@
+{
+  "run_id": "13392d57360f",
+  "stage": "ingest",
+  "source": "user_flood_extents",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:33:27.087487+00:00",
+  "duration_s": 0.002,
+  "counts": {
+    "input": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 0,
+    "loaded": 0,
+    "failed": 0
+  },
+  "issues": [],
+  "dead_letter_count": 0,
+  "message": "no user-supplied flood extent files (optional source)",
+  "params": {
+    "files": []
+  },
+  "dead_letters_sample": []
+}

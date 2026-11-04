@@ -1,0 +1,20 @@
+﻿facility_canonical_id,name,facility_type,distance_m,within_extent,access_roads_total,access_roads_exposed,isolated_from_main_network,access_status
+uf:facility:osm:way/589111755,,shelter_unverified,434.19436733,false,19,0,false,estimated
+uf:facility:osm:node/5647931983,,shelter_unverified,513.02679433,false,10,0,false,estimated
+uf:facility:osm:node/5647931985,,shelter_unverified,525.31973251,false,10,0,false,estimated
+uf:facility:osm:way/592199029,,shelter_unverified,534.50960044,false,10,0,false,estimated
+uf:facility:osm:node/5647931984,,shelter_unverified,544.81031588,false,9,0,false,estimated
+uf:facility:osm:node/5647931987,,shelter_unverified,573.60747403,false,10,0,false,estimated
+uf:facility:osm:node/5647931986,,shelter_unverified,575.49886077,false,10,0,false,estimated
+uf:facility:osm:way/328763106,,shelter_unverified,654.38861562,false,5,1,true,estimated
+uf:facility:osm:way/563530588,,shelter_unverified,677.94612217,false,6,1,true,estimated
+uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,678.38616477,false,10,2,false,estimated
+uf:facility:osm:way/563530587,,shelter_unverified,678.45703803,false,6,1,true,estimated
+uf:facility:osm:way/328763107,,shelter_unverified,743.98789328,false,4,1,false,estimated
+uf:facility:osm:node/2538903786,,shelter_unverified,759.5646478,false,8,3,false,estimated
+uf:facility:osm:way/588485519,,shelter_unverified,810.36454348,false,7,0,false,estimated
+uf:facility:osm:way/589065835,,shelter_unverified,1094.76488662,false,3,0,false,estimated
+uf:facility:osm:way/749857053,,shelter_unverified,1300.11160096,false,10,1,false,estimated
+uf:facility:osm:way/628566849,Nau Family Pavilion,shelter_unverified,1569.48474515,false,6,0,false,estimated
+uf:facility:osm:way/398628441,,shelter_unverified,1632.45204478,false,3,1,false,estimated
+uf:facility:osm:way/398628440,,shelter_unverified,1720.40853266,false,4,1,false,estimated

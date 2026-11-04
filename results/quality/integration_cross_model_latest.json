@@ -1,0 +1,44 @@
+{
+  "run_id": "a57758bcc6b3",
+  "stage": "integration",
+  "source": "cross_model",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:55:42.924734+00:00",
+  "duration_s": 70.157,
+  "counts": {
+    "input": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 0,
+    "loaded": 0,
+    "failed": 0,
+    "mongo_flood_events": 3,
+    "reported_location_extents": 3,
+    "event_station_links": 29,
+    "reconciliation_checks": 11,
+    "reconciliation_discrepancies": 0,
+    "latency_s_sync_events": 1.001,
+    "latency_s_temporal_alignment": 3.817,
+    "latency_s_spatial_derivation": 28.244,
+    "latency_s_graph_sync": 19.971,
+    "latency_s_reconciliation": 17.122
+  },
+  "issues": [],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "steps": [
+      "sync_events",
+      "temporal_alignment",
+      "spatial_derivation",
+      "graph_sync",
+      "reconciliation"
+    ],
+    "spatial_tolerance_m": 15000,
+    "temporal_pre_hours": 6,
+    "temporal_post_hours": 24
+  },
+  "dead_letters_sample": []
+}

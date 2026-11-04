@@ -1,0 +1,16 @@
+postgres:
+  pool_min: 1
+  pool_max: 8
+  statement_timeout_ms: 120000
+mongodb:
+  events_collection: storm_events
+  quality_collection: ingest_quality
+  server_selection_timeout_ms: 5000
+influxdb:
+  measurement: water_observation
+  write_batch_size: 5000
+  query_timeout_ms: 60000
+neo4j:
+  batch_size: 1000
+  max_traversal_depth: 5
+  default_result_limit: 200

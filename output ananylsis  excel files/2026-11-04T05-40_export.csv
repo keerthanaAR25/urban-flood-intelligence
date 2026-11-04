@@ -1,0 +1,24 @@
+﻿,canonical_id,extent_type,event_canonical_id,source_ref,confidence,derivation,valid_from,valid_to,in_study_area,area_m2
+0,uf:flood_area:sen1floods11:USA_1010394,sar_derived,,USA_1010394,0.75,Sen1Floods11 USA_1010394 VV M1_tuned_threshold threshold=-17.75 dB,,,false,516401
+1,uf:flood_area:sen1floods11:USA_1039203,sar_derived,,USA_1039203,0.75,Sen1Floods11 USA_1039203 VV M1_tuned_threshold threshold=-17.75 dB,,,false,563180
+2,uf:flood_area:sen1floods11:USA_1049586,sar_derived,,USA_1049586,0.75,Sen1Floods11 USA_1049586 VV M1_tuned_threshold threshold=-17.75 dB,,,false,294449
+3,uf:flood_area:sen1floods11:USA_1068362,sar_derived,,USA_1068362,0.75,Sen1Floods11 USA_1068362 VV M1_tuned_threshold threshold=-17.75 dB,,,false,1764977
+4,uf:flood_area:sen1floods11:USA_1082482,sar_derived,,USA_1082482,0.75,Sen1Floods11 USA_1082482 VV M1_tuned_threshold threshold=-17.75 dB,,,false,287844
+5,uf:flood_area:sen1floods11:USA_11422,sar_derived,,USA_11422,0.75,Sen1Floods11 USA_11422 VV M1_tuned_threshold threshold=-17.75 dB,,,false,2597656
+6,uf:flood_area:sen1floods11:USA_114964,sar_derived,,USA_114964,0.75,Sen1Floods11 USA_114964 VV M1_tuned_threshold threshold=-17.75 dB,,,false,367245
+7,uf:flood_area:sen1floods11:USA_115033,sar_derived,,USA_115033,0.75,Sen1Floods11 USA_115033 VV M1_tuned_threshold threshold=-17.75 dB,,,false,391292
+8,uf:flood_area:sen1floods11:USA_170264,sar_derived,,USA_170264,0.75,Sen1Floods11 USA_170264 VV M1_tuned_threshold threshold=-17.75 dB,,,false,2166989
+9,uf:flood_area:sen1floods11:USA_179917,sar_derived,,USA_179917,0.75,Sen1Floods11 USA_179917 VV M1_tuned_threshold threshold=-17.75 dB,,,false,130032
+10,uf:flood_area:sen1floods11:USA_181263,sar_derived,,USA_181263,0.75,Sen1Floods11 USA_181263 VV M1_tuned_threshold threshold=-17.75 dB,,,false,347404
+11,uf:flood_area:sen1floods11:USA_181503,sar_derived,,USA_181503,0.75,Sen1Floods11 USA_181503 VV M1_tuned_threshold threshold=-17.75 dB,,,false,1057613
+12,uf:flood_area:sen1floods11:USA_19225,sar_derived,,USA_19225,0.75,Sen1Floods11 USA_19225 VV M1_tuned_threshold threshold=-17.75 dB,,,false,507997
+13,uf:flood_area:sen1floods11:USA_198411,sar_derived,,USA_198411,0.75,Sen1Floods11 USA_198411 VV M1_tuned_threshold threshold=-17.75 dB,,,false,629653
+14,uf:flood_area:sen1floods11:USA_211406,sar_derived,,USA_211406,0.75,Sen1Floods11 USA_211406 VV M1_tuned_threshold threshold=-17.75 dB,,,false,459924
+15,uf:flood_area:sen1floods11:USA_217598,sar_derived,,USA_217598,0.75,Sen1Floods11 USA_217598 VV M1_tuned_threshold threshold=-17.75 dB,,,false,2692454
+16,uf:flood_area:sen1floods11:USA_224165,sar_derived,,USA_224165,0.75,Sen1Floods11 USA_224165 VV M1_tuned_threshold threshold=-17.75 dB,,,false,72934
+17,uf:flood_area:sen1floods11:USA_225017,sar_derived,,USA_225017,0.75,Sen1Floods11 USA_225017 VV M1_tuned_threshold threshold=-17.75 dB,,,false,1072180
+18,uf:flood_area:sen1floods11:USA_231124,sar_derived,,USA_231124,0.75,Sen1Floods11 USA_231124 VV M1_tuned_threshold threshold=-17.75 dB,,,false,150457
+19,uf:flood_area:sen1floods11:USA_232060,sar_derived,,USA_232060,0.75,Sen1Floods11 USA_232060 VV M1_tuned_threshold threshold=-17.75 dB,,,false,494920
+20,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:storm_event:noaa:1281249,NOAA EVENT_ID 1281249,0.35,1000 m buffer around NOAA reported begin-end segment (not a mapped inundation extent),2025-09-01T00:35:00+05:30,2025-09-01T01:34:00+05:30,true,20742860
+21,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:storm_event:noaa:1266223,NOAA EVENT_ID 1266223,0.35,1000 m buffer around NOAA reported begin-end segment (not a mapped inundation extent),2025-06-05T03:05:00+05:30,2025-06-05T05:45:00+05:30,true,3620567
+22,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,uf:storm_event:noaa:1266362,NOAA EVENT_ID 1266362,0.35,1000 m buffer around NOAA reported begin-end segment (not a mapped inundation extent),2025-06-12T16:02:00+05:30,2025-06-12T18:00:00+05:30,true,3335618

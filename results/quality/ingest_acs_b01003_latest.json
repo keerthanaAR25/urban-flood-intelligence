@@ -1,0 +1,27 @@
+{
+  "run_id": "448f278eed7d",
+  "stage": "ingest",
+  "source": "acs_b01003",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:33:25.602218+00:00",
+  "duration_s": 0.332,
+  "counts": {
+    "input": 1115,
+    "accepted": 1115,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 0,
+    "loaded": 1115,
+    "failed": 0
+  },
+  "issues": [],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "files": [
+      "ACSDT5Y2024.B01003-Data.csv"
+    ]
+  },
+  "dead_letters_sample": []
+}

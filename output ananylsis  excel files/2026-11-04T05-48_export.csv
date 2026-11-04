@@ -1,0 +1,58 @@
+﻿,schemaname,tablename,indexname,indexdef,gist
+0,analytics,accessibility,accessibility_pkey,"CREATE UNIQUE INDEX accessibility_pkey ON analytics.accessibility USING btree (facility_canonical_id, scenario)",false
+1,analytics,event_station_links,event_station_links_pkey,"CREATE UNIQUE INDEX event_station_links_pkey ON analytics.event_station_links USING btree (event_canonical_id, station_canonical_id, peak_parameter)",false
+2,analytics,facility_access_roads,facility_access_roads_pkey,"CREATE UNIQUE INDEX facility_access_roads_pkey ON analytics.facility_access_roads USING btree (facility_canonical_id, road_canonical_id)",false
+3,analytics,facility_exposure,facility_exposure_pkey,"CREATE UNIQUE INDEX facility_exposure_pkey ON analytics.facility_exposure USING btree (facility_canonical_id, flood_canonical_id)",false
+4,analytics,facility_population_area,facility_population_area_pkey,"CREATE UNIQUE INDEX facility_population_area_pkey ON analytics.facility_population_area USING btree (facility_canonical_id, geoid)",false
+5,analytics,impact_scores,impact_scores_pkey,"CREATE UNIQUE INDEX impact_scores_pkey ON analytics.impact_scores USING btree (ranking_run_id, facility_canonical_id)",false
+6,analytics,population_exposure,population_exposure_pkey,"CREATE UNIQUE INDEX population_exposure_pkey ON analytics.population_exposure USING btree (geoid, flood_canonical_id)",false
+7,analytics,ranking_runs,ranking_runs_pkey,CREATE UNIQUE INDEX ranking_runs_pkey ON analytics.ranking_runs USING btree (ranking_run_id),false
+8,analytics,road_exposure,road_exposure_pkey,"CREATE UNIQUE INDEX road_exposure_pkey ON analytics.road_exposure USING btree (road_canonical_id, flood_canonical_id)",false
+9,bench,graph_edges,graph_edges_pkey,"CREATE UNIQUE INDEX graph_edges_pkey ON bench.graph_edges USING btree (src, dst, rel)",false
+10,bench,graph_edges,ix_bench_edges_dst,CREATE INDEX ix_bench_edges_dst ON bench.graph_edges USING btree (dst),false
+11,bench,results,ix_bench_exp,CREATE INDEX ix_bench_exp ON bench.results USING btree (experiment_id),false
+12,bench,results,results_pkey,CREATE UNIQUE INDEX results_pkey ON bench.results USING btree (trial_id),false
+13,bench,storm_event_docs,ix_bench_docs_time,CREATE INDEX ix_bench_docs_time ON bench.storm_event_docs USING btree (((doc ->> 'begin_time_utc'::text))),false
+14,bench,storm_event_docs,ix_bench_docs_type,CREATE INDEX ix_bench_docs_type ON bench.storm_event_docs USING btree (((doc ->> 'event_type'::text))),false
+15,bench,storm_event_docs,storm_event_docs_pkey,CREATE UNIQUE INDEX storm_event_docs_pkey ON bench.storm_event_docs USING btree (doc_id),false
+16,bench,water_observations,water_observations_pkey,"CREATE UNIQUE INDEX water_observations_pkey ON bench.water_observations USING btree (site_id, parameter_code, ts)",false
+17,core,boundaries,boundaries_pkey,CREATE UNIQUE INDEX boundaries_pkey ON core.boundaries USING btree (geoid),false
+18,core,boundaries,ix_bnd_geom,CREATE INDEX ix_bnd_geom ON core.boundaries USING gist (geom),true
+19,core,facilities,facilities_canonical_id_key,CREATE UNIQUE INDEX facilities_canonical_id_key ON core.facilities USING btree (canonical_id),false
+20,core,facilities,facilities_pkey,CREATE UNIQUE INDEX facilities_pkey ON core.facilities USING btree (facility_id),false
+21,core,facilities,facilities_source_system_source_id_key,"CREATE UNIQUE INDEX facilities_source_system_source_id_key ON core.facilities USING btree (source_system, source_id)",false
+22,core,facilities,ix_fac_geog,CREATE INDEX ix_fac_geog ON core.facilities USING gist (((geom)::geography)),true
+23,core,facilities,ix_fac_geom,CREATE INDEX ix_fac_geom ON core.facilities USING gist (geom),true
+24,core,facilities,ix_fac_props,CREATE INDEX ix_fac_props ON core.facilities USING gin (properties),false
+25,core,facilities,ix_fac_type,CREATE INDEX ix_fac_type ON core.facilities USING btree (facility_type),false
+26,core,flood_extents,flood_extents_canonical_id_key,CREATE UNIQUE INDEX flood_extents_canonical_id_key ON core.flood_extents USING btree (canonical_id),false
+27,core,flood_extents,flood_extents_pkey,CREATE UNIQUE INDEX flood_extents_pkey ON core.flood_extents USING btree (flood_area_id),false
+28,core,flood_extents,ix_flood_event,CREATE INDEX ix_flood_event ON core.flood_extents USING btree (event_canonical_id),false
+29,core,flood_extents,ix_flood_geog,CREATE INDEX ix_flood_geog ON core.flood_extents USING gist (((geom)::geography)),true
+30,core,flood_extents,ix_flood_geom,CREATE INDEX ix_flood_geom ON core.flood_extents USING gist (geom),true
+31,core,monitoring_stations,ix_sta_geom,CREATE INDEX ix_sta_geom ON core.monitoring_stations USING gist (geom),true
+32,core,monitoring_stations,monitoring_stations_canonical_id_key,CREATE UNIQUE INDEX monitoring_stations_canonical_id_key ON core.monitoring_stations USING btree (canonical_id),false
+33,core,monitoring_stations,monitoring_stations_pkey,CREATE UNIQUE INDEX monitoring_stations_pkey ON core.monitoring_stations USING btree (site_id),false
+34,core,population_estimates,ix_pop_geoid,CREATE INDEX ix_pop_geoid ON core.population_estimates USING btree (geoid),false
+35,core,population_estimates,population_estimates_pkey,CREATE UNIQUE INDEX population_estimates_pkey ON core.population_estimates USING btree (geo_id),false
+36,core,roads,ix_roads_geog,CREATE INDEX ix_roads_geog ON core.roads USING gist (((geom)::geography)),true
+37,core,roads,ix_roads_geom,CREATE INDEX ix_roads_geom ON core.roads USING gist (geom),true
+38,core,roads,ix_roads_mtfcc,CREATE INDEX ix_roads_mtfcc ON core.roads USING btree (mtfcc),false
+39,core,roads,ix_roads_name_trgm,CREATE INDEX ix_roads_name_trgm ON core.roads USING gin (fullname gin_trgm_ops),false
+40,core,roads,roads_canonical_id_key,CREATE UNIQUE INDEX roads_canonical_id_key ON core.roads USING btree (canonical_id),false
+41,core,roads,roads_linearid_segment_no_key,"CREATE UNIQUE INDEX roads_linearid_segment_no_key ON core.roads USING btree (linearid, segment_no)",false
+42,core,roads,roads_pkey,CREATE UNIQUE INDEX roads_pkey ON core.roads USING btree (road_id),false
+43,integ,canonical_entities,canonical_entities_pkey,CREATE UNIQUE INDEX canonical_entities_pkey ON integ.canonical_entities USING btree (canonical_id),false
+44,integ,canonical_entities,canonical_entities_source_system_source_id_entity_type_key,"CREATE UNIQUE INDEX canonical_entities_source_system_source_id_entity_type_key ON integ.canonical_entities USING btree (source_system, source_id, entity_type)",false
+45,integ,canonical_entities,ix_canon_geom,CREATE INDEX ix_canon_geom ON integ.canonical_entities USING gist (geom),true
+46,integ,canonical_entities,ix_canon_type,CREATE INDEX ix_canon_type ON integ.canonical_entities USING btree (entity_type),false
+47,integ,event_locations,event_locations_pkey,CREATE UNIQUE INDEX event_locations_pkey ON integ.event_locations USING btree (event_canonical_id),false
+48,integ,event_locations,ix_evloc_geom,CREATE INDEX ix_evloc_geom ON integ.event_locations USING gist (begin_geom),true
+49,integ,event_locations,ix_evloc_time,CREATE INDEX ix_evloc_time ON integ.event_locations USING btree (begin_time_utc),false
+50,integ,integration_errors,integration_errors_pkey,CREATE UNIQUE INDEX integration_errors_pkey ON integ.integration_errors USING btree (error_id),false
+51,integ,integration_errors,ix_interr_run,CREATE INDEX ix_interr_run ON integ.integration_errors USING btree (run_id),false
+52,integ,integration_runs,integration_runs_pkey,CREATE UNIQUE INDEX integration_runs_pkey ON integ.integration_runs USING btree (run_id),false
+53,integ,reconciliation,reconciliation_pkey,CREATE UNIQUE INDEX reconciliation_pkey ON integ.reconciliation USING btree (recon_id),false
+54,integ,source_files,source_files_pkey,CREATE UNIQUE INDEX source_files_pkey ON integ.source_files USING btree (source_file_id),false
+55,integ,source_files,source_files_source_rel_path_key,"CREATE UNIQUE INDEX source_files_source_rel_path_key ON integ.source_files USING btree (source, rel_path)",false
+56,integ,sync_status,sync_status_pkey,"CREATE UNIQUE INDEX sync_status_pkey ON integ.sync_status USING btree (source, destination, entity_type)",false

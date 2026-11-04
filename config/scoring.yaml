@@ -1,0 +1,27 @@
+# Baseline weighted multi-factor priority score (PPT objectives O5 and O6).
+# All factors are normalized to [0,1]. Weights are renormalized over the factors that
+# are actually available for a facility; evidence completeness is reported separately.
+version: "baseline-v1"
+weights:
+  flood_exposure: 0.30          # proximity to / containment in flood evidence x evidence confidence
+  environmental_severity: 0.15  # peak observed gauge level percentile during the linked event window
+  access_impact: 0.20           # ESTIMATED share of access roads geometrically exposed (+ network isolation)
+  criticality: 0.15             # facility-type criticality (configured, documented below)
+  population_context: 0.10      # population of the containing population area (NOT population served)
+  graph_dependency: 0.10        # distinct flood areas reaching the facility via graph paths
+required_factors: ["flood_exposure"]
+min_evidence_completeness: 0.5
+exposure_buffer_m: 2000          # facilities beyond this distance from all flood evidence are not ranked
+access_road_radius_m: 150        # roads within this distance of a facility are treated as candidate access roads
+criticality_by_type:
+  hospital: 1.0
+  shelter: 0.7                 # explicit emergency=shelter / social_facility=shelter
+  shelter_unverified: 0.4      # amenity=shelter without shelter_type: purpose unknown (may not be emergency use)
+  clinic: 0.6
+  fire_station: 0.8
+  default: 0.5
+correlation_warning_threshold: 0.8
+sensitivity:
+  perturbation: 0.2              # +/- 20 % one-at-a-time weight perturbation
+  monte_carlo_draws: 200
+  top_k: 10

@@ -1,0 +1,2647 @@
+{
+  "ranking_run_id": "20261015T213853Z-01a27f",
+  "config_version": "baseline-v1",
+  "weights": {
+    "flood_exposure": 0.3,
+    "environmental_severity": 0.15,
+    "access_impact": 0.2,
+    "criticality": 0.15,
+    "population_context": 0.1,
+    "graph_dependency": 0.1
+  },
+  "run_mode": "full",
+  "params": {
+    "required_factors": [
+      "flood_exposure"
+    ],
+    "min_evidence_completeness": 0.5,
+    "exposure_buffer_m": 2000,
+    "access_road_radius_m": 150
+  },
+  "n_candidates": 33,
+  "n_ranked": 33,
+  "n_withheld": 0,
+  "warnings": [],
+  "factor_correlations": [
+    {
+      "a": "flood_exposure",
+      "b": "environmental_severity",
+      "n": 33,
+      "spearman": -0.6374858533175531
+    },
+    {
+      "a": "flood_exposure",
+      "b": "access_impact",
+      "n": 33,
+      "spearman": -0.2951135280928017
+    },
+    {
+      "a": "flood_exposure",
+      "b": "criticality",
+      "n": 33,
+      "spearman": -0.2802482969633761
+    },
+    {
+      "a": "flood_exposure",
+      "b": "population_context",
+      "n": 33,
+      "spearman": 0.5343267597416939
+    },
+    {
+      "a": "flood_exposure",
+      "b": "graph_dependency",
+      "n": 33,
+      "spearman": -0.2400782604849828
+    },
+    {
+      "a": "environmental_severity",
+      "b": "access_impact",
+      "n": 33,
+      "spearman": 0.07896844167383921
+    },
+    {
+      "a": "environmental_severity",
+      "b": "criticality",
+      "n": 33,
+      "spearman": 0.4544891164112699
+    },
+    {
+      "a": "environmental_severity",
+      "b": "population_context",
+      "n": 33,
+      "spearman": -0.5675656778689586
+    },
+    {
+      "a": "environmental_severity",
+      "b": "graph_dependency",
+      "n": 33,
+      "spearman": 0.2959013411369336
+    },
+    {
+      "a": "access_impact",
+      "b": "criticality",
+      "n": 33,
+      "spearman": 0.13697609979571448
+    },
+    {
+      "a": "access_impact",
+      "b": "population_context",
+      "n": 33,
+      "spearman": 0.11175859923639102
+    },
+    {
+      "a": "access_impact",
+      "b": "graph_dependency",
+      "n": 33,
+      "spearman": 0.384029392519125
+    },
+    {
+      "a": "criticality",
+      "b": "population_context",
+      "n": 33,
+      "spearman": -0.16167983505959355
+    },
+    {
+      "a": "criticality",
+      "b": "graph_dependency",
+      "n": 33,
+      "spearman": 0.48952153824477423
+    },
+    {
+      "a": "population_context",
+      "b": "graph_dependency",
+      "n": 33,
+      "spearman": 0.013512690998310616
+    }
+  ],
+  "sensitivity": {
+    "one_at_a_time": [
+      {
+        "factor": "flood_exposure",
+        "change": "-20%",
+        "kendall_tau": 0.928030303030303,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "flood_exposure",
+        "change": "+20%",
+        "kendall_tau": 0.9886363636363636,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "environmental_severity",
+        "change": "-20%",
+        "kendall_tau": 1.0,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "environmental_severity",
+        "change": "+20%",
+        "kendall_tau": 1.0,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "access_impact",
+        "change": "-20%",
+        "kendall_tau": 0.9659090909090909,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "access_impact",
+        "change": "+20%",
+        "kendall_tau": 0.9507575757575758,
+        "top10_overlap": 0.9
+      },
+      {
+        "factor": "criticality",
+        "change": "-20%",
+        "kendall_tau": 0.946969696969697,
+        "top10_overlap": 0.9
+      },
+      {
+        "factor": "criticality",
+        "change": "+20%",
+        "kendall_tau": 0.9659090909090909,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "population_context",
+        "change": "-20%",
+        "kendall_tau": 0.9848484848484849,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "population_context",
+        "change": "+20%",
+        "kendall_tau": 0.9583333333333334,
+        "top10_overlap": 0.9
+      },
+      {
+        "factor": "graph_dependency",
+        "change": "-20%",
+        "kendall_tau": 1.0,
+        "top10_overlap": 1.0
+      },
+      {
+        "factor": "graph_dependency",
+        "change": "+20%",
+        "kendall_tau": 1.0,
+        "top10_overlap": 1.0
+      }
+    ],
+    "monte_carlo": {
+      "draws": 200,
+      "dirichlet_concentration": 50,
+      "mean_kendall_tau": 0.8718560606060606,
+      "min_kendall_tau": 0.6174242424242424
+    },
+    "rank_stability": [
+      {
+        "facility_id": "uf:facility:osm:way/567866262",
+        "baseline_rank": 1,
+        "min_rank": 1,
+        "max_rank": 1,
+        "mean_rank": 1.0
+      },
+      {
+        "facility_id": "uf:facility:osm:way/426628324",
+        "baseline_rank": 2,
+        "min_rank": 2,
+        "max_rank": 6,
+        "mean_rank": 2.145
+      },
+      {
+        "facility_id": "uf:facility:osm:way/328763106",
+        "baseline_rank": 3,
+        "min_rank": 2,
+        "max_rank": 7,
+        "mean_rank": 3.68
+      },
+      {
+        "facility_id": "uf:facility:osm:way/567813747",
+        "baseline_rank": 4,
+        "min_rank": 3,
+        "max_rank": 7,
+        "mean_rank": 4.78
+      },
+      {
+        "facility_id": "uf:facility:osm:way/563530588",
+        "baseline_rank": 5,
+        "min_rank": 3,
+        "max_rank": 8,
+        "mean_rank": 4.695
+      },
+      {
+        "facility_id": "uf:facility:osm:way/563530587",
+        "baseline_rank": 6,
+        "min_rank": 4,
+        "max_rank": 9,
+        "mean_rank": 5.695
+      },
+      {
+        "facility_id": "uf:facility:osm:way/375963174",
+        "baseline_rank": 7,
+        "min_rank": 2,
+        "max_rank": 7,
+        "mean_rank": 6.035
+      },
+      {
+        "facility_id": "uf:facility:osm:way/328763107",
+        "baseline_rank": 8,
+        "min_rank": 8,
+        "max_rank": 12,
+        "mean_rank": 8.785
+      },
+      {
+        "facility_id": "uf:facility:osm:way/567855233",
+        "baseline_rank": 9,
+        "min_rank": 5,
+        "max_rank": 23,
+        "mean_rank": 9.89
+      },
+      {
+        "facility_id": "uf:facility:osm:way/129131939",
+        "baseline_rank": 10,
+        "min_rank": 6,
+        "max_rank": 31,
+        "mean_rank": 14.8
+      },
+      {
+        "facility_id": "uf:facility:osm:node/2538903786",
+        "baseline_rank": 11,
+        "min_rank": 8,
+        "max_rank": 28,
+        "mean_rank": 13.41
+      },
+      {
+        "facility_id": "uf:facility:osm:way/589111755",
+        "baseline_rank": 12,
+        "min_rank": 9,
+        "max_rank": 21,
+        "mean_rank": 11.9
+      },
+      {
+        "facility_id": "uf:facility:osm:node/5647931983",
+        "baseline_rank": 13,
+        "min_rank": 10,
+        "max_rank": 22,
+        "mean_rank": 13.13
+      },
+      {
+        "facility_id": "uf:facility:osm:node/5647931985",
+        "baseline_rank": 14,
+        "min_rank": 11,
+        "max_rank": 23,
+        "mean_rank": 14.19
+      },
+      {
+        "facility_id": "uf:facility:osm:way/592199029",
+        "baseline_rank": 15,
+        "min_rank": 12,
+        "max_rank": 24,
+        "mean_rank": 15.25
+      },
+      {
+        "facility_id": "uf:facility:osm:node/5647931984",
+        "baseline_rank": 16,
+        "min_rank": 13,
+        "max_rank": 25,
+        "mean_rank": 16.28
+      },
+      {
+        "facility_id": "uf:facility:osm:node/5647931987",
+        "baseline_rank": 17,
+        "min_rank": 14,
+        "max_rank": 26,
+        "mean_rank": 17.39
+      },
+      {
+        "facility_id": "uf:facility:osm:node/5647931986",
+        "baseline_rank": 18,
+        "min_rank": 15,
+        "max_rank": 27,
+        "mean_rank": 18.405
+      },
+      {
+        "facility_id": "uf:facility:osm:way/567813753",
+        "baseline_rank": 19,
+        "min_rank": 9,
+        "max_rank": 31,
+        "mean_rank": 18.545
+      },
+      {
+        "facility_id": "uf:facility:osm:way/588485519",
+        "baseline_rank": 20,
+        "min_rank": 16,
+        "max_rank": 28,
+        "mean_rank": 20.605
+      },
+      {
+        "facility_id": "uf:facility:osm:way/544677592",
+        "baseline_rank": 21,
+        "min_rank": 9,
+        "max_rank": 24,
+        "mean_rank": 18.235
+      },
+      {
+        "facility_id": "uf:facility:osm:way/749857053",
+        "baseline_rank": 22,
+        "min_rank": 14,
+        "max_rank": 29,
+        "mean_rank": 21.89
+      },
+      {
+        "facility_id": "uf:facility:osm:way/398628441",
+        "baseline_rank": 23,
+        "min_rank": 11,
+        "max_rank": 30,
+        "mean_rank": 20.495
+      },
+      {
+        "facility_id": "uf:facility:osm:node/2164854065",
+        "baseline_rank": 24,
+        "min_rank": 20,
+        "max_rank": 31,
+        "mean_rank": 25.915
+      },
+      {
+        "facility_id": "uf:facility:osm:way/544677239",
+        "baseline_rank": 25,
+        "min_rank": 18,
+        "max_rank": 28,
+        "mean_rank": 25.51
+      },
+      {
+        "facility_id": "uf:facility:osm:way/544677595",
+        "baseline_rank": 26,
+        "min_rank": 15,
+        "max_rank": 28,
+        "mean_rank": 24.37
+      },
+      {
+        "facility_id": "uf:facility:osm:way/544677594",
+        "baseline_rank": 27,
+        "min_rank": 16,
+        "max_rank": 29,
+        "mean_rank": 25.375
+      },
+      {
+        "facility_id": "uf:facility:osm:way/544677593",
+        "baseline_rank": 28,
+        "min_rank": 17,
+        "max_rank": 30,
+        "mean_rank": 26.455
+      },
+      {
+        "facility_id": "uf:facility:osm:way/398628440",
+        "baseline_rank": 29,
+        "min_rank": 14,
+        "max_rank": 31,
+        "mean_rank": 27.92
+      },
+      {
+        "facility_id": "uf:facility:osm:way/589065835",
+        "baseline_rank": 30,
+        "min_rank": 23,
+        "max_rank": 31,
+        "mean_rank": 29.645
+      },
+      {
+        "facility_id": "uf:facility:osm:way/628566849",
+        "baseline_rank": 31,
+        "min_rank": 19,
+        "max_rank": 31,
+        "mean_rank": 29.58
+      },
+      {
+        "facility_id": "uf:facility:osm:way/1532501246",
+        "baseline_rank": 32,
+        "min_rank": 32,
+        "max_rank": 32,
+        "mean_rank": 32.0
+      },
+      {
+        "facility_id": "uf:facility:osm:way/1093818893",
+        "baseline_rank": 33,
+        "min_rank": 33,
+        "max_rank": 33,
+        "mean_rank": 33.0
+      }
+    ]
+  },
+  "results": [
+    {
+      "facility_id": "uf:facility:osm:way/567866262",
+      "name": "Texas Orthopedic Hospital",
+      "facility_type": "hospital",
+      "score": 0.6767271854047553,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.10401636358575,
+          "weight": 0.3,
+          "contribution": 0.031204909075725002
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 1.0,
+          "weight": 0.2,
+          "contribution": 0.20000000000000004
+        },
+        "criticality": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15000000000000002
+        },
+        "population_context": {
+          "value": 0.4556090846524432,
+          "weight": 0.1,
+          "contribution": 0.04556090846524433
+        },
+        "graph_dependency": {
+          "value": 1.0,
+          "weight": 0.1,
+          "contribution": 0.10000000000000002
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1405.62077951,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 1,
+        "isolated": true,
+        "accessibility_status": "estimated",
+        "population_area_total": 3496,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/567866262",
+          "distinct_flood_areas": 2,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 1,
+      "explanation": "Rank 1 score 0.677. Estimated access-road impact = 1.00 (contributes 0.200); Facility-type criticality (configured) = 1.00 (contributes 0.150); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Distinct flood areas linked in graph = 1.00 (contributes 0.100); Population of containing area (not population served) = 0.46 (contributes 0.046); Flood exposure (proximity x evidence confidence) = 0.10 (contributes 0.031). Evidence: nearest flood evidence 1406 m (reported_location_buffer); 1/4 candidate access roads geometrically exposed; estimated network isolation; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/426628324",
+      "name": "Shriners Hospitals for Children \u2014 Houston",
+      "facility_type": "hospital",
+      "score": 0.6497738508574553,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.014171915094750003,
+          "weight": 0.3,
+          "contribution": 0.004251574528425002
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 1.0,
+          "weight": 0.2,
+          "contribution": 0.20000000000000004
+        },
+        "criticality": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15000000000000002
+        },
+        "population_context": {
+          "value": 0.4556090846524432,
+          "weight": 0.1,
+          "contribution": 0.04556090846524433
+        },
+        "graph_dependency": {
+          "value": 1.0,
+          "weight": 0.1,
+          "contribution": 0.10000000000000002
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1919.01762803,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 1,
+        "isolated": true,
+        "accessibility_status": "estimated",
+        "population_area_total": 3496,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/426628324",
+          "distinct_flood_areas": 2,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 2,
+      "explanation": "Rank 2 score 0.650. Estimated access-road impact = 1.00 (contributes 0.200); Facility-type criticality (configured) = 1.00 (contributes 0.150); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Distinct flood areas linked in graph = 1.00 (contributes 0.100); Population of containing area (not population served) = 0.46 (contributes 0.046); Flood exposure (proximity x evidence confidence) = 0.01 (contributes 0.004). Evidence: nearest flood evidence 1919 m (reported_location_buffer); 1/10 candidate access roads geometrically exposed; estimated network isolation; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/328763106",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.5541900032005251,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.23548199226650002,
+          "weight": 0.3,
+          "contribution": 0.07064459767995002
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 1.0,
+          "weight": 0.2,
+          "contribution": 0.20000000000000004
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.7389309474650149,
+          "weight": 0.1,
+          "contribution": 0.0738930947465015
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 654.38861562,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 5,
+        "access_roads_exposed": 1,
+        "isolated": true,
+        "accessibility_status": "estimated",
+        "population_area_total": 4731,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/328763106",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 3,
+      "explanation": "Rank 3 score 0.554. Estimated access-road impact = 1.00 (contributes 0.200); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 0.74 (contributes 0.074); Flood exposure (proximity x evidence confidence) = 0.24 (contributes 0.071); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 654 m (reported_location_buffer); 1/5 candidate access roads geometrically exposed; estimated network isolation; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/567813747",
+      "name": "Baylor College of Medicine McNair Campus",
+      "facility_type": "hospital",
+      "score": 0.5535673410924162,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.05182261780499998,
+          "weight": 0.3,
+          "contribution": 0.015546785341499994
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 1.0,
+          "weight": 0.2,
+          "contribution": 0.20000000000000004
+        },
+        "criticality": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15000000000000002
+        },
+        "population_context": {
+          "value": 0.38059187887130075,
+          "weight": 0.1,
+          "contribution": 0.038059187887130086
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1703.8707554,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 5,
+        "access_roads_exposed": 1,
+        "isolated": true,
+        "accessibility_status": "estimated",
+        "population_area_total": 3169,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/567813747",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 4,
+      "explanation": "Rank 4 score 0.554. Estimated access-road impact = 1.00 (contributes 0.200); Facility-type criticality (configured) = 1.00 (contributes 0.150); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 0.38 (contributes 0.038); Flood exposure (proximity x evidence confidence) = 0.05 (contributes 0.016). Evidence: nearest flood evidence 1704 m (reported_location_buffer); 1/5 candidate access roads geometrically exposed; estimated network isolation; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/563530588",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.5529532341066501,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.23135942862025002,
+          "weight": 0.3,
+          "contribution": 0.06940782858607501
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 1.0,
+          "weight": 0.2,
+          "contribution": 0.20000000000000004
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.7389309474650149,
+          "weight": 0.1,
+          "contribution": 0.0738930947465015
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 677.94612217,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 6,
+        "access_roads_exposed": 1,
+        "isolated": true,
+        "accessibility_status": "estimated",
+        "population_area_total": 4731,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/563530588",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 5,
+      "explanation": "Rank 5 score 0.553. Estimated access-road impact = 1.00 (contributes 0.200); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 0.74 (contributes 0.074); Flood exposure (proximity x evidence confidence) = 0.23 (contributes 0.069); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 678 m (reported_location_buffer); 1/6 candidate access roads geometrically exposed; estimated network isolation; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/563530587",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.5529264110240001,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.23127001834475,
+          "weight": 0.3,
+          "contribution": 0.069381005503425
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 1.0,
+          "weight": 0.2,
+          "contribution": 0.20000000000000004
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.7389309474650149,
+          "weight": 0.1,
+          "contribution": 0.0738930947465015
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 678.45703803,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 6,
+        "access_roads_exposed": 1,
+        "isolated": true,
+        "accessibility_status": "estimated",
+        "population_area_total": 4731,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/563530587",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 6,
+      "explanation": "Rank 6 score 0.553. Estimated access-road impact = 1.00 (contributes 0.200); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 0.74 (contributes 0.074); Flood exposure (proximity x evidence confidence) = 0.23 (contributes 0.069); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 678 m (reported_location_buffer); 1/6 candidate access roads geometrically exposed; estimated network isolation; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/375963174",
+      "name": "Saint Joseph Medical Center",
+      "facility_type": "hospital",
+      "score": 0.5090370371236487,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.23128242116524997,
+          "weight": 0.3,
+          "contribution": 0.069384726349575
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.2,
+          "weight": 0.2,
+          "contribution": 0.040000000000000015
+        },
+        "criticality": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15000000000000002
+        },
+        "population_context": {
+          "value": 1.0,
+          "weight": 0.1,
+          "contribution": 0.10000000000000002
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 678.38616477,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 2,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 5869,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/375963174",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 2
+        }
+      },
+      "rank": 7,
+      "explanation": "Rank 7 score 0.509. Facility-type criticality (configured) = 1.00 (contributes 0.150); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 1.00 (contributes 0.100); Flood exposure (proximity x evidence confidence) = 0.23 (contributes 0.069); Estimated access-road impact = 0.20 (contributes 0.040). Evidence: nearest flood evidence 678 m (reported_location_buffer); 2/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/328763107",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3994860411233751,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.219802118676,
+          "weight": 0.3,
+          "contribution": 0.06594063560280002
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.25,
+          "weight": 0.2,
+          "contribution": 0.05000000000000001
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.7389309474650149,
+          "weight": 0.1,
+          "contribution": 0.0738930947465015
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 743.98789328,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 1,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4731,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/328763107",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 8,
+      "explanation": "Rank 8 score 0.399. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 0.74 (contributes 0.074); Flood exposure (proximity x evidence confidence) = 0.22 (contributes 0.066); Facility-type criticality (configured) = 0.40 (contributes 0.060); Estimated access-road impact = 0.25 (contributes 0.050). Evidence: nearest flood evidence 744 m (reported_location_buffer); 1/4 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/567855233",
+      "name": "Sun Behavioral Houston",
+      "facility_type": "hospital",
+      "score": 0.3909030345744392,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.21298059584899998,
+          "weight": 0.3,
+          "contribution": 0.0638941787547
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15000000000000002
+        },
+        "population_context": {
+          "value": 0.270474879559532,
+          "weight": 0.1,
+          "contribution": 0.027047487955953204
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 782.96802372,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 2,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 2689,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/567855233",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 9,
+      "explanation": "Rank 9 score 0.391. Facility-type criticality (configured) = 1.00 (contributes 0.150); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.21 (contributes 0.064); Population of containing area (not population served) = 0.27 (contributes 0.027). Evidence: nearest flood evidence 783 m (reported_location_buffer); 0/2 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/129131939",
+      "name": "The Woman's Hospital of Texas",
+      "facility_type": "hospital",
+      "score": 0.363965133002211,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.21334588379474997,
+          "weight": 0.3,
+          "contribution": 0.064003765138425
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15000000000000002
+        },
+        "population_context": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 780.88066403,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 1510,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/129131939",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 10,
+      "explanation": "Rank 10 score 0.364. Facility-type criticality (configured) = 1.00 (contributes 0.150); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.21 (contributes 0.064). Evidence: nearest flood evidence 781 m (reported_location_buffer); 0/4 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:node/2538903786",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3625533268930434,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.217076186635,
+          "weight": 0.3,
+          "contribution": 0.06512285599050001
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.375,
+          "weight": 0.2,
+          "contribution": 0.07500000000000002
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.12778160128469832,
+          "weight": 0.1,
+          "contribution": 0.012778160128469834
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 759.5646478,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 8,
+        "access_roads_exposed": 3,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 2067,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:node/2538903786",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 3
+        }
+      },
+      "rank": 11,
+      "explanation": "Rank 11 score 0.363. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Estimated access-road impact = 0.38 (contributes 0.075); Flood exposure (proximity x evidence confidence) = 0.22 (contributes 0.065); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.13 (contributes 0.013). Evidence: nearest flood evidence 760 m (reported_location_buffer); 3/8 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/589111755",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.35565614296550463,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.27401598571725,
+          "weight": 0.3,
+          "contribution": 0.08220479571517501
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 434.19436733,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 19,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/589111755",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 12,
+      "explanation": "Rank 12 score 0.356. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.27 (contributes 0.082); Population of containing area (not population served) = 0.64 (contributes 0.064); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 434 m (reported_location_buffer); 0/19 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:node/5647931983",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3515174405480046,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.26022031099225,
+          "weight": 0.3,
+          "contribution": 0.07806609329767501
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 513.02679433,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:node/5647931983",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 13,
+      "explanation": "Rank 13 score 0.352. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.26 (contributes 0.078); Population of containing area (not population served) = 0.64 (contributes 0.064); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 513 m (reported_location_buffer); 0/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:node/5647931985",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.35087206129355464,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.25806904681075,
+          "weight": 0.3,
+          "contribution": 0.07742071404322501
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 525.31973251,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:node/5647931985",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 14,
+      "explanation": "Rank 14 score 0.351. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.26 (contributes 0.077); Population of containing area (not population served) = 0.64 (contributes 0.064); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 525 m (reported_location_buffer); 0/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/592199029",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3503895932272296,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.256460819923,
+          "weight": 0.3,
+          "contribution": 0.07693824597690002
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 534.50960044,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/592199029",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 15,
+      "explanation": "Rank 15 score 0.350. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.26 (contributes 0.077); Population of containing area (not population served) = 0.64 (contributes 0.064); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 535 m (reported_location_buffer); 0/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:node/5647931984",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.34984880566662957,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.254658194721,
+          "weight": 0.3,
+          "contribution": 0.07639745841630001
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 544.81031588,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 9,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:node/5647931984",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 16,
+      "explanation": "Rank 16 score 0.350. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.25 (contributes 0.076); Population of containing area (not population served) = 0.64 (contributes 0.064); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 545 m (reported_location_buffer); 0/9 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:node/5647931987",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3483369548637546,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.24961869204474996,
+          "weight": 0.3,
+          "contribution": 0.074885607613425
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 573.60747403,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:node/5647931987",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 17,
+      "explanation": "Rank 17 score 0.348. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.25 (contributes 0.075); Population of containing area (not population served) = 0.64 (contributes 0.064); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 574 m (reported_location_buffer); 0/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:node/5647931986",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3482376570599046,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.24928769936524997,
+          "weight": 0.3,
+          "contribution": 0.074786309809575
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 575.49886077,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:node/5647931986",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 18,
+      "explanation": "Rank 18 score 0.348. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.25 (contributes 0.075); Population of containing area (not population served) = 0.64 (contributes 0.064); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 575 m (reported_location_buffer); 0/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/567813753",
+      "name": "Michael E. DeBakey VA Medical Center",
+      "facility_type": "hospital",
+      "score": 0.3396575150276661,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.005456530922499991,
+          "weight": 0.3,
+          "contribution": 0.0016369592767499974
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 1.0,
+          "weight": 0.15,
+          "contribution": 0.15000000000000002
+        },
+        "population_context": {
+          "value": 0.38059187887130075,
+          "weight": 0.1,
+          "contribution": 0.038059187887130086
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1968.8198233,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3169,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/567813753",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 19,
+      "explanation": "Rank 19 score 0.340. Facility-type criticality (configured) = 1.00 (contributes 0.150); Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 0.38 (contributes 0.038); Flood exposure (proximity x evidence confidence) = 0.01 (contributes 0.002). Evidence: nearest flood evidence 1969 m (reported_location_buffer); 0/4 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/588485519",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3359072087176296,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.20818620489099998,
+          "weight": 0.3,
+          "contribution": 0.0624558614673
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.6379903647625602,
+          "weight": 0.1,
+          "contribution": 0.06379903647625604
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 810.36454348,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 7,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4291,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/588485519",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 20,
+      "explanation": "Rank 20 score 0.336. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Population of containing area (not population served) = 0.64 (contributes 0.064); Flood exposure (proximity x evidence confidence) = 0.21 (contributes 0.062); Facility-type criticality (configured) = 0.40 (contributes 0.060). Evidence: nearest flood evidence 810 m (reported_location_buffer); 0/7 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/544677592",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.33185058312280774,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.05721120235075001,
+          "weight": 0.3,
+          "contribution": 0.017163360705225006
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.3333333333333333,
+          "weight": 0.2,
+          "contribution": 0.06666666666666668
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.38059187887130075,
+          "weight": 0.1,
+          "contribution": 0.038059187887130086
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1673.07884371,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 6,
+        "access_roads_exposed": 2,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3169,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/544677592",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 2
+        }
+      },
+      "rank": 21,
+      "explanation": "Rank 21 score 0.332. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Estimated access-road impact = 0.33 (contributes 0.067); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.38 (contributes 0.038); Flood exposure (proximity x evidence confidence) = 0.06 (contributes 0.017). Evidence: nearest flood evidence 1673 m (reported_location_buffer); 2/6 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/749857053",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3248502255250042,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.12248046983199999,
+          "weight": 0.3,
+          "contribution": 0.036744140949600004
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.1,
+          "weight": 0.2,
+          "contribution": 0.020000000000000007
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.5845377380133058,
+          "weight": 0.1,
+          "contribution": 0.058453773801330586
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1300.11160096,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 1,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 4058,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/749857053",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 22,
+      "explanation": "Rank 22 score 0.325. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.58 (contributes 0.058); Flood exposure (proximity x evidence confidence) = 0.12 (contributes 0.037); Estimated access-road impact = 0.10 (contributes 0.020). Evidence: nearest flood evidence 1300 m (reported_location_buffer); 1/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/398628441",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.323672138872768,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.06432089216350001,
+          "weight": 0.3,
+          "contribution": 0.019296267649050007
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.3333333333333333,
+          "weight": 0.2,
+          "contribution": 0.06666666666666668
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.2805689378297775,
+          "weight": 0.1,
+          "contribution": 0.028056893782977755
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1632.45204478,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 3,
+        "access_roads_exposed": 1,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 2733,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/398628441",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 23,
+      "explanation": "Rank 23 score 0.324. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Estimated access-road impact = 0.33 (contributes 0.067); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.28 (contributes 0.028); Flood exposure (proximity x evidence confidence) = 0.06 (contributes 0.019). Evidence: nearest flood evidence 1632 m (reported_location_buffer); 1/3 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:node/2164854065",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.31024269053906417,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.24411278239774997,
+          "weight": 0.3,
+          "contribution": 0.073233834719325
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.270474879559532,
+          "weight": 0.1,
+          "contribution": 0.027047487955953204
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 605.06981487,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 2689,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:node/2164854065",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 24,
+      "explanation": "Rank 24 score 0.310. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Flood exposure (proximity x evidence confidence) = 0.24 (contributes 0.073); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.27 (contributes 0.027). Evidence: nearest flood evidence 605 m (reported_location_buffer); 0/4 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/544677239",
+      "name": "Gazebo",
+      "facility_type": "shelter_unverified",
+      "score": 0.3085545653681911,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.06844669872425001,
+          "weight": 0.3,
+          "contribution": 0.020534009617275004
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.2,
+          "weight": 0.2,
+          "contribution": 0.040000000000000015
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.38059187887130075,
+          "weight": 0.1,
+          "contribution": 0.038059187887130086
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1608.87600729,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 10,
+        "access_roads_exposed": 2,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3169,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/544677239",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 2
+        }
+      },
+      "rank": 25,
+      "explanation": "Rank 25 score 0.309. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Estimated access-road impact = 0.20 (contributes 0.040); Population of containing area (not population served) = 0.38 (contributes 0.038); Flood exposure (proximity x evidence confidence) = 0.07 (contributes 0.021). Evidence: nearest flood evidence 1609 m (reported_location_buffer); 2/10 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/544677595",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3082854081548355,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.05273469319825,
+          "weight": 0.3,
+          "contribution": 0.015820407959475
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.2222222222222222,
+          "weight": 0.2,
+          "contribution": 0.04444444444444445
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.38059187887130075,
+          "weight": 0.1,
+          "contribution": 0.038059187887130086
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1698.65889601,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 9,
+        "access_roads_exposed": 2,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3169,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/544677595",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 2
+        }
+      },
+      "rank": 26,
+      "explanation": "Rank 26 score 0.308. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Estimated access-road impact = 0.22 (contributes 0.044); Population of containing area (not population served) = 0.38 (contributes 0.038); Flood exposure (proximity x evidence confidence) = 0.05 (contributes 0.016). Evidence: nearest flood evidence 1699 m (reported_location_buffer); 2/9 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/544677594",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.30826595859008554,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.052669861315749994,
+          "weight": 0.3,
+          "contribution": 0.015800958394725
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.2222222222222222,
+          "weight": 0.2,
+          "contribution": 0.04444444444444445
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.38059187887130075,
+          "weight": 0.1,
+          "contribution": 0.038059187887130086
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1699.02936391,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 9,
+        "access_roads_exposed": 2,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3169,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/544677594",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 2
+        }
+      },
+      "rank": 27,
+      "explanation": "Rank 27 score 0.308. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Estimated access-road impact = 0.22 (contributes 0.044); Population of containing area (not population served) = 0.38 (contributes 0.038); Flood exposure (proximity x evidence confidence) = 0.05 (contributes 0.016). Evidence: nearest flood evidence 1699 m (reported_location_buffer); 2/9 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/544677593",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.3080183666066355,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.05184455470424996,
+          "weight": 0.3,
+          "contribution": 0.015553366411274989
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.2222222222222222,
+          "weight": 0.2,
+          "contribution": 0.04444444444444445
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.38059187887130075,
+          "weight": 0.1,
+          "contribution": 0.038059187887130086
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1703.74540169,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 9,
+        "access_roads_exposed": 2,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3169,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/544677593",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 2
+        }
+      },
+      "rank": 28,
+      "explanation": "Rank 28 score 0.308. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Estimated access-road impact = 0.22 (contributes 0.044); Population of containing area (not population served) = 0.38 (contributes 0.038); Flood exposure (proximity x evidence confidence) = 0.05 (contributes 0.016). Evidence: nearest flood evidence 1704 m (reported_location_buffer); 2/9 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/398628440",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.30238775659240136,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.04892850678449999,
+          "weight": 0.3,
+          "contribution": 0.014678552035349998
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.25,
+          "weight": 0.2,
+          "contribution": 0.05000000000000001
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.2805689378297775,
+          "weight": 0.1,
+          "contribution": 0.028056893782977755
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1720.40853266,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 1,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 2733,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/398628440",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 1
+        }
+      },
+      "rank": 29,
+      "explanation": "Rank 29 score 0.302. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Estimated access-road impact = 0.25 (contributes 0.050); Population of containing area (not population served) = 0.28 (contributes 0.028); Flood exposure (proximity x evidence confidence) = 0.05 (contributes 0.015). Evidence: nearest flood evidence 1720 m (reported_location_buffer); 1/4 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/589065835",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.2917722448436376,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.1584161448415,
+          "weight": 0.3,
+          "contribution": 0.047524843452450005
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.34595090617114016,
+          "weight": 0.1,
+          "contribution": 0.03459509061711402
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1094.76488662,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 3,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3018,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/589065835",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 30,
+      "explanation": "Rank 30 score 0.292. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Flood exposure (proximity x evidence confidence) = 0.16 (contributes 0.048); Population of containing area (not population served) = 0.35 (contributes 0.035). Evidence: nearest flood evidence 1095 m (reported_location_buffer); 0/3 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/628566849",
+      "name": "Nau Family Pavilion",
+      "facility_type": "shelter_unverified",
+      "score": 0.2883681492196541,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.07534016959874999,
+          "weight": 0.3,
+          "contribution": 0.022602050879625
+        },
+        "environmental_severity": {
+          "value": 0.997682071827157,
+          "weight": 0.15,
+          "contribution": 0.14965231077407357
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.561137875659555,
+          "weight": 0.1,
+          "contribution": 0.05611378756595551
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1569.48474515,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1266223-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1266223"
+        ],
+        "access_roads_total": 6,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3956,
+        "peak_percentile": 0.997682071827157,
+        "graph": {
+          "facility": "uf:facility:osm:way/628566849",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 31,
+      "explanation": "Rank 31 score 0.288. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.56 (contributes 0.056); Flood exposure (proximity x evidence confidence) = 0.08 (contributes 0.023). Evidence: nearest flood evidence 1569 m (reported_location_buffer); 0/6 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/1532501246",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.2552507647988405,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.028535964854249987,
+          "weight": 0.3,
+          "contribution": 0.008560789456274998
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.36728607478779535,
+          "weight": 0.1,
+          "contribution": 0.03672860747877954
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1836.93734369,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3111,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/1532501246",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 32,
+      "explanation": "Rank 32 score 0.255. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.37 (contributes 0.037); Flood exposure (proximity x evidence confidence) = 0.03 (contributes 0.009). Evidence: nearest flood evidence 1837 m (reported_location_buffer); 0/4 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    },
+    {
+      "facility_id": "uf:facility:osm:way/1093818893",
+      "name": null,
+      "facility_type": "shelter_unverified",
+      "score": 0.2544932164021655,
+      "status": "ranked",
+      "withheld_reason": null,
+      "evidence_completeness": 1.0,
+      "factors": {
+        "flood_exposure": {
+          "value": 0.02601080353199999,
+          "weight": 0.3,
+          "contribution": 0.007803241059599998
+        },
+        "environmental_severity": {
+          "value": 0.9997424524252396,
+          "weight": 0.15,
+          "contribution": 0.14996136786378597
+        },
+        "access_impact": {
+          "value": 0.0,
+          "weight": 0.2,
+          "contribution": 0.0
+        },
+        "criticality": {
+          "value": 0.4,
+          "weight": 0.15,
+          "contribution": 0.060000000000000005
+        },
+        "population_context": {
+          "value": 0.36728607478779535,
+          "weight": 0.1,
+          "contribution": 0.03672860747877954
+        },
+        "graph_dependency": {
+          "value": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0
+        }
+      },
+      "missing_factors": [],
+      "evidence": {
+        "nearest_flood_evidence_m": 1851.36683696,
+        "evidence_types": [
+          "reported_location_buffer"
+        ],
+        "flood_areas": [
+          "uf:flood_area:noaa:1281249-buffer"
+        ],
+        "events": [
+          "uf:storm_event:noaa:1281249"
+        ],
+        "access_roads_total": 4,
+        "access_roads_exposed": 0,
+        "isolated": false,
+        "accessibility_status": "estimated",
+        "population_area_total": 3111,
+        "peak_percentile": 0.9997424524252396,
+        "graph": {
+          "facility": "uf:facility:osm:way/1093818893",
+          "distinct_flood_areas": 1,
+          "exposed_access_roads": 0
+        }
+      },
+      "rank": 33,
+      "explanation": "Rank 33 score 0.254. Observed gauge severity (peak percentile) = 1.00 (contributes 0.150); Facility-type criticality (configured) = 0.40 (contributes 0.060); Population of containing area (not population served) = 0.37 (contributes 0.037); Flood exposure (proximity x evidence confidence) = 0.03 (contributes 0.008). Evidence: nearest flood evidence 1851 m (reported_location_buffer); 0/4 candidate access roads geometrically exposed; linked gauge peak at 100th percentile of station record. Missing (excluded, not imputed): none. Completeness 100%."
+    }
+  ],
+  "generated_at": "2026-10-15T21:38:53.613985+00:00",
+  "disclaimer": "Research decision-support indicator. Not an official emergency instruction; no autonomous dispatch."
+}

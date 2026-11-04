@@ -1,0 +1,10 @@
+{
+  "selected_threshold_db": -17.75,
+  "seed": 42,
+  "split": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+  },
+  "vv_band": 1
+}

@@ -1,0 +1,36 @@
+{
+  "run_id": "9a7b74b7ad2f",
+  "stage": "satellite",
+  "source": "sen1floods11",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T20:54:46.393033+00:00",
+  "duration_s": 60.56,
+  "counts": {
+    "input": 20,
+    "accepted": 20,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 20,
+    "loaded": 20,
+    "failed": 0
+  },
+  "issues": [
+    {
+      "kind": "split_warning",
+      "message": "chip_level_fallback (fewer than 3 events: spatial leakage between chips is possible)",
+      "count": 1
+    },
+    {
+      "kind": "outside_study_area",
+      "message": "no SAR-derived extent intersects Harris County: SAR extents are stored for method validation but excluded from impact analysis",
+      "count": 1
+    }
+  ],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "seed": 42
+  },
+  "dead_letters_sample": []
+}

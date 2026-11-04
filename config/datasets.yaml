@@ -1,0 +1,61 @@
+# Study area from PPT slide 24: Harris County, Texas.
+study_area:
+  name: "Harris County, Texas"
+  state_fips: "48"
+  county_fips: "201"
+  geoid: "48201"
+  noaa_state: "TEXAS"
+  noaa_county_names: ["HARRIS"]
+  # Approximate WGS84 bounding box of Harris County (lon_min, lat_min, lon_max, lat_max).
+  # Used only for coverage screening; exact containment uses the boundary if supplied.
+  bbox: [-95.97, 29.49, -94.90, 30.18]
+
+crs:
+  storage_epsg: 4326        # geometries stored in WGS84
+  analysis_epsg: 32615      # UTM 15N (metres) for lengths, areas, distances in Harris County
+
+noaa:
+  # study_area: ingest only Harris County records (zone + county). all: ingest every row.
+  scope: study_area
+  flood_event_types: ["Flash Flood", "Flood", "Heavy Rain", "Coastal Flood", "Storm Surge/Tide", "Tropical Storm", "Hurricane"]
+  chunk_rows: 50000
+
+# Rules used to derive flood-evidence geometries when no mapped extent exists.
+flood_evidence:
+  reported_location_buffer_m: 1000
+  reported_location_confidence: 0.35   # low: a narrative point is not a mapped inundation extent
+  sar_extent_confidence: 0.75
+  user_supplied_confidence: 0.85
+  min_polygon_area_m2: 900             # drop SAR speckle polygons smaller than ~1 Sentinel-1 pixel group
+
+usgs:
+  parameters:
+    "00065": {name: gage_height, unit: ft, description: "Gage height (water level above local datum) - NOT flood depth"}
+    "00060": {name: discharge, unit: ft3/s, description: "Discharge (streamflow)"}
+    "00045": {name: precipitation, unit: in, description: "Precipitation total over interval"}
+    "62614": {name: lake_elevation_ngvd29, unit: ft, description: "Lake/reservoir water surface elevation"}
+    "62615": {name: lake_elevation_navd88, unit: ft, description: "Lake/reservoir water surface elevation"}
+    "00010": {name: water_temperature, unit: degC, description: "Water temperature"}
+  external_api:
+    iv_url: "https://waterservices.usgs.gov/nwis/iv/"
+    site_url: "https://waterservices.usgs.gov/nwis/site/"
+    county_cd: "48201"
+    timeout_s: 30
+    max_retries: 4
+
+sen1floods11:
+  vv_band: 1
+  vh_band: 2
+  label_nodata: -1
+  split: {train: 0.6, val: 0.2, test: 0.2}
+  seed: 42
+  sample_mode_max_chips: 8
+
+integration:
+  spatial_tolerance_m: 15000        # max event-to-station distance for spatial+temporal matching
+  temporal_pre_hours: 6             # observation window starts this long before event begin
+  temporal_post_hours: 24           # ... and ends this long after event end
+  county_scope_confidence: 0.3      # stations without coordinates: county-level association only
+  spatial_match_confidence: 0.7
+  severity_parameters: ["00065", "00060"]
+  retry_attempts: 3

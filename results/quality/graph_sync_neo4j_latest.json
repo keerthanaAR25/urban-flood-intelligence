@@ -1,0 +1,45 @@
+{
+  "run_id": "aebf119ca565",
+  "stage": "graph_sync",
+  "source": "neo4j",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:56:15.989607+00:00",
+  "duration_s": 19.962,
+  "counts": {
+    "input": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 0,
+    "loaded": 0,
+    "failed": 0,
+    "nodes_Facility": 572,
+    "nodes_FloodArea": 3,
+    "nodes_Road": 2461,
+    "nodes_PopulationArea": 1115,
+    "nodes_Station": 5,
+    "nodes_StormEvent": 3,
+    "rels_ASSOCIATED_WITH": 3,
+    "rels_INTERSECTS": 1007,
+    "rels_AFFECTS": 33,
+    "rels_PROVIDES_ACCESS_TO": 2509,
+    "rels_CONNECTS_TO": 3515,
+    "rels_EXPOSES": 33,
+    "rels_LOCATED_IN": 485,
+    "rels_OBSERVED_AT": 29,
+    "stale_relationships_removed": 0,
+    "serves_relationships": 0
+  },
+  "issues": [
+    {
+      "kind": "serves_not_created",
+      "message": "Facility-SERVES-PopulationArea not created: no service-catchment evidence",
+      "count": 1
+    }
+  ],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {},
+  "dead_letters_sample": []
+}

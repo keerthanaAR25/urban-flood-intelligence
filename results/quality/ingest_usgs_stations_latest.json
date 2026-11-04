@@ -1,0 +1,31 @@
+{
+  "run_id": "77aadc62cb45",
+  "stage": "ingest",
+  "source": "usgs_stations",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:33:54.661727+00:00",
+  "duration_s": 0.022,
+  "counts": {
+    "input": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 0,
+    "loaded": 5,
+    "failed": 0
+  },
+  "issues": [
+    {
+      "kind": "no_coordinates",
+      "message": "station has no coordinates; not placed on map/spatial matching",
+      "count": 5
+    }
+  ],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "n": 5
+  },
+  "dead_letters_sample": []
+}

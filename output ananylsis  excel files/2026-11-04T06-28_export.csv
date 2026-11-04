@@ -1,0 +1,8 @@
+﻿,geoid,flood_canonical_id,overlap_area_m2,area_fraction,estimated_exposed_population,method,computed_at
+0,48201100001,uf:flood_area:noaa:1266223-buffer,1250372.5017722344,0.48452907082738567,2843.7011166859265,area-weighted overlay (uniform population density assumption) EPSG:32615,2026-10-16T03:25:48.090528+05:30
+1,48201310200,uf:flood_area:noaa:1266223-buffer,94698.52881585543,0.050704918053692344,107.95077053631101,area-weighted overlay (uniform population density assumption) EPSG:32615,2026-10-16T03:25:48.090528+05:30
+2,48201980200,uf:flood_area:noaa:1266223-buffer,238956.2050520042,0.34171021199062684,3260.598842814561,area-weighted overlay (uniform population density assumption) EPSG:32615,2026-10-16T03:25:48.090528+05:30
+3,48201310102,uf:flood_area:noaa:1266223-buffer,811548.3324495003,0.6843217905596092,1642.3722973430622,area-weighted overlay (uniform population density assumption) EPSG:32615,2026-10-16T03:25:48.090528+05:30
+4,48201310101,uf:flood_area:noaa:1266223-buffer,949225.4177411469,0.42809747593295544,1184.9738133824208,area-weighted overlay (uniform population density assumption) EPSG:32615,2026-10-16T03:25:48.090528+05:30
+5,48201211400,uf:flood_area:noaa:1266223-buffer,123527.3816559092,0.03313142096870253,142.16692737670255,area-weighted overlay (uniform population density assumption) EPSG:32615,2026-10-16T03:25:48.090528+05:30
+6,48201980700,uf:flood_area:noaa:1266223-buffer,153963.69967348373,0.11802967541611677,243.96733908511334,area-weighted overlay (uniform population density assumption) EPSG:32615,2026-10-16T03:25:48.090528+05:30

@@ -1,0 +1,35 @@
+{
+  "run_id": "c9be03139b18",
+  "stage": "ingest",
+  "source": "noaa_storm_events",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:33:27.439849+00:00",
+  "duration_s": 6.612,
+  "counts": {
+    "input": 72360,
+    "accepted": 31,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 31,
+    "loaded": 31,
+    "failed": 0,
+    "out_of_study_area_skipped": 72329
+  },
+  "issues": [
+    {
+      "kind": "quality_warning",
+      "message": "no valid begin coordinates",
+      "count": 4
+    }
+  ],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "files": [
+      "StormEvents_details-ftp_v1.0_d2025_c20260819.csv"
+    ],
+    "scope": "study_area"
+  },
+  "dead_letters_sample": []
+}

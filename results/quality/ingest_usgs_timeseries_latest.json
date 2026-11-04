@@ -1,0 +1,28 @@
+{
+  "run_id": "85107cda57a8",
+  "stage": "ingest",
+  "source": "usgs_timeseries",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:33:34.969674+00:00",
+  "duration_s": 27.62,
+  "counts": {
+    "input": 314728,
+    "accepted": 314728,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 0,
+    "loaded": 314728,
+    "failed": 0,
+    "points_per_second": 16032
+  },
+  "issues": [],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "files": [
+      "continuous.csv"
+    ]
+  },
+  "dead_letters_sample": []
+}

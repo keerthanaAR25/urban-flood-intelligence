@@ -1,0 +1,12 @@
+......................sss...................................             [100%]
+=============================== warnings summary ===============================
+../../../usr/local/lib/python3.12/dist-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.12/dist-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/integration/test_other_stores.py:17: MongoDB not reachable
+SKIPPED [1] tests/integration/test_other_stores.py:35: InfluxDB not reachable
+SKIPPED [1] tests/integration/test_other_stores.py:50: Neo4j not reachable
+57 passed, 3 skipped, 1 warning in 73.79s (0:01:13)

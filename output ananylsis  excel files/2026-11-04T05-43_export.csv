@@ -1,0 +1,1008 @@
+﻿,road_canonical_id,fullname,mtfcc,flood_canonical_id,extent_type,intersect_length_m,intersect_pct,exposure_class,confidence
+0,uf:road:tiger:1101841588799-0,S Loop Fwy,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,5694.2,29.07,geometric_exposure,0.35
+1,uf:road:tiger:1109097926937-0,I- 610,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,5694.2,9.29,geometric_exposure,0.35
+2,uf:road:tiger:1101841588796-0,S Loop Fwy,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,5604.6,28.72,geometric_exposure,0.35
+3,uf:road:tiger:1109088794819-0,I- 610,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,5604.6,9.17,geometric_exposure,0.35
+4,uf:road:tiger:1101841941990-0,S Loop W Svc Rd,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,5170.2,64.94,geometric_exposure,0.35
+5,uf:road:tiger:1101841589166-0,S Loop Fwy,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,5090.5,73.13,geometric_exposure,0.35
+6,uf:road:tiger:1101841589169-0,S Loop Fwy,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,4275.1,69.79,geometric_exposure,0.35
+7,uf:road:tiger:1104472582853-0,Co Rd 865,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,4095.2,20.83,geometric_exposure,0.35
+8,uf:road:tiger:1101841941011-0,Holmes Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,4026.4,40.06,geometric_exposure,0.35
+9,uf:road:tiger:1101841941988-0,S Loop W Svc Rd,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,3620.2,66.17,geometric_exposure,0.35
+10,uf:road:tiger:1105331866559-0,Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,3462,38.88,geometric_exposure,0.35
+11,uf:road:tiger:1101842230889-0,Kenilwood Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2232.5,100,geometric_exposure,0.35
+12,uf:road:tiger:1101842212486-0,Commerce St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,2186.1,55.06,geometric_exposure,0.35
+13,uf:road:tiger:1101842221833-0,Larkspur St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2163.6,90.67,geometric_exposure,0.35
+14,uf:road:tiger:1105550843876-0,I- 69,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,2106.3,4.67,geometric_exposure,0.35
+15,uf:road:tiger:1106087435257-0,Eastex Fwy,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,2106.3,5.79,geometric_exposure,0.35
+16,uf:road:tiger:1105550855732-0,US Hwy 59,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,2106.3,4.67,geometric_exposure,0.35
+17,uf:road:tiger:1105550843876-0,I- 69,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2103.3,4.67,geometric_exposure,0.35
+18,uf:road:tiger:1106087435257-0,Eastex Fwy,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2103.3,5.78,geometric_exposure,0.35
+19,uf:road:tiger:1105550855732-0,US Hwy 59,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2103.3,4.67,geometric_exposure,0.35
+20,uf:road:tiger:1105550855739-0,US Hwy 59,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2103.1,8.41,geometric_exposure,0.35
+21,uf:road:tiger:1105550809562-0,Hwy 59 Hov,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2103.1,8.15,geometric_exposure,0.35
+22,uf:road:tiger:11015504130699-0,I- 69 Hov,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2103.1,6.66,geometric_exposure,0.35
+23,uf:road:tiger:1106039038091-0,I- 69,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2102.8,3.52,geometric_exposure,0.35
+24,uf:road:tiger:1105550855741-0,US Hwy 59,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2102.8,8,geometric_exposure,0.35
+25,uf:road:tiger:1105550758256-0,Eastex Fwy,S1100,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2102.8,5.77,geometric_exposure,0.35
+26,uf:road:tiger:1101841939642-0,Eastex Fwy,S1640,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2101.9,15.63,geometric_exposure,0.35
+27,uf:road:tiger:1104486237535-0,US Hwy 59,S1640,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2101.9,7.77,geometric_exposure,0.35
+28,uf:road:tiger:11019642410766-0,US Hwy 59,S1640,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2100.8,35.15,geometric_exposure,0.35
+29,uf:road:tiger:11015925538057-0,Eastex Fwy,S1640,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,2100.8,58.2,geometric_exposure,0.35
+30,uf:road:tiger:1106039038091-0,I- 69,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,2094.1,3.5,geometric_exposure,0.35
+31,uf:road:tiger:1105550758256-0,Eastex Fwy,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,2094.1,5.74,geometric_exposure,0.35
+32,uf:road:tiger:1105322853777-0,Martin Luther King Jr Blvd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2055.3,24.24,geometric_exposure,0.35
+33,uf:road:tiger:1101842261729-0,FM 865 N,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2048,23.74,geometric_exposure,0.35
+34,uf:road:tiger:1101841939019-0,Cullen Blvd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2048,20.84,geometric_exposure,0.35
+35,uf:road:tiger:1106039035088-0,Cullen Blvd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2047.2,20.83,geometric_exposure,0.35
+36,uf:road:tiger:1106039035374-0,FM 865 N,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2047.2,20.83,geometric_exposure,0.35
+37,uf:road:tiger:1101841941637-0,Knight Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2046.8,62.86,geometric_exposure,0.35
+38,uf:road:tiger:1101841744309-0,Kirby Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2042.1,18.23,geometric_exposure,0.35
+39,uf:road:tiger:1101841811043-0,Scott St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2039.5,17.84,geometric_exposure,0.35
+40,uf:road:tiger:1108296487566-0,State Hwy 288,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2027,11.26,geometric_exposure,0.35
+41,uf:road:tiger:1108296489042-0,South Fwy,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2027,12.43,geometric_exposure,0.35
+42,uf:road:tiger:1106043834177-0,Jutland Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2026.7,48.09,geometric_exposure,0.35
+43,uf:road:tiger:1108296487564-0,State Hwy 288,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2026.2,11.24,geometric_exposure,0.35
+44,uf:road:tiger:1108296489062-0,South Fwy,S1100,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2026.2,12.49,geometric_exposure,0.35
+45,uf:road:tiger:1101841887270-0,Almeda Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2016.7,38.33,geometric_exposure,0.35
+46,uf:road:tiger:1101841456265-0,FM 521,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2016.7,38.33,geometric_exposure,0.35
+47,uf:road:tiger:1101841456273-0,FM 521,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2014.3,38.29,geometric_exposure,0.35
+48,uf:road:tiger:1101841887293-0,Almeda Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2014.3,38.29,geometric_exposure,0.35
+49,uf:road:tiger:1101841618711-0,Reed Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2005.4,44.28,geometric_exposure,0.35
+50,uf:road:tiger:1105533832126-0,US Hwy 59,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1969.2,7.2,geometric_exposure,0.35
+51,uf:road:tiger:1101842211619-0,Brinkley St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1857.8,100,geometric_exposure,0.35
+52,uf:road:tiger:1101842037822-0,Brandon St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1841.9,81.76,geometric_exposure,0.35
+53,uf:road:tiger:1104485977045-0,US Hwy 90 Alt,S1200,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1789.4,8.29,geometric_exposure,0.35
+54,uf:road:tiger:1101841595678-0,Main St,S1200,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1789.4,13.75,geometric_exposure,0.35
+55,uf:road:tiger:1101842210840-0,Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1782.4,100,geometric_exposure,0.35
+56,uf:road:tiger:1104742633575-0,Texas St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1780.6,76.59,geometric_exposure,0.35
+57,uf:road:tiger:1104485977046-0,US Hwy 90 Alt,S1200,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1767.3,8.19,geometric_exposure,0.35
+58,uf:road:tiger:1104485041435-0,Main St,S1200,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1767.3,14.55,geometric_exposure,0.35
+59,uf:road:tiger:1101842228542-0,Crestmont St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1706.9,47.84,geometric_exposure,0.35
+60,uf:road:tiger:1105321067126-0,Saint Lo Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1642,78.05,geometric_exposure,0.35
+61,uf:road:tiger:1101841887658-0,E Almeda Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1637.3,93.24,geometric_exposure,0.35
+62,uf:road:tiger:1101842207676-0,Redbud St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1623.2,100,geometric_exposure,0.35
+63,uf:road:tiger:1101842234045-0,Southbank,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1609.4,61.72,geometric_exposure,0.35
+64,uf:road:tiger:1101842259203-0,Buffalo Speedway,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1609.2,20.57,geometric_exposure,0.35
+65,uf:road:tiger:1101842210842-0,Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1576.4,100,geometric_exposure,0.35
+66,uf:road:tiger:1105330047888-0,Chartres St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1558.8,41.11,geometric_exposure,0.35
+67,uf:road:tiger:1101842037438-0,Belmark St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1549.3,100,geometric_exposure,0.35
+68,uf:road:tiger:1101842222966-0,Murworth Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1545.2,100,geometric_exposure,0.35
+69,uf:road:tiger:1101842242998-0,Aldine Mail Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,1536.6,17.12,geometric_exposure,0.35
+70,uf:road:tiger:1104742668276-0,Congress St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1515,83.88,geometric_exposure,0.35
+71,uf:road:tiger:1101842224295-0,Rosemont St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1507.3,100,geometric_exposure,0.35
+72,uf:road:tiger:1101842210785-0,Belcrest St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1506.5,100,geometric_exposure,0.35
+73,uf:road:tiger:1101842225874-0,Westover St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1506.4,100,geometric_exposure,0.35
+74,uf:road:tiger:1101842210875-0,Belneath St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1505.2,100,geometric_exposure,0.35
+75,uf:road:tiger:1101842037413-0,Beldart St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1504.9,100,geometric_exposure,0.35
+76,uf:road:tiger:1101841589217-0,S Loop Fwy,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1460.2,83.11,geometric_exposure,0.35
+77,uf:road:tiger:1101842231580-0,Lyndhurst Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1450.9,100,geometric_exposure,0.35
+78,uf:road:tiger:1101841649406-0,Alvin St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1436.8,100,geometric_exposure,0.35
+79,uf:road:tiger:1104485452119-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1432.8,100,geometric_exposure,0.35
+80,uf:road:tiger:1101841965031-0,Thrush Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1424.8,100,geometric_exposure,0.35
+81,uf:road:tiger:1101842218897-0,Flamingo Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1410.6,100,geometric_exposure,0.35
+82,uf:road:tiger:1101842224142-0,Ridgeway Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1397,100,geometric_exposure,0.35
+83,uf:road:tiger:1101842249041-0,Willow Glen Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1367.4,100,geometric_exposure,0.35
+84,uf:road:tiger:1101841945197-0,Shelby Cir,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1346.6,100,geometric_exposure,0.35
+85,uf:road:tiger:1101841942160-0,Maggie St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1330.7,100,geometric_exposure,0.35
+86,uf:road:tiger:1101842210843-0,Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1328,100,geometric_exposure,0.35
+87,uf:road:tiger:1101842220137-0,Franklin St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1313.5,61.65,geometric_exposure,0.35
+88,uf:road:tiger:1101841825413-0,South Fwy,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1301.2,94.16,geometric_exposure,0.35
+89,uf:road:tiger:1101842241341-0,Sharondale Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1284.1,100,geometric_exposure,0.35
+90,uf:road:tiger:1101842210849-0,W Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1283.2,100,geometric_exposure,0.35
+91,uf:road:tiger:1101842039430-0,Doulton Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1258.1,72.1,geometric_exposure,0.35
+92,uf:road:tiger:1101842251012-0,Herschelwood St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1244,100,geometric_exposure,0.35
+93,uf:road:tiger:1105317297694-0,Capitol St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1226.4,56.83,geometric_exposure,0.35
+94,uf:road:tiger:1101842037889-0,Briscoe St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1224.6,100,geometric_exposure,0.35
+95,uf:road:tiger:1101841938394-0,Cannon St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1208.8,100,geometric_exposure,0.35
+96,uf:road:tiger:1101841825412-0,South Fwy,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1193.9,100,geometric_exposure,0.35
+97,uf:road:tiger:1105317297692-0,Rusk St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1173.1,61.75,geometric_exposure,0.35
+98,uf:road:tiger:1106039037644-0,Navigation Blvd,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1161,14.25,geometric_exposure,0.35
+99,uf:road:tiger:1101842208672-0,Stassen St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1160.3,100,geometric_exposure,0.35
+100,uf:road:tiger:1101842037425-0,Belgard St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1149.7,99.15,geometric_exposure,0.35
+101,uf:road:tiger:1101842207673-0,Redbud St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1127.3,100,geometric_exposure,0.35
+102,uf:road:tiger:1101842234109-0,Southview St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1122.6,100,geometric_exposure,0.35
+103,uf:road:tiger:1101842231086-0,La Branch St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1120.5,20.96,geometric_exposure,0.35
+104,uf:road:tiger:1101842235203-0,Westridge St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1097.9,100,geometric_exposure,0.35
+105,uf:road:tiger:1101842229733-0,Glenhurst Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1094.3,100,geometric_exposure,0.35
+106,uf:road:tiger:1101841910759-0,Austin St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1068.5,20,geometric_exposure,0.35
+107,uf:road:tiger:1101842208671-0,Stassen St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1066.1,100,geometric_exposure,0.35
+108,uf:road:tiger:1101841673034-0,Canal St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,1064.7,14.48,geometric_exposure,0.35
+109,uf:road:tiger:1101841928893-0,Belbay St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1062.6,89.61,geometric_exposure,0.35
+110,uf:road:tiger:1101842234422-0,Sunflower St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1052.6,100,geometric_exposure,0.35
+111,uf:road:tiger:1101842212417-0,Colonial Ln,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1038.8,100,geometric_exposure,0.35
+112,uf:road:tiger:1101841772745-0,Naomi St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1022.2,100,geometric_exposure,0.35
+113,uf:road:tiger:1101841938784-0,Clover St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1021.7,60.71,geometric_exposure,0.35
+114,uf:road:tiger:1101841938801-0,Coffee St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1014.2,100,geometric_exposure,0.35
+115,uf:road:tiger:1101842037880-0,Bricker St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,995.6,100,geometric_exposure,0.35
+116,uf:road:tiger:1101842247710-0,San Jacinto St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,992.2,17.33,geometric_exposure,0.35
+117,uf:road:tiger:1101841708286-0,Edgar St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,983.3,79.47,geometric_exposure,0.35
+118,uf:road:tiger:1101842223294-0,Overdale St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,947.7,100,geometric_exposure,0.35
+119,uf:road:tiger:1101841942193-0,Mallow St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,943.2,100,geometric_exposure,0.35
+120,uf:road:tiger:1101842239199-0,Livingston St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,937,100,geometric_exposure,0.35
+121,uf:road:tiger:1101842166626-0,McLean St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,936.8,100,geometric_exposure,0.35
+122,uf:road:tiger:1101842229353-0,Ferdinand St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,935,75.19,geometric_exposure,0.35
+123,uf:road:tiger:1101842038107-0,Calhoun Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,932.7,66.23,geometric_exposure,0.35
+124,uf:road:tiger:1102970398602-0,St Emanuel St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,916.2,100,geometric_exposure,0.35
+125,uf:road:tiger:1101842039165-0,Debeney Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,915.2,100,geometric_exposure,0.35
+126,uf:road:tiger:1101842228100-0,Charriton Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,914.9,100,geometric_exposure,0.35
+127,uf:road:tiger:1101842232476-0,Otterbury Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,914.8,100,geometric_exposure,0.35
+128,uf:road:tiger:1101841941802-0,Lawler St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,912.8,100,geometric_exposure,0.35
+129,uf:road:tiger:1101842212066-0,Caroline St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,904.8,28.9,geometric_exposure,0.35
+130,uf:road:tiger:1101842227723-0,Brunswick St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,904.5,95.88,geometric_exposure,0.35
+131,uf:road:tiger:1101842237390-0,Crosspoint Ave,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,903.4,100,geometric_exposure,0.35
+132,uf:road:tiger:1101842233749-0,Sandydale Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,900.6,70.14,geometric_exposure,0.35
+133,uf:road:tiger:1101842226411-0,Woodward St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,887.8,100,geometric_exposure,0.35
+134,uf:road:tiger:11019626403584-0,Winfield Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,879,21.95,geometric_exposure,0.35
+135,uf:road:tiger:1101842229113-0,Engelmohr St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,875.8,100,geometric_exposure,0.35
+136,uf:road:tiger:1103691626909-0,Crawford St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,866.9,100,geometric_exposure,0.35
+137,uf:road:tiger:1101842226186-0,Winfield Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,863.7,100,geometric_exposure,0.35
+138,uf:road:tiger:1101842229850-0,Grandview St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,862.5,100,geometric_exposure,0.35
+139,uf:road:tiger:1101841939879-0,Fannin St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,860.1,68.06,geometric_exposure,0.35
+140,uf:road:tiger:1106039035096-0,Dowling St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,843.8,17.48,geometric_exposure,0.35
+141,uf:road:tiger:1101842246529-0,Northington St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,840.6,90.96,geometric_exposure,0.35
+142,uf:road:tiger:1101842251585-0,Macnaughton Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,838.5,100,geometric_exposure,0.35
+143,uf:road:tiger:1101842207226-0,Parnell St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,837.5,100,geometric_exposure,0.35
+144,uf:road:tiger:1101842039719-0,Elysian St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,821.2,13.77,geometric_exposure,0.35
+145,uf:road:tiger:1101842210838-0,Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,819,100,geometric_exposure,0.35
+146,uf:road:tiger:1101841704334-0,Duane St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,816.3,81.22,geometric_exposure,0.35
+147,uf:road:tiger:1101842038760-0,Corinth St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,816.3,100,geometric_exposure,0.35
+148,uf:road:tiger:1106039034332-0,Fannin St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,810.4,8.54,geometric_exposure,0.35
+149,uf:road:tiger:1101841689939-0,Comal St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,806.4,65.18,geometric_exposure,0.35
+150,uf:road:tiger:1101842210841-0,Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,805.2,100,geometric_exposure,0.35
+151,uf:road:tiger:1101841939883-0,Fannin St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,801.9,40.13,geometric_exposure,0.35
+152,uf:road:tiger:1104748036824-0,Easthampton Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,798.8,100,geometric_exposure,0.35
+153,uf:road:tiger:1101842220099-0,Fountain St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,798.5,100,geometric_exposure,0.35
+154,uf:road:tiger:1101842039429-0,Doulton Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,793.3,100,geometric_exposure,0.35
+155,uf:road:tiger:1101842239288-0,Longmeadow St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,793.1,100,geometric_exposure,0.35
+156,uf:road:tiger:1101842039632-0,Elberta St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,792.5,85.89,geometric_exposure,0.35
+157,uf:road:tiger:1106039035081-0,Main St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,790,7.96,geometric_exposure,0.35
+158,uf:road:tiger:1101842239986-0,Northridge Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,789.4,100,geometric_exposure,0.35
+159,uf:road:tiger:1101842224146-0,Ridgeway Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,788,100,geometric_exposure,0.35
+160,uf:road:tiger:1101841447018-0,State Hwy 288,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,787.5,90.7,geometric_exposure,0.35
+161,uf:road:tiger:1101842249040-0,Willow Glen Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,786.1,100,geometric_exposure,0.35
+162,uf:road:tiger:1104470135741-0,Lakes at 610 Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,779.8,75.58,geometric_exposure,0.35
+163,uf:road:tiger:1101842210775-0,Belarbor St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,776.8,100,geometric_exposure,0.35
+164,uf:road:tiger:1101841938402-0,Canyon St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,763.2,100,geometric_exposure,0.35
+165,uf:road:tiger:1101842224580-0,Schevers St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,736.5,77.76,geometric_exposure,0.35
+166,uf:road:tiger:1101841965961-0,Vasser Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,728,64.25,geometric_exposure,0.35
+167,uf:road:tiger:1101842220895-0,Hirondel St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,726,100,geometric_exposure,0.35
+168,uf:road:tiger:1101842242638-0,White Rock St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,725.8,100,geometric_exposure,0.35
+169,uf:road:tiger:1101842238420-0,Harrisburg Blvd,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,716.9,9.43,geometric_exposure,0.35
+170,uf:road:tiger:1103691637901-0,Hamilton St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,714.2,100,geometric_exposure,0.35
+171,uf:road:tiger:1101842209006-0,Theresa St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,712.6,86.09,geometric_exposure,0.35
+172,uf:road:tiger:1101842254803-0,Lantern Point Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,710.6,100,geometric_exposure,0.35
+173,uf:road:tiger:1101841734774-0,Hondo St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,710.3,100,geometric_exposure,0.35
+174,uf:road:tiger:1102970389035-0,Preston St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,708.1,43.01,geometric_exposure,0.35
+175,uf:road:tiger:1101841938802-0,Coffee St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,700.2,49.78,geometric_exposure,0.35
+176,uf:road:tiger:1101842397103-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,698.2,100,geometric_exposure,0.35
+177,uf:road:tiger:1101841733395-0,Heron Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,696.6,100,geometric_exposure,0.35
+178,uf:road:tiger:1101841939183-0,Danube St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,696.5,86.97,geometric_exposure,0.35
+179,uf:road:tiger:1101842207445-0,Prairie St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,692.4,56.98,geometric_exposure,0.35
+180,uf:road:tiger:1102431020478-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,692.3,77.56,geometric_exposure,0.35
+181,uf:road:tiger:1101842239987-0,Northridge Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,687.4,100,geometric_exposure,0.35
+182,uf:road:tiger:1101842229638-0,Gladstone St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,685.4,100,geometric_exposure,0.35
+183,uf:road:tiger:1103691586712-0,Ave de Las Americas,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,679.9,96.06,geometric_exposure,0.35
+184,uf:road:tiger:1101842228650-0,Davenport St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,669.4,100,geometric_exposure,0.35
+185,uf:road:tiger:1101841647386-0,Aledo St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,668.4,100,geometric_exposure,0.35
+186,uf:road:tiger:1103691563441-0,Walker St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,664.7,35.36,geometric_exposure,0.35
+187,uf:road:tiger:1101842229560-0,Galesburg St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,664.5,100,geometric_exposure,0.35
+188,uf:road:tiger:1101841938748-0,Cicada Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,663.8,88.21,geometric_exposure,0.35
+189,uf:road:tiger:1101842231077-0,Knoxville St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,662.7,100,geometric_exposure,0.35
+190,uf:road:tiger:1101842234891-0,Van Fleet St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,656.8,61.87,geometric_exposure,0.35
+191,uf:road:tiger:1101842228648-0,Davenport St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,651.8,100,geometric_exposure,0.35
+192,uf:road:tiger:1101842397677-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,648,100,geometric_exposure,0.35
+193,uf:road:tiger:1104471196098-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,647.3,100,geometric_exposure,0.35
+194,uf:road:tiger:1101842255512-0,N Saint Charles St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,644.6,100,geometric_exposure,0.35
+195,uf:road:tiger:1101842222617-0,McKinley St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,639.9,100,geometric_exposure,0.35
+196,uf:road:tiger:1104755476385-0,McKinney St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,638,18.82,geometric_exposure,0.35
+197,uf:road:tiger:1101842220896-0,Hirondel St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,637.8,100,geometric_exposure,0.35
+198,uf:road:tiger:1101842235426-0,Windemere St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,637,100,geometric_exposure,0.35
+199,uf:road:tiger:1101842239902-0,Myrtlewood St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,636.4,100,geometric_exposure,0.35
+200,uf:road:tiger:11021364649495-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,627.7,100,geometric_exposure,0.35
+201,uf:road:tiger:1101842234892-0,Van Fleet St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,624,100,geometric_exposure,0.35
+202,uf:road:tiger:1104742626617-0,Saint Charles St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,614.4,47.24,geometric_exposure,0.35
+203,uf:road:tiger:1101842196170-0,Niagara St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,613.2,100,geometric_exposure,0.35
+204,uf:road:tiger:1101842225876-0,Westover St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,606,100,geometric_exposure,0.35
+205,uf:road:tiger:1101842037260-0,Bassett St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,605,100,geometric_exposure,0.35
+206,uf:road:tiger:1101841663476-0,Bowen St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,599,100,geometric_exposure,0.35
+207,uf:road:tiger:1101841605265-0,Noel St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,597.5,57.11,geometric_exposure,0.35
+208,uf:road:tiger:1102970389031-0,Preston St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,593.5,100,geometric_exposure,0.35
+209,uf:road:tiger:1101842039222-0,Delilah St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,593.2,100,geometric_exposure,0.35
+210,uf:road:tiger:1101841942164-0,Magnet St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,590.4,100,geometric_exposure,0.35
+211,uf:road:tiger:1101842152627-0,Mansard St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,589.9,100,geometric_exposure,0.35
+212,uf:road:tiger:1105321050660-0,Sarah St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,589.3,100,geometric_exposure,0.35
+213,uf:road:tiger:1101842238606-0,Hollybrook Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,588.2,77.03,geometric_exposure,0.35
+214,uf:road:tiger:1101841689937-0,Comal St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,571.6,100,geometric_exposure,0.35
+215,uf:road:tiger:1101842209486-0,W Village Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,568.5,100,geometric_exposure,0.35
+216,uf:road:tiger:1102429530584-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,567.9,100,geometric_exposure,0.35
+217,uf:road:tiger:1101842209679-0,S Wayside Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,567.6,45.21,geometric_exposure,0.35
+218,uf:road:tiger:1101842392004-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,565.7,100,geometric_exposure,0.35
+219,uf:road:tiger:1101842224196-0,Rockford Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,562.3,100,geometric_exposure,0.35
+220,uf:road:tiger:1101841939211-0,Darnay Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,559.9,100,geometric_exposure,0.35
+221,uf:road:tiger:1101842234424-0,Sunflower St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,554.5,100,geometric_exposure,0.35
+222,uf:road:tiger:1108476180737-0,,S1780,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,554.1,100,geometric_exposure,0.35
+223,uf:road:tiger:1104462740912-0,Hamill Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,553.2,67.77,geometric_exposure,0.35
+224,uf:road:tiger:1101841680883-0,Chain St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,550.2,100,geometric_exposure,0.35
+225,uf:road:tiger:1101842210338-0,Angleton St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,545.3,100,geometric_exposure,0.35
+226,uf:road:tiger:1101841940200-0,Garrow St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,544.5,51.64,geometric_exposure,0.35
+227,uf:road:tiger:1104486182824-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,544.1,100,geometric_exposure,0.35
+228,uf:road:tiger:1101842392080-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,541.5,100,geometric_exposure,0.35
+229,uf:road:tiger:1105312400231-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,540.1,100,geometric_exposure,0.35
+230,uf:road:tiger:1101842225579-0,Vera Lou St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,539.5,100,geometric_exposure,0.35
+231,uf:road:tiger:1101842238579-0,Holly Hall St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,538.1,21.11,geometric_exposure,0.35
+232,uf:road:tiger:1101841649412-0,Alvin St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,537.2,100,geometric_exposure,0.35
+233,uf:road:tiger:1104486182830-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,535.3,100,geometric_exposure,0.35
+234,uf:road:tiger:1101842222628-0,McKinney St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,535,38.05,geometric_exposure,0.35
+235,uf:road:tiger:1103717645255-0,Old Main St Loop Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,533.4,100,geometric_exposure,0.35
+236,uf:road:tiger:11015504130699-0,I- 69 Hov,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,527,1.67,geometric_exposure,0.35
+237,uf:road:tiger:1105535089368-0,Hwy 59 Hov,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,527,10.18,geometric_exposure,0.35
+238,uf:road:tiger:1102429441819-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,521.4,100,geometric_exposure,0.35
+239,uf:road:tiger:1101842392075-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,519.5,100,geometric_exposure,0.35
+240,uf:road:tiger:1101842245530-0,Interchange Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,517.9,100,geometric_exposure,0.35
+241,uf:road:tiger:1101842222058-0,Live Oak St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,517.2,38.34,geometric_exposure,0.35
+242,uf:road:tiger:1101842039884-0,Fantasy Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,516.3,100,geometric_exposure,0.35
+243,uf:road:tiger:1101841447012-0,State Hwy 288,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,513.5,92.98,geometric_exposure,0.35
+244,uf:road:tiger:1101842208022-0,Runnels St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,510.7,100,geometric_exposure,0.35
+245,uf:road:tiger:1101842039596-0,Edfield St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,509.3,100,geometric_exposure,0.35
+246,uf:road:tiger:1101841733392-0,Heron Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,508.9,100,geometric_exposure,0.35
+247,uf:road:tiger:1101842398212-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,508.8,100,geometric_exposure,0.35
+248,uf:road:tiger:1101841765945-0,McKee St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,508.3,58.02,geometric_exposure,0.35
+249,uf:road:tiger:1101842231751-0,Mayflower St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,507.2,100,geometric_exposure,0.35
+250,uf:road:tiger:1102430817195-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,502.7,100,geometric_exposure,0.35
+251,uf:road:tiger:1101842039595-0,Edfield St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,502.2,100,geometric_exposure,0.35
+252,uf:road:tiger:1101842231752-0,Mayflower St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,501.7,100,geometric_exposure,0.35
+253,uf:road:tiger:1104357961220-0,Lingonberry St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,501.7,100,geometric_exposure,0.35
+254,uf:road:tiger:1101841838919-0,Teton St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,500.7,100,geometric_exposure,0.35
+255,uf:road:tiger:1105317297695-0,Capitol St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,500.5,100,geometric_exposure,0.35
+256,uf:road:tiger:1101841942236-0,Mariah St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,496.5,100,geometric_exposure,0.35
+257,uf:road:tiger:1101842233397-0,Rock Rose St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,494.2,100,geometric_exposure,0.35
+258,uf:road:tiger:1102324345284-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,490.6,100,geometric_exposure,0.35
+259,uf:road:tiger:1101842396569-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,484.7,100,geometric_exposure,0.35
+260,uf:road:tiger:1101842235329-0,Wild Pine Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,483.1,89.57,geometric_exposure,0.35
+261,uf:road:tiger:1104486182828-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,474.7,60.51,geometric_exposure,0.35
+262,uf:road:tiger:1104486182808-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,468.3,100,geometric_exposure,0.35
+263,uf:road:tiger:1101841748110-0,Lamar St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,467.1,30.97,geometric_exposure,0.35
+264,uf:road:tiger:1105317297693-0,Rusk St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,465.3,77.3,geometric_exposure,0.35
+265,uf:road:tiger:1101841940794-0,Hearth Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,459.9,100,geometric_exposure,0.35
+266,uf:road:tiger:1108476180736-0,,S1780,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,459.7,100,geometric_exposure,0.35
+267,uf:road:tiger:1101842392081-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,457.6,100,geometric_exposure,0.35
+268,uf:road:tiger:1101842392082-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,456.9,100,geometric_exposure,0.35
+269,uf:road:tiger:1101842396561-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,455.2,100,geometric_exposure,0.35
+270,uf:road:tiger:1101841938783-0,Clover St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,446.2,100,geometric_exposure,0.35
+271,uf:road:tiger:1101842249970-0,Center Point Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,446,91.27,geometric_exposure,0.35
+272,uf:road:tiger:1101842211707-0,Brollier St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,441.7,100,geometric_exposure,0.35
+273,uf:road:tiger:1109056241637-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,439,100,geometric_exposure,0.35
+274,uf:road:tiger:1101842222076-0,N Live Oak St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,438.7,100,geometric_exposure,0.35
+275,uf:road:tiger:1101842396756-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,438.4,100,geometric_exposure,0.35
+276,uf:road:tiger:1101842207227-0,Parnell St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,431.2,100,geometric_exposure,0.35
+277,uf:road:tiger:1101842396796-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,427.8,100,geometric_exposure,0.35
+278,uf:road:tiger:1101842261780-0,Loop Fwy,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,425.8,44,geometric_exposure,0.35
+279,uf:road:tiger:1101841939263-0,N Delano St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,422.8,100,geometric_exposure,0.35
+280,uf:road:tiger:1101842397275-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,420,100,geometric_exposure,0.35
+281,uf:road:tiger:1105332536499-0,Lauder Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,419.9,6.68,geometric_exposure,0.35
+282,uf:road:tiger:1101842231753-0,Mayflower St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,417.4,100,geometric_exposure,0.35
+283,uf:road:tiger:1104742625318-0,Lamar St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,414.5,24.64,geometric_exposure,0.35
+284,uf:road:tiger:1101842227142-0,Big Sandy,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,409.4,100,geometric_exposure,0.35
+285,uf:road:tiger:1101842396746-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,407.7,100,geometric_exposure,0.35
+286,uf:road:tiger:1102429673294-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,407.7,100,geometric_exposure,0.35
+287,uf:road:tiger:1105317297804-0,Bastrop St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,406.8,100,geometric_exposure,0.35
+288,uf:road:tiger:1101841713088-0,Enoch,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,405.5,100,geometric_exposure,0.35
+289,uf:road:tiger:1101841941333-0,S Jensen Dr,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,405.5,100,geometric_exposure,0.35
+290,uf:road:tiger:1101842039770-0,Engelke St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,405.2,33.62,geometric_exposure,0.35
+291,uf:road:tiger:1101841939868-0,Fannin,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,402.4,100,geometric_exposure,0.35
+292,uf:road:tiger:1101842388880-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,401.3,100,geometric_exposure,0.35
+293,uf:road:tiger:1101841622983-0,Ruiz St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,400.5,100,geometric_exposure,0.35
+294,uf:road:tiger:1103691563440-0,Walker St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,400,100,geometric_exposure,0.35
+295,uf:road:tiger:1101842232832-0,Pine Park Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,399.5,100,geometric_exposure,0.35
+296,uf:road:tiger:1101841941348-0,Jester St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,396.2,97.27,geometric_exposure,0.35
+297,uf:road:tiger:1101841463832-0,Ann St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,394,100,geometric_exposure,0.35
+298,uf:road:tiger:1104486182885-0,US Hwy 59,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,393.2,100,geometric_exposure,0.35
+299,uf:road:tiger:1101842396910-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,393.1,100,geometric_exposure,0.35
+300,uf:road:tiger:1101841637547-0,West Dr,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,391.9,100,geometric_exposure,0.35
+301,uf:road:tiger:1101842241652-0,Saint Charles St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,391.1,100,geometric_exposure,0.35
+302,uf:road:tiger:1104486151179-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,390.7,100,geometric_exposure,0.35
+303,uf:road:tiger:1101842393283-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,388.9,100,geometric_exposure,0.35
+304,uf:road:tiger:1101841772101-0,N Nagle St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,388.7,77.72,geometric_exposure,0.35
+305,uf:road:tiger:1101842037247-0,W Bartell Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,388,100,geometric_exposure,0.35
+306,uf:road:tiger:1101842244215-0,Countrywood Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,387.3,100,geometric_exposure,0.35
+307,uf:road:tiger:1105312400232-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,386.8,100,geometric_exposure,0.35
+308,uf:road:tiger:1101841647390-0,Aledo St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,381,100,geometric_exposure,0.35
+309,uf:road:tiger:1102323713089-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,379.8,100,geometric_exposure,0.35
+310,uf:road:tiger:1101842231530-0,S Loop East Svc Rd,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,379.7,32.35,geometric_exposure,0.35
+311,uf:road:tiger:1101841780569-0,Panay Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,379.6,100,geometric_exposure,0.35
+312,uf:road:tiger:1101842225054-0,Sterling St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,379.4,100,geometric_exposure,0.35
+313,uf:road:tiger:1101842229559-0,Galesburg St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,379.4,100,geometric_exposure,0.35
+314,uf:road:tiger:1101842039696-0,Elmwood St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,379.2,100,geometric_exposure,0.35
+315,uf:road:tiger:1101842222017-0,Linkwood Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,376.6,45.33,geometric_exposure,0.35
+316,uf:road:tiger:1101841680879-0,Chain St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,375.5,100,geometric_exposure,0.35
+317,uf:road:tiger:1101841938049-0,Boreas Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,374.8,86.49,geometric_exposure,0.35
+318,uf:road:tiger:1101841942159-0,Maggie St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,369.4,100,geometric_exposure,0.35
+319,uf:road:tiger:1105319782901-0,Cambridge St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,364.3,12.9,geometric_exposure,0.35
+320,uf:road:tiger:1106047310674-0,N Chenevert St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,363.9,100,geometric_exposure,0.35
+321,uf:road:tiger:1102429439546-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,363.6,100,geometric_exposure,0.35
+322,uf:road:tiger:1101842246061-0,Longmeadow St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,363.1,100,geometric_exposure,0.35
+323,uf:road:tiger:1101841771938-0,Nagle St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,363,30.97,geometric_exposure,0.35
+324,uf:road:tiger:1102430858511-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,360.8,100,geometric_exposure,0.35
+325,uf:road:tiger:1101842397570-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,359.5,100,geometric_exposure,0.35
+326,uf:road:tiger:1104486182815-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,354.7,67.89,geometric_exposure,0.35
+327,uf:road:tiger:1101842231076-0,Knoxville St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,354.6,100,geometric_exposure,0.35
+328,uf:road:tiger:1102429673313-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,353.5,100,geometric_exposure,0.35
+329,uf:road:tiger:1101842207723-0,Redfern Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,352.2,100,geometric_exposure,0.35
+330,uf:road:tiger:1101842394981-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,351,100,geometric_exposure,0.35
+331,uf:road:tiger:1101842220387-0,Glenrose St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,350.4,100,geometric_exposure,0.35
+332,uf:road:tiger:1101842037439-0,Belmark St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,350.4,54.21,geometric_exposure,0.35
+333,uf:road:tiger:1101842213154-0,El Mundo St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,349.5,45.22,geometric_exposure,0.35
+334,uf:road:tiger:1101842101893-0,Kewanee St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,348,100,geometric_exposure,0.35
+335,uf:road:tiger:1101841655271-0,Baker St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,345.7,100,geometric_exposure,0.35
+336,uf:road:tiger:11039085463663-0,Bayou Parkview Dr,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,343.7,100,geometric_exposure,0.35
+337,uf:road:tiger:1104485452117-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,343.3,100,geometric_exposure,0.35
+338,uf:road:tiger:1108476019196-0,,S1780,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,342.8,100,geometric_exposure,0.35
+339,uf:road:tiger:1101842397111-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,341.5,100,geometric_exposure,0.35
+340,uf:road:tiger:1101841939697-0,El Rio St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,341.3,40.95,geometric_exposure,0.35
+341,uf:road:tiger:1101842259520-0,Northwood Forest Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,340.9,100,geometric_exposure,0.35
+342,uf:road:tiger:1104486193434-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,339.4,100,geometric_exposure,0.35
+343,uf:road:tiger:1101842223031-0,Newberry St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,339.2,100,geometric_exposure,0.35
+344,uf:road:tiger:1102429439534-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,337.3,100,geometric_exposure,0.35
+345,uf:road:tiger:1104485841384-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,336,100,geometric_exposure,0.35
+346,uf:road:tiger:1101842231577-0,Lyndhurst Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,335.8,100,geometric_exposure,0.35
+347,uf:road:tiger:1101842210777-0,Belarbor St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,335,100,geometric_exposure,0.35
+348,uf:road:tiger:1101842247716-0,N San Jacinto St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,332.7,65.34,geometric_exposure,0.35
+349,uf:road:tiger:1104486151191-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,331.9,100,geometric_exposure,0.35
+350,uf:road:tiger:1104470396724-0,Hutchins St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,331.2,10.44,geometric_exposure,0.35
+351,uf:road:tiger:1101842222475-0,Mariposa St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,330.9,100,geometric_exposure,0.35
+352,uf:road:tiger:1101841939262-0,Delano St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,330.3,100,geometric_exposure,0.35
+353,uf:road:tiger:1102430891592-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,329.7,100,geometric_exposure,0.35
+354,uf:road:tiger:1101842396885-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,325.8,100,geometric_exposure,0.35
+355,uf:road:tiger:1101841771950-0,Nagle St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,323.8,100,geometric_exposure,0.35
+356,uf:road:tiger:1101841762010-0,Marcy Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,322.7,100,geometric_exposure,0.35
+357,uf:road:tiger:1101842251840-0,Orange Grove Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,321.1,14.03,geometric_exposure,0.35
+358,uf:road:tiger:1104486182812-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,320.6,58.64,geometric_exposure,0.35
+359,uf:road:tiger:1101842397482-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,318.9,100,geometric_exposure,0.35
+360,uf:road:tiger:1104486193451-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,318.8,100,geometric_exposure,0.35
+361,uf:road:tiger:11019626447869-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,318.3,100,geometric_exposure,0.35
+362,uf:road:tiger:1101842210784-0,Belcrest St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,318,54.06,geometric_exposure,0.35
+363,uf:road:tiger:1104485446577-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,317.6,100,geometric_exposure,0.35
+364,uf:road:tiger:1101842222106-0,Lockhart,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,317.3,100,geometric_exposure,0.35
+365,uf:road:tiger:1101842397350-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,316.6,100,geometric_exposure,0.35
+366,uf:road:tiger:1101842223581-0,Pensdale St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,314.3,100,geometric_exposure,0.35
+367,uf:road:tiger:1101842227584-0,Broadmead Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,314,29.35,geometric_exposure,0.35
+368,uf:road:tiger:1101842210778-0,Belarbor St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,314,55.39,geometric_exposure,0.35
+369,uf:road:tiger:1101841943837-0,Regent St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,311.8,100,geometric_exposure,0.35
+370,uf:road:tiger:1101841838930-0,Teton St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,311.2,100,geometric_exposure,0.35
+371,uf:road:tiger:1101842392018-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,311.1,100,geometric_exposure,0.35
+372,uf:road:tiger:1103691570311-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,310.1,100,geometric_exposure,0.35
+373,uf:road:tiger:1101842397307-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,309.9,100,geometric_exposure,0.35
+374,uf:road:tiger:1101842224193-0,Rockford Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,307.8,100,geometric_exposure,0.35
+375,uf:road:tiger:1101842244870-0,Glenhollow Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,307.5,100,geometric_exposure,0.35
+376,uf:road:tiger:1105312344650-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,306.8,91.81,geometric_exposure,0.35
+377,uf:road:tiger:1101842233693-0,Sandhurst Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,306.3,100,geometric_exposure,0.35
+378,uf:road:tiger:1102429790412-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,304.4,100,geometric_exposure,0.35
+379,uf:road:tiger:1101841473219-0,Kay Cir,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,304.2,100,geometric_exposure,0.35
+380,uf:road:tiger:1101842225875-0,Westover St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,301.8,47.95,geometric_exposure,0.35
+381,uf:road:tiger:1101842398380-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,300.7,100,geometric_exposure,0.35
+382,uf:road:tiger:1101842080473-0,Jackson St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,299.3,100,geometric_exposure,0.35
+383,uf:road:tiger:1102323713480-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,297.8,100,geometric_exposure,0.35
+384,uf:road:tiger:1101842234046-0,Southbank,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,297.7,100,geometric_exposure,0.35
+385,uf:road:tiger:1101842396912-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,294.8,100,geometric_exposure,0.35
+386,uf:road:tiger:1101842390994-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,294.4,100,geometric_exposure,0.35
+387,uf:road:tiger:1104485452116-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,293.5,60.66,geometric_exposure,0.35
+388,uf:road:tiger:1101841765963-0,McNee Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,293.4,47.89,geometric_exposure,0.35
+389,uf:road:tiger:1102325647141-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,290.6,100,geometric_exposure,0.35
+390,uf:road:tiger:1101842397891-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,290.4,100,geometric_exposure,0.35
+391,uf:road:tiger:1105317297805-0,Bastrop St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,289.2,16.25,geometric_exposure,0.35
+392,uf:road:tiger:1102431022007-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,287.5,100,geometric_exposure,0.35
+393,uf:road:tiger:1101842210105-0,Wortham Way,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,286.8,100,geometric_exposure,0.35
+394,uf:road:tiger:1105312400233-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,286.6,100,geometric_exposure,0.35
+395,uf:road:tiger:1102325643167-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,283.9,100,geometric_exposure,0.35
+396,uf:road:tiger:1101842208019-0,Runnels,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,283.5,100,geometric_exposure,0.35
+397,uf:road:tiger:1101842234893-0,Van Fleet St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,283.1,38.4,geometric_exposure,0.35
+398,uf:road:tiger:1101841689942-0,Comal St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,282.3,100,geometric_exposure,0.35
+399,uf:road:tiger:1104469899566-0,Hirsch Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,282.2,2.39,geometric_exposure,0.35
+400,uf:road:tiger:11021364649494-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,278.7,100,geometric_exposure,0.35
+401,uf:road:tiger:1101842396739-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,277.2,100,geometric_exposure,0.35
+402,uf:road:tiger:1105321579127-0,Dallas St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,277.1,18.37,geometric_exposure,0.35
+403,uf:road:tiger:1102324367882-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,276.8,100,geometric_exposure,0.35
+404,uf:road:tiger:1105599206794-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,276.5,100,geometric_exposure,0.35
+405,uf:road:tiger:1101841788397-0,E Point Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,275.9,72.28,geometric_exposure,0.35
+406,uf:road:tiger:1101842396741-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,275.1,100,geometric_exposure,0.35
+407,uf:road:tiger:1104485276751-0,Dallas St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,274.1,16.83,geometric_exposure,0.35
+408,uf:road:tiger:1101842396753-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,273.4,100,geometric_exposure,0.35
+409,uf:road:tiger:1101842220880-0,Hillside Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,272.2,70.2,geometric_exposure,0.35
+410,uf:road:tiger:11019626447872-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,272.1,100,geometric_exposure,0.35
+411,uf:road:tiger:11039080245355-0,Lowden St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,271.6,100,geometric_exposure,0.35
+412,uf:road:tiger:1101842211468-0,Bluegate St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,271,53.18,geometric_exposure,0.35
+413,uf:road:tiger:1101842231529-0,S Loop East Svc Rd,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,270.5,100,geometric_exposure,0.35
+414,uf:road:tiger:1101842235202-0,Westridge,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,270.4,41.1,geometric_exposure,0.35
+415,uf:road:tiger:1101841944112-0,Sachar St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,268.3,62.32,geometric_exposure,0.35
+416,uf:road:tiger:1101842037415-0,Beldart St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,267.7,41.68,geometric_exposure,0.35
+417,uf:road:tiger:1101841713049-0,N Ennis St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,267.3,63.14,geometric_exposure,0.35
+418,uf:road:tiger:1101842235425-0,Windemere St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,266.6,100,geometric_exposure,0.35
+419,uf:road:tiger:1101842228031-0,Celestial Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,265,100,geometric_exposure,0.35
+420,uf:road:tiger:1101842080744-0,N Jackson St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,263.5,100,geometric_exposure,0.35
+421,uf:road:tiger:1101842388957-0,,S1780,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,262.3,100,geometric_exposure,0.35
+422,uf:road:tiger:1101842391863-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,258,100,geometric_exposure,0.35
+423,uf:road:tiger:1104742623662-0,Saint Emanuel St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,257.7,14.24,geometric_exposure,0.35
+424,uf:road:tiger:1101842388771-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,257.7,100,geometric_exposure,0.35
+425,uf:road:tiger:1101842397351-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,256.9,100,geometric_exposure,0.35
+426,uf:road:tiger:1101842396581-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,256.7,100,geometric_exposure,0.35
+427,uf:road:tiger:1103691607753-0,Hutchins St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,255.8,100,geometric_exposure,0.35
+428,uf:road:tiger:1102429439809-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,254.3,100,geometric_exposure,0.35
+429,uf:road:tiger:11021364649496-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,250.6,100,geometric_exposure,0.35
+430,uf:road:tiger:1103578762377-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,249.4,100,geometric_exposure,0.35
+431,uf:road:tiger:1104486182814-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,249.4,61.53,geometric_exposure,0.35
+432,uf:road:tiger:1102323674686-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,249.2,100,geometric_exposure,0.35
+433,uf:road:tiger:1104486194601-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,245.3,100,geometric_exposure,0.35
+434,uf:road:tiger:1105312400230-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,244.7,100,geometric_exposure,0.35
+435,uf:road:tiger:1101842207441-0,Prairie Ave,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,242.7,100,geometric_exposure,0.35
+436,uf:road:tiger:1102429530567-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,242.5,100,geometric_exposure,0.35
+437,uf:road:tiger:1101842397573-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,241.8,100,geometric_exposure,0.35
+438,uf:road:tiger:1101842397286-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,240.8,71.17,geometric_exposure,0.35
+439,uf:road:tiger:1101842220385-0,Glenrose,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,238.4,100,geometric_exposure,0.35
+440,uf:road:tiger:1101842241343-0,Sharondale Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,238.2,100,geometric_exposure,0.35
+441,uf:road:tiger:1101842237153-0,Cloverdale St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,238.1,69.84,geometric_exposure,0.35
+442,uf:road:tiger:1101842396537-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,238,43.48,geometric_exposure,0.35
+443,uf:road:tiger:1101841801256-0,Rubin St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,237.9,100,geometric_exposure,0.35
+444,uf:road:tiger:1101842220388-0,Glenrose St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,237.7,100,geometric_exposure,0.35
+445,uf:road:tiger:1102325356222-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,237.3,100,geometric_exposure,0.35
+446,uf:road:tiger:1101842233571-0,Safeguard St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,236.4,100,geometric_exposure,0.35
+447,uf:road:tiger:1104485822380-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,234.3,100,geometric_exposure,0.35
+448,uf:road:tiger:1101841939260-0,Delano St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,234.2,18.26,geometric_exposure,0.35
+449,uf:road:tiger:1101842397571-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,234,100,geometric_exposure,0.35
+450,uf:road:tiger:1101841607573-0,Odom Blvd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,233.9,100,geometric_exposure,0.35
+451,uf:road:tiger:1105321557189-0,Vera Lou St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,231.6,100,geometric_exposure,0.35
+452,uf:road:tiger:1101842236277-0,Blue Haven Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,230,100,geometric_exposure,0.35
+453,uf:road:tiger:1102430045869-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,228.3,100,geometric_exposure,0.35
+454,uf:road:tiger:1104486182829-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,226.5,100,geometric_exposure,0.35
+455,uf:road:tiger:1101842039698-0,Elmwood St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,223.6,100,geometric_exposure,0.35
+456,uf:road:tiger:1102325650494-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,223.2,100,geometric_exposure,0.35
+457,uf:road:tiger:1101842397526-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,222.1,100,geometric_exposure,0.35
+458,uf:road:tiger:1101842251154-0,Independence St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,221.9,81.43,geometric_exposure,0.35
+459,uf:road:tiger:1101842225055-0,Sterling St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,221.2,100,geometric_exposure,0.35
+460,uf:road:tiger:1102431027891-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,221,100,geometric_exposure,0.35
+461,uf:road:tiger:1101842397572-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,219.9,100,geometric_exposure,0.35
+462,uf:road:tiger:1101842398097-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,219.3,100,geometric_exposure,0.35
+463,uf:road:tiger:1101842396535-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,219.1,42.45,geometric_exposure,0.35
+464,uf:road:tiger:1101842224140-0,Ridgeway Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,218.7,53.04,geometric_exposure,0.35
+465,uf:road:tiger:1101842228115-0,Chatfield St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,216.4,100,geometric_exposure,0.35
+466,uf:road:tiger:1101842396541-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,215.6,54.04,geometric_exposure,0.35
+467,uf:road:tiger:1102323695217-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,215.3,100,geometric_exposure,0.35
+468,uf:road:tiger:1102323943466-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,214.4,100,geometric_exposure,0.35
+469,uf:road:tiger:1101841542572-0,East Dr,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,213,100,geometric_exposure,0.35
+470,uf:road:tiger:1101842251616-0,Mary Francis St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,211.4,33.41,geometric_exposure,0.35
+471,uf:road:tiger:1106040339470-0,Sperber Ln,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,209.5,100,geometric_exposure,0.35
+472,uf:road:tiger:1101842210877-0,Belneath St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,208.8,100,geometric_exposure,0.35
+473,uf:road:tiger:1101842143532-0,Lottman St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,208.7,100,geometric_exposure,0.35
+474,uf:road:tiger:1102430858529-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,205.9,100,geometric_exposure,0.35
+475,uf:road:tiger:1104485452120-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,205.7,100,geometric_exposure,0.35
+476,uf:road:tiger:1109056241912-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,204.9,100,geometric_exposure,0.35
+477,uf:road:tiger:1101842212616-0,N Crawford St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,203,100,geometric_exposure,0.35
+478,uf:road:tiger:1101842081817-0,Jarmese St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,203,100,geometric_exposure,0.35
+479,uf:road:tiger:1101842208412-0,Sherman St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,202.5,87.44,geometric_exposure,0.35
+480,uf:road:tiger:1101842228126-0,Chenevert St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,202.5,100,geometric_exposure,0.35
+481,uf:road:tiger:1101842080481-0,Jackson St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,201.7,100,geometric_exposure,0.35
+482,uf:road:tiger:1101841648822-0,Allen St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,199.2,100,geometric_exposure,0.35
+483,uf:road:tiger:1101842220614-0,N Hamilton St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,198.5,100,geometric_exposure,0.35
+484,uf:road:tiger:1104485452118-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,197.5,100,geometric_exposure,0.35
+485,uf:road:tiger:1101842213283-0,Elmridge St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,195.9,57.6,geometric_exposure,0.35
+486,uf:road:tiger:1101841838921-0,Teton St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,195.1,100,geometric_exposure,0.35
+487,uf:road:tiger:1101841760160-0,Magic Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,192.8,100,geometric_exposure,0.35
+488,uf:road:tiger:1103691567328-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,190.8,100,geometric_exposure,0.35
+489,uf:road:tiger:1102325647726-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,189.8,100,geometric_exposure,0.35
+490,uf:road:tiger:1101842038858-0,Crieffe Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,188.5,42.2,geometric_exposure,0.35
+491,uf:road:tiger:1101842207475-0,Preston St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,186.8,78.56,geometric_exposure,0.35
+492,uf:road:tiger:1101842398095-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,185.9,100,geometric_exposure,0.35
+493,uf:road:tiger:1101841788204-0,S Point Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,185.9,32.55,geometric_exposure,0.35
+494,uf:road:tiger:1101841944145-0,Saltus St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,185.6,100,geometric_exposure,0.35
+495,uf:road:tiger:1101842398098-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,185.4,100,geometric_exposure,0.35
+496,uf:road:tiger:1101842164779-0,Mc Call,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,182.9,61.31,geometric_exposure,0.35
+497,uf:road:tiger:1102429671343-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,182.8,100,geometric_exposure,0.35
+498,uf:road:tiger:1102429671335-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,182,100,geometric_exposure,0.35
+499,uf:road:tiger:1102429571891-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,181.8,87.4,geometric_exposure,0.35
+500,uf:road:tiger:1101842392090-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,181.2,100,geometric_exposure,0.35
+501,uf:road:tiger:1101842050138-0,Hawkins St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,181,54.91,geometric_exposure,0.35
+502,uf:road:tiger:1101841689676-0,Colby St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,180.8,100,geometric_exposure,0.35
+503,uf:road:tiger:1101842224183-0,Rochdale St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,178.7,78.04,geometric_exposure,0.35
+504,uf:road:tiger:1102430858491-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,178.5,100,geometric_exposure,0.35
+505,uf:road:tiger:1102429441620-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,178.1,100,geometric_exposure,0.35
+506,uf:road:tiger:1101842220592-0,Hamilton,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,177.8,100,geometric_exposure,0.35
+507,uf:road:tiger:11019626447874-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,177.2,100,geometric_exposure,0.35
+508,uf:road:tiger:1101841940746-0,Hatton St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,177.1,38.24,geometric_exposure,0.35
+509,uf:road:tiger:1101842398919-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,176.6,100,geometric_exposure,0.35
+510,uf:road:tiger:1101841942194-0,Mallow St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,176.1,14.53,geometric_exposure,0.35
+511,uf:road:tiger:1102323466630-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,175.8,100,geometric_exposure,0.35
+512,uf:road:tiger:1104486158669-0,US Hwy 59,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,175.7,100,geometric_exposure,0.35
+513,uf:road:tiger:1105533824557-0,I- 69 Hov,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,175.7,100,geometric_exposure,0.35
+514,uf:road:tiger:1104486182865-0,Hwy 59 Hov,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,175.7,100,geometric_exposure,0.35
+515,uf:road:tiger:1101842386680-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,175.4,100,geometric_exposure,0.35
+516,uf:road:tiger:1106040339927-0,Riley Ln,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,175.4,100,geometric_exposure,0.35
+517,uf:road:tiger:1101842396797-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,174.8,100,geometric_exposure,0.35
+518,uf:road:tiger:1101842038750-0,Cordier Ct,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,174.6,100,geometric_exposure,0.35
+519,uf:road:tiger:1101842222040-0,Live Oak Aly,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,174.3,100,geometric_exposure,0.35
+520,uf:road:tiger:1102324368909-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,173.9,100,geometric_exposure,0.35
+521,uf:road:tiger:1101842249042-0,Willow Glen Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,173.4,38.26,geometric_exposure,0.35
+522,uf:road:tiger:1102323698655-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,173.3,100,geometric_exposure,0.35
+523,uf:road:tiger:1101841617730-0,Race St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,173.1,100,geometric_exposure,0.35
+524,uf:road:tiger:1102324369056-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,173.1,100,geometric_exposure,0.35
+525,uf:road:tiger:1103292506846-0,Pemberton Trce,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,172.5,100,geometric_exposure,0.35
+526,uf:road:tiger:1101842213324-0,Etheline Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,172.3,18.15,geometric_exposure,0.35
+527,uf:road:tiger:1101842225056-0,Sterling St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,172.2,100,geometric_exposure,0.35
+528,uf:road:tiger:1102323803775-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,172.1,100,geometric_exposure,0.35
+529,uf:road:tiger:1101842392020-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,172,100,geometric_exposure,0.35
+530,uf:road:tiger:1101842386883-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,168.8,100,geometric_exposure,0.35
+531,uf:road:tiger:1102431022108-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,167.8,100,geometric_exposure,0.35
+532,uf:road:tiger:1101842231919-0,Middleton St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,167.4,100,geometric_exposure,0.35
+533,uf:road:tiger:1102323771550-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,167.4,100,geometric_exposure,0.35
+534,uf:road:tiger:1102429813147-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,167.2,100,geometric_exposure,0.35
+535,uf:road:tiger:1101841780373-0,N Paige St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,166.8,100,geometric_exposure,0.35
+536,uf:road:tiger:1103691566300-0,Jensen Dr,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,166.6,2.64,geometric_exposure,0.35
+537,uf:road:tiger:1102429790307-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,165.3,100,geometric_exposure,0.35
+538,uf:road:tiger:1101841939867-0,Fannin,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,164.9,100,geometric_exposure,0.35
+539,uf:road:tiger:1101842398093-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,163.6,100,geometric_exposure,0.35
+540,uf:road:tiger:1101842220881-0,Hillside Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,163.2,32.76,geometric_exposure,0.35
+541,uf:road:tiger:1104486182817-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,161.1,62.97,geometric_exposure,0.35
+542,uf:road:tiger:1104486182832-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,159,100,geometric_exposure,0.35
+543,uf:road:tiger:1101842039471-0,Du Bois St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,158.8,100,geometric_exposure,0.35
+544,uf:road:tiger:1101842390965-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,155.6,100,geometric_exposure,0.35
+545,uf:road:tiger:1101842231756-0,Mc Alpine St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,154.8,100,geometric_exposure,0.35
+546,uf:road:tiger:1101842391731-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,150.5,100,geometric_exposure,0.35
+547,uf:road:tiger:1105321153312-0,McAlpine St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,150.3,100,geometric_exposure,0.35
+548,uf:road:tiger:1102323757374-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,150.1,100,geometric_exposure,0.35
+549,uf:road:tiger:1101842231748-0,Mayflower,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,149.1,100,geometric_exposure,0.35
+550,uf:road:tiger:1101842398096-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,148.6,100,geometric_exposure,0.35
+551,uf:road:tiger:1101842390971-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,148.1,100,geometric_exposure,0.35
+552,uf:road:tiger:1102430036757-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,147.3,100,geometric_exposure,0.35
+553,uf:road:tiger:1101842210876-0,Belneath St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,147.3,100,geometric_exposure,0.35
+554,uf:road:tiger:1101842222506-0,Marquita Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,147.1,100,geometric_exposure,0.35
+555,uf:road:tiger:1103580302934-0,Starboard Point Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,146.7,100,geometric_exposure,0.35
+556,uf:road:tiger:1101841942191-0,Mallow,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,146.4,100,geometric_exposure,0.35
+557,uf:road:tiger:1101842037572-0,Bethany Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,146.4,100,geometric_exposure,0.35
+558,uf:road:tiger:1101842383793-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,146.3,100,geometric_exposure,0.35
+559,uf:road:tiger:1101841521850-0,Beau Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,145.6,100,geometric_exposure,0.35
+560,uf:road:tiger:1102323714287-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,145.4,100,geometric_exposure,0.35
+561,uf:road:tiger:1101842397394-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,144.6,100,geometric_exposure,0.35
+562,uf:road:tiger:1102325646122-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,144.2,100,geometric_exposure,0.35
+563,uf:road:tiger:1101842039537-0,Durhill St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,143.5,15.81,geometric_exposure,0.35
+564,uf:road:tiger:1101842390993-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,143.1,100,geometric_exposure,0.35
+565,uf:road:tiger:1101842221957-0,Lee Otis St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,143,100,geometric_exposure,0.35
+566,uf:road:tiger:1103580302169-0,Creekstone Lake Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,142.6,43.75,geometric_exposure,0.35
+567,uf:road:tiger:1101841702708-0,Dosia St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,142.3,100,geometric_exposure,0.35
+568,uf:road:tiger:1102429673302-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,141.8,100,geometric_exposure,0.35
+569,uf:road:tiger:1102430720387-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,141.6,100,geometric_exposure,0.35
+570,uf:road:tiger:1101842394217-0,,S1640,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,141.1,100,geometric_exposure,0.35
+571,uf:road:tiger:1101841733698-0,Hilda St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,140,100,geometric_exposure,0.35
+572,uf:road:tiger:1102430858581-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,139.8,100,geometric_exposure,0.35
+573,uf:road:tiger:1104486162833-0,Hwy 59 Hov,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,139.1,100,geometric_exposure,0.35
+574,uf:road:tiger:11015504130700-0,I- 69 Hov,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,139.1,100,geometric_exposure,0.35
+575,uf:road:tiger:1104486158665-0,US Hwy 59,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,139.1,100,geometric_exposure,0.35
+576,uf:road:tiger:1102430851890-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,138.9,100,geometric_exposure,0.35
+577,uf:road:tiger:1101841965156-0,Travis St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,138.4,3.65,geometric_exposure,0.35
+578,uf:road:tiger:1102323757491-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,138.1,100,geometric_exposure,0.35
+579,uf:road:tiger:1101841780333-0,Paige St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,138,100,geometric_exposure,0.35
+580,uf:road:tiger:1101841942559-0,Middle St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,137.3,25.52,geometric_exposure,0.35
+581,uf:road:tiger:1101842038566-0,Ciceter Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,136.9,64.47,geometric_exposure,0.35
+582,uf:road:tiger:1101842242075-0,Tierwester St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,135.8,100,geometric_exposure,0.35
+583,uf:road:tiger:1102323773203-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,135.6,100,geometric_exposure,0.35
+584,uf:road:tiger:1102431022109-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,135.4,100,geometric_exposure,0.35
+585,uf:road:tiger:1102430720461-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,135.4,100,geometric_exposure,0.35
+586,uf:road:tiger:1101842251612-0,Mary Francis Dr,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,135.3,100,geometric_exposure,0.35
+587,uf:road:tiger:1102325647208-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,135.2,100,geometric_exposure,0.35
+588,uf:road:tiger:1102429656663-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,135.1,100,geometric_exposure,0.35
+589,uf:road:tiger:1101842391011-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,134.6,100,geometric_exposure,0.35
+590,uf:road:tiger:1101841713015-0,Ennis St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,134.4,100,geometric_exposure,0.35
+591,uf:road:tiger:1102325666747-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,133.9,100,geometric_exposure,0.35
+592,uf:road:tiger:1102430891678-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,133.8,100,geometric_exposure,0.35
+593,uf:road:tiger:1105535057420-0,US Hwy 59,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,133.8,2.85,geometric_exposure,0.35
+594,uf:road:tiger:1101841890587-0,Amadwe St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,132,100,geometric_exposure,0.35
+595,uf:road:tiger:1101842391009-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,131.8,100,geometric_exposure,0.35
+596,uf:road:tiger:1102325650348-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,131.6,100,geometric_exposure,0.35
+597,uf:road:tiger:1101842390998-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,131.4,100,geometric_exposure,0.35
+598,uf:road:tiger:1102323713261-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,130.8,100,geometric_exposure,0.35
+599,uf:road:tiger:1101842222018-0,Linkwood Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,130.5,100,geometric_exposure,0.35
+600,uf:road:tiger:1104471314461-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,130.4,100,geometric_exposure,0.35
+601,uf:road:tiger:1104486160844-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,129.9,100,geometric_exposure,0.35
+602,uf:road:tiger:1101841697874-0,S David St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,129.9,100,geometric_exposure,0.35
+603,uf:road:tiger:1102429530847-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,129.8,100,geometric_exposure,0.35
+604,uf:road:tiger:1103292503326-0,Pemberton Walk,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,129.8,100,geometric_exposure,0.35
+605,uf:road:tiger:1102429813011-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,129.4,100,geometric_exposure,0.35
+606,uf:road:tiger:1102430858569-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,129.3,100,geometric_exposure,0.35
+607,uf:road:tiger:1101842259314-0,Eastex Frwy Serv Dr,S1640,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,129.1,100,geometric_exposure,0.35
+608,uf:road:tiger:1102430851750-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,128.5,100,geometric_exposure,0.35
+609,uf:road:tiger:1101842391869-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,128.4,100,geometric_exposure,0.35
+610,uf:road:tiger:1101842396747-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,128.3,100,geometric_exposure,0.35
+611,uf:road:tiger:1104485841385-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,128.1,100,geometric_exposure,0.35
+612,uf:road:tiger:1101842397385-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,127.8,100,geometric_exposure,0.35
+613,uf:road:tiger:1101842246000-0,Livingstone St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,127.5,100,geometric_exposure,0.35
+614,uf:road:tiger:1102429441910-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,127.3,100,geometric_exposure,0.35
+615,uf:road:tiger:1102324368257-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,127.1,100,geometric_exposure,0.35
+616,uf:road:tiger:1101842228543-0,Crestmont St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,126.9,100,geometric_exposure,0.35
+617,uf:road:tiger:1104486194612-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,126.8,100,geometric_exposure,0.35
+618,uf:road:tiger:1101842397431-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,126.2,100,geometric_exposure,0.35
+619,uf:road:tiger:1104486182825-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,126,100,geometric_exposure,0.35
+620,uf:road:tiger:1104474405837-0,Orchard Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,125.5,100,geometric_exposure,0.35
+621,uf:road:tiger:1102325647064-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,125.4,100,geometric_exposure,0.35
+622,uf:road:tiger:1101842383791-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,125.4,100,geometric_exposure,0.35
+623,uf:road:tiger:1105535057400-0,US Hwy 59,S1100,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,124.9,2.66,geometric_exposure,0.35
+624,uf:road:tiger:1101842397240-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,124.4,100,geometric_exposure,0.35
+625,uf:road:tiger:1102429572696-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,124.1,100,geometric_exposure,0.35
+626,uf:road:tiger:1104486193840-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,123.7,100,geometric_exposure,0.35
+627,uf:road:tiger:1102323734214-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,123.2,100,geometric_exposure,0.35
+628,uf:road:tiger:1101842392089-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,122.7,100,geometric_exposure,0.35
+629,uf:road:tiger:1101842228253-0,Clearview St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,122.7,100,geometric_exposure,0.35
+630,uf:road:tiger:1101842386101-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,122.3,100,geometric_exposure,0.35
+631,uf:road:tiger:1105089474922-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,122.1,100,geometric_exposure,0.35
+632,uf:road:tiger:1101842398920-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,121.2,100,geometric_exposure,0.35
+633,uf:road:tiger:1103691598241-0,S Bartell Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,119.6,100,geometric_exposure,0.35
+634,uf:road:tiger:1103691567327-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,119.6,100,geometric_exposure,0.35
+635,uf:road:tiger:1101841566054-0,Holt St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,118.9,100,geometric_exposure,0.35
+636,uf:road:tiger:1101842396792-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,118.7,100,geometric_exposure,0.35
+637,uf:road:tiger:1101842397294-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,118.7,100,geometric_exposure,0.35
+638,uf:road:tiger:1101841933360-0,Bering St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,118.2,100,geometric_exposure,0.35
+639,uf:road:tiger:1102429441781-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,118,100,geometric_exposure,0.35
+640,uf:road:tiger:1101842230890-0,Kenilwood Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,117.1,31.43,geometric_exposure,0.35
+641,uf:road:tiger:1101842391991-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,116.9,100,geometric_exposure,0.35
+642,uf:road:tiger:1102325651111-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,116.1,100,geometric_exposure,0.35
+643,uf:road:tiger:1101842392011-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,115.5,100,geometric_exposure,0.35
+644,uf:road:tiger:1102429711185-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,115.4,100,geometric_exposure,0.35
+645,uf:road:tiger:1103537110402-0,Gloryland,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,115.2,57.48,geometric_exposure,0.35
+646,uf:road:tiger:1102430816831-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,115.2,79.54,geometric_exposure,0.35
+647,uf:road:tiger:1101841946444-0,Shiloh St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,114.9,96.51,geometric_exposure,0.35
+648,uf:road:tiger:1102431027179-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,114.6,100,geometric_exposure,0.35
+649,uf:road:tiger:1101841941997-0,Lorrie Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,114.4,13.53,geometric_exposure,0.35
+650,uf:road:tiger:1102323674260-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,114.2,100,geometric_exposure,0.35
+651,uf:road:tiger:1102325650489-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,114.2,100,geometric_exposure,0.35
+652,uf:road:tiger:1101842398908-0,,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,114.1,100,geometric_exposure,0.35
+653,uf:road:tiger:1101842238141-0,Glory Land,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,113.7,100,geometric_exposure,0.35
+654,uf:road:tiger:1101842390997-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,113.4,100,geometric_exposure,0.35
+655,uf:road:tiger:1107090237456-0,Heights Hike and Bike Trl,S1820,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,113,2.03,geometric_exposure,0.35
+656,uf:road:tiger:1101842396388-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,112.9,100,geometric_exposure,0.35
+657,uf:road:tiger:1101841496852-0,18th St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,112,56.32,geometric_exposure,0.35
+658,uf:road:tiger:1101841936247-0,Bevlyn Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,111.6,17.06,geometric_exposure,0.35
+659,uf:road:tiger:1102323773466-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,111.5,100,geometric_exposure,0.35
+660,uf:road:tiger:1101842196173-0,Niagara St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,110.6,39.13,geometric_exposure,0.35
+661,uf:road:tiger:1102430817110-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,110.1,100,geometric_exposure,0.35
+662,uf:road:tiger:1102429670645-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,109.8,100,geometric_exposure,0.35
+663,uf:road:tiger:1102325651112-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,109.8,100,geometric_exposure,0.35
+664,uf:road:tiger:1102429530702-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,109.7,100,geometric_exposure,0.35
+665,uf:road:tiger:1102429864417-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,109.6,100,geometric_exposure,0.35
+666,uf:road:tiger:1103292504512-0,Pemberton Crescent Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,109.6,100,geometric_exposure,0.35
+667,uf:road:tiger:1101841469360-0,Fox St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,108.8,91.41,geometric_exposure,0.35
+668,uf:road:tiger:1103691625398-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,108.7,56.7,geometric_exposure,0.35
+669,uf:road:tiger:1102323731510-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,108.1,100,geometric_exposure,0.35
+670,uf:road:tiger:1101841942445-0,Mc Nee Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,107.9,100,geometric_exposure,0.35
+671,uf:road:tiger:1102324368798-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,107.4,100,geometric_exposure,0.35
+672,uf:road:tiger:1104486160101-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,106.5,100,geometric_exposure,0.35
+673,uf:road:tiger:1101841780342-0,Paige St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,106.5,100,geometric_exposure,0.35
+674,uf:road:tiger:1102325647214-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,105.7,100,geometric_exposure,0.35
+675,uf:road:tiger:1101842228125-0,Chenevert St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,103.8,100,geometric_exposure,0.35
+676,uf:road:tiger:1101842390967-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,103.2,100,geometric_exposure,0.35
+677,uf:road:tiger:1102325651428-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,103,100,geometric_exposure,0.35
+678,uf:road:tiger:1101842396305-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,101,100,geometric_exposure,0.35
+679,uf:road:tiger:1101842210847-0,W Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,100.8,100,geometric_exposure,0.35
+680,uf:road:tiger:1102431022006-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,100.5,100,geometric_exposure,0.35
+681,uf:road:tiger:1101842228129-0,N Chenevert St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,99.7,100,geometric_exposure,0.35
+682,uf:road:tiger:1101842211466-0,Bluegate Ct,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,99.6,49.51,geometric_exposure,0.35
+683,uf:road:tiger:1101841720193-0,Foote St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,98.8,100,geometric_exposure,0.35
+684,uf:road:tiger:1102431026269-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,98.5,100,geometric_exposure,0.35
+685,uf:road:tiger:1102324357283-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,97.9,100,geometric_exposure,0.35
+686,uf:road:tiger:1101842396327-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,97.3,100,geometric_exposure,0.35
+687,uf:road:tiger:1101842390942-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,96.9,100,geometric_exposure,0.35
+688,uf:road:tiger:1102430036760-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,96.8,100,geometric_exposure,0.35
+689,uf:road:tiger:1101841487517-0,Top St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,96.8,100,geometric_exposure,0.35
+690,uf:road:tiger:1101842396006-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,96.7,100,geometric_exposure,0.35
+691,uf:road:tiger:1102324357412-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,96.5,100,geometric_exposure,0.35
+692,uf:road:tiger:1105319783027-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,96.4,41.59,geometric_exposure,0.35
+693,uf:road:tiger:1102430851793-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,96.2,100,geometric_exposure,0.35
+694,uf:road:tiger:1102430879636-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,95.9,100,geometric_exposure,0.35
+695,uf:road:tiger:1104486182826-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,95.8,100,geometric_exposure,0.35
+696,uf:road:tiger:1102429398886-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,95.7,100,geometric_exposure,0.35
+697,uf:road:tiger:1102430817144-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,95.6,100,geometric_exposure,0.35
+698,uf:road:tiger:1101841566068-0,Holt St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,95.5,100,geometric_exposure,0.35
+699,uf:road:tiger:1102429530595-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,95.2,100,geometric_exposure,0.35
+700,uf:road:tiger:1101842241342-0,Sharondale Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,94.9,100,geometric_exposure,0.35
+701,uf:road:tiger:1102429530620-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,94.5,100,geometric_exposure,0.35
+702,uf:road:tiger:1102429790286-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,93.8,100,geometric_exposure,0.35
+703,uf:road:tiger:1101842392071-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,93.4,100,geometric_exposure,0.35
+704,uf:road:tiger:1101842390943-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,92.8,100,geometric_exposure,0.35
+705,uf:road:tiger:1102431026270-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,92.7,100,geometric_exposure,0.35
+706,uf:road:tiger:1101842245612-0,Kildee Park,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,92.3,100,geometric_exposure,0.35
+707,uf:road:tiger:1105317238175-0,Crawford St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,92.1,59.64,geometric_exposure,0.35
+708,uf:road:tiger:1102323696474-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,91.9,100,geometric_exposure,0.35
+709,uf:road:tiger:1102430817000-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,91.7,100,geometric_exposure,0.35
+710,uf:road:tiger:1101842388772-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,90.9,100,geometric_exposure,0.35
+711,uf:road:tiger:1101841960225-0,Spruce St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,89.9,100,geometric_exposure,0.35
+712,uf:road:tiger:1106040340265-0,Roufa Rd,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,89.8,100,geometric_exposure,0.35
+713,uf:road:tiger:1101842396308-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,89.2,100,geometric_exposure,0.35
+714,uf:road:tiger:1101842393503-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,88.2,100,geometric_exposure,0.35
+715,uf:road:tiger:1101841697956-0,S David,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,87.7,100,geometric_exposure,0.35
+716,uf:road:tiger:1102323732530-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,87.4,100,geometric_exposure,0.35
+717,uf:road:tiger:1102325666745-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,87.3,100,geometric_exposure,0.35
+718,uf:road:tiger:1101842232824-0,Pine Lawn Ln,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,87.2,100,geometric_exposure,0.35
+719,uf:road:tiger:1102325647142-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,86.7,100,geometric_exposure,0.35
+720,uf:road:tiger:1101841533141-0,Coma St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,86.4,100,geometric_exposure,0.35
+721,uf:road:tiger:1102325651049-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,86.2,100,geometric_exposure,0.35
+722,uf:road:tiger:1101842396106-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,85.9,100,geometric_exposure,0.35
+723,uf:road:tiger:1104742561241-0,Vickery St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,85.6,9.74,geometric_exposure,0.35
+724,uf:road:tiger:1101842390992-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,85.4,15.82,geometric_exposure,0.35
+725,uf:road:tiger:1103580305903-0,Harbor Hills Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,85.1,23.57,geometric_exposure,0.35
+726,uf:road:tiger:1101842396316-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,85,100,geometric_exposure,0.35
+727,uf:road:tiger:1102431017633-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,85,100,geometric_exposure,0.35
+728,uf:road:tiger:1102429398879-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,84.4,100,geometric_exposure,0.35
+729,uf:road:tiger:1101842392088-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,84.1,100,geometric_exposure,0.35
+730,uf:road:tiger:1109056241414-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,84,100,geometric_exposure,0.35
+731,uf:road:tiger:1103580303265-0,Bayview Cove Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,83.9,100,geometric_exposure,0.35
+732,uf:road:tiger:1106040340345-0,Adam Ln,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,83.8,100,geometric_exposure,0.35
+733,uf:road:tiger:1102325650349-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,83.8,100,geometric_exposure,0.35
+734,uf:road:tiger:1101842228544-0,Crestmont St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,83.5,100,geometric_exposure,0.35
+735,uf:road:tiger:1101842387906-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,83.3,100,geometric_exposure,0.35
+736,uf:road:tiger:1101842397743-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,82.9,37.91,geometric_exposure,0.35
+737,uf:road:tiger:1101842391048-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,82.7,100,geometric_exposure,0.35
+738,uf:road:tiger:1102429530662-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,82.5,100,geometric_exposure,0.35
+739,uf:road:tiger:1101842208637-0,N Stadium Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,82.4,6.6,geometric_exposure,0.35
+740,uf:road:tiger:1102429790306-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,81.6,100,geometric_exposure,0.35
+741,uf:road:tiger:1102429812995-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,81.2,100,geometric_exposure,0.35
+742,uf:road:tiger:1102323929992-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,80.5,100,geometric_exposure,0.35
+743,uf:road:tiger:1101842396748-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,80.1,100,geometric_exposure,0.35
+744,uf:road:tiger:1101842391976-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,80,100,geometric_exposure,0.35
+745,uf:road:tiger:1101842234190-0,Southwind St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,79.7,9.04,geometric_exposure,0.35
+746,uf:road:tiger:1102431026272-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,79.3,100,geometric_exposure,0.35
+747,uf:road:tiger:1101842397454-0,,S1630,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,78.8,17.58,geometric_exposure,0.35
+748,uf:road:tiger:1102325357072-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,78,68.33,geometric_exposure,0.35
+749,uf:road:tiger:1101842391867-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,77,100,geometric_exposure,0.35
+750,uf:road:tiger:1102429789661-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,76.9,100,geometric_exposure,0.35
+751,uf:road:tiger:1102431019498-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,76.6,100,geometric_exposure,0.35
+752,uf:road:tiger:1101842390403-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,76.3,100,geometric_exposure,0.35
+753,uf:road:tiger:1102325650576-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,76,100,geometric_exposure,0.35
+754,uf:road:tiger:1102429441891-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,75.8,100,geometric_exposure,0.35
+755,uf:road:tiger:1102431025262-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,75.8,100,geometric_exposure,0.35
+756,uf:road:tiger:1102431024111-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,75.8,100,geometric_exposure,0.35
+757,uf:road:tiger:1101842222077-0,N Live Oak St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,75.7,100,geometric_exposure,0.35
+758,uf:road:tiger:1102323714554-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,75.6,100,geometric_exposure,0.35
+759,uf:road:tiger:1101841761812-0,Maple St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,75.5,100,geometric_exposure,0.35
+760,uf:road:tiger:1102429671324-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,75.1,100,geometric_exposure,0.35
+761,uf:road:tiger:1102323802800-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,74.9,100,geometric_exposure,0.35
+762,uf:road:tiger:1102431024130-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,74.3,100,geometric_exposure,0.35
+763,uf:road:tiger:1102429671356-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,74.2,100,geometric_exposure,0.35
+764,uf:road:tiger:1101842192818-0,Neurath Pl,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,73.2,100,geometric_exposure,0.35
+765,uf:road:tiger:1102429789651-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,71.3,100,geometric_exposure,0.35
+766,uf:road:tiger:1102429398821-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,71,100,geometric_exposure,0.35
+767,uf:road:tiger:1101842231798-0,Mc Kinney,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,70.7,100,geometric_exposure,0.35
+768,uf:road:tiger:1101842170391-0,Medford Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,70.1,100,geometric_exposure,0.35
+769,uf:road:tiger:1102431025398-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,69.7,40.88,geometric_exposure,0.35
+770,uf:road:tiger:1102323757855-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,68.7,100,geometric_exposure,0.35
+771,uf:road:tiger:1101842236276-0,Blue Haven Ct,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,68.2,100,geometric_exposure,0.35
+772,uf:road:tiger:1101841715063-0,Evelo,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,68.2,100,geometric_exposure,0.35
+773,uf:road:tiger:1102429711176-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,68,100,geometric_exposure,0.35
+774,uf:road:tiger:1103292507990-0,Pemberton Rdg,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,67.5,100,geometric_exposure,0.35
+775,uf:road:tiger:1102431025148-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,67.2,100,geometric_exposure,0.35
+776,uf:road:tiger:1102429530825-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,66.8,100,geometric_exposure,0.35
+777,uf:road:tiger:1102429656668-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,66.8,100,geometric_exposure,0.35
+778,uf:road:tiger:1101841747720-0,Lamar,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,65.8,100,geometric_exposure,0.35
+779,uf:road:tiger:1102429530874-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,65.7,100,geometric_exposure,0.35
+780,uf:road:tiger:1102429439663-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,64.5,100,geometric_exposure,0.35
+781,uf:road:tiger:1102430045875-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,64.3,100,geometric_exposure,0.35
+782,uf:road:tiger:1102430851816-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,63.4,100,geometric_exposure,0.35
+783,uf:road:tiger:1102429398805-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,63.4,100,geometric_exposure,0.35
+784,uf:road:tiger:1101842397473-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,63.2,100,geometric_exposure,0.35
+785,uf:road:tiger:1101841942156-0,Maggie Ave,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,63.2,61.64,geometric_exposure,0.35
+786,uf:road:tiger:1102430816967-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,63.1,100,geometric_exposure,0.35
+787,uf:road:tiger:1101842210835-0,Bellfort Ct,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,62.6,100,geometric_exposure,0.35
+788,uf:road:tiger:1102431017631-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,62.3,100,geometric_exposure,0.35
+789,uf:road:tiger:1102430851785-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,62.2,100,geometric_exposure,0.35
+790,uf:road:tiger:1102430851803-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,62.2,100,geometric_exposure,0.35
+791,uf:road:tiger:1101842220392-0,Glenside St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,61.8,100,geometric_exposure,0.35
+792,uf:road:tiger:1102430824050-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,61.6,100,geometric_exposure,0.35
+793,uf:road:tiger:1104742510261-0,Arrow,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,61.5,100,geometric_exposure,0.35
+794,uf:road:tiger:1101842386689-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,61.4,100,geometric_exposure,0.35
+795,uf:road:tiger:1102431021666-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,61.4,100,geometric_exposure,0.35
+796,uf:road:tiger:1101842396386-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,61.3,100,geometric_exposure,0.35
+797,uf:road:tiger:1102430851737-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,60.4,100,geometric_exposure,0.35
+798,uf:road:tiger:1102430851830-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,60.2,100,geometric_exposure,0.35
+799,uf:road:tiger:1101842038567-0,Ciceter Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,60,54.09,geometric_exposure,0.35
+800,uf:road:tiger:1101842388725-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,59.8,39.61,geometric_exposure,0.35
+801,uf:road:tiger:1102429398832-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,59.8,100,geometric_exposure,0.35
+802,uf:road:tiger:1103580305130-0,Capewalk Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,59.8,100,geometric_exposure,0.35
+803,uf:road:tiger:1101842037409-0,Beldart Ct,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,59.4,100,geometric_exposure,0.35
+804,uf:road:tiger:1102431026271-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,59.1,100,geometric_exposure,0.35
+805,uf:road:tiger:1102429790371-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,58.7,100,geometric_exposure,0.35
+806,uf:road:tiger:1102325651113-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,58.1,100,geometric_exposure,0.35
+807,uf:road:tiger:1102431025261-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,58,100,geometric_exposure,0.35
+808,uf:road:tiger:1102323733871-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,57.5,100,geometric_exposure,0.35
+809,uf:road:tiger:1102325592744-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,57.5,100,geometric_exposure,0.35
+810,uf:road:tiger:1101841537183-0,Daun St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,57.4,19.33,geometric_exposure,0.35
+811,uf:road:tiger:1102431024133-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,56.6,33.31,geometric_exposure,0.35
+812,uf:road:tiger:1101842234974-0,Vinearbor St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,56.5,100,geometric_exposure,0.35
+813,uf:road:tiger:1101842388929-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,56.4,100,geometric_exposure,0.35
+814,uf:road:tiger:1101842390874-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,56.2,57.49,geometric_exposure,0.35
+815,uf:road:tiger:1101842397288-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,56,100,geometric_exposure,0.35
+816,uf:road:tiger:1101842237221-0,Connorvale Rd,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,56,12.08,geometric_exposure,0.35
+817,uf:road:tiger:1101842391047-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,55.4,100,geometric_exposure,0.35
+818,uf:road:tiger:1101841477210-0,Nix St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,55.1,100,geometric_exposure,0.35
+819,uf:road:tiger:1102325533609-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,55.1,100,geometric_exposure,0.35
+820,uf:road:tiger:1101842259537-0,E Pemberton Circle Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,54.7,73.36,geometric_exposure,0.35
+821,uf:road:tiger:1101842259534-0,Pemberton Circle Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,54.5,31.67,geometric_exposure,0.35
+822,uf:road:tiger:1102430907277-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,54.4,100,geometric_exposure,0.35
+823,uf:road:tiger:1102430891609-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,54,100,geometric_exposure,0.35
+824,uf:road:tiger:1102325354219-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,53.9,100,geometric_exposure,0.35
+825,uf:road:tiger:1101842396387-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,53.8,100,geometric_exposure,0.35
+826,uf:road:tiger:1102429673306-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,53.4,100,geometric_exposure,0.35
+827,uf:road:tiger:1101842391873-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,53.1,100,geometric_exposure,0.35
+828,uf:road:tiger:1101841766728-0,Merle St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,52.8,100,geometric_exposure,0.35
+829,uf:road:tiger:1101842221058-0,Hutchins,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,52.7,100,geometric_exposure,0.35
+830,uf:road:tiger:1101841828158-0,Saint Lo Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,52.2,100,geometric_exposure,0.35
+831,uf:road:tiger:1102430817174-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,52.1,100,geometric_exposure,0.35
+832,uf:road:tiger:1102323696321-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,52,100,geometric_exposure,0.35
+833,uf:road:tiger:1102429670655-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,52,100,geometric_exposure,0.35
+834,uf:road:tiger:1102430907266-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,51.9,100,geometric_exposure,0.35
+835,uf:road:tiger:1102430858475-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,51.9,100,geometric_exposure,0.35
+836,uf:road:tiger:1102429864440-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,51.6,100,geometric_exposure,0.35
+837,uf:road:tiger:1102429439583-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,50.6,100,geometric_exposure,0.35
+838,uf:road:tiger:1102429398863-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,50.6,100,geometric_exposure,0.35
+839,uf:road:tiger:1104486135772-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,49.8,13.29,geometric_exposure,0.35
+840,uf:road:tiger:1101842231790-0,Mc Kinley,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,49.8,100,geometric_exposure,0.35
+841,uf:road:tiger:1102429673281-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,49.7,100,geometric_exposure,0.35
+842,uf:road:tiger:1101841946441-0,Shiloh St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,49.6,100,geometric_exposure,0.35
+843,uf:road:tiger:1101842392073-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,49.3,100,geometric_exposure,0.35
+844,uf:road:tiger:1102429571882-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,49,100,geometric_exposure,0.35
+845,uf:road:tiger:1101842383790-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,48.3,100,geometric_exposure,0.35
+846,uf:road:tiger:1102325354880-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,48.3,100,geometric_exposure,0.35
+847,uf:road:tiger:1102431019503-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,48.2,100,geometric_exposure,0.35
+848,uf:road:tiger:1101842241687-0,Steam Mill,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,48.2,69.43,geometric_exposure,0.35
+849,uf:road:tiger:1104486135774-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,48.2,13.54,geometric_exposure,0.35
+850,uf:road:tiger:1101841943793-0,Redbud,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,48.1,100,geometric_exposure,0.35
+851,uf:road:tiger:1105319783028-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,47.8,100,geometric_exposure,0.35
+852,uf:road:tiger:1104471314460-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,47.8,100,geometric_exposure,0.35
+853,uf:road:tiger:1109056241817-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,47.6,100,geometric_exposure,0.35
+854,uf:road:tiger:1102431017630-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,46.5,100,geometric_exposure,0.35
+855,uf:road:tiger:1101842259536-0,S Pemberton Circle Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,46.3,35.35,geometric_exposure,0.35
+856,uf:road:tiger:1102430817121-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,45.8,100,geometric_exposure,0.35
+857,uf:road:tiger:1101841780336-0,Paige St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,45.5,5.05,geometric_exposure,0.35
+858,uf:road:tiger:1102429711188-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,45.4,100,geometric_exposure,0.35
+859,uf:road:tiger:1102431019504-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,45.4,100,geometric_exposure,0.35
+860,uf:road:tiger:1102429670639-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,44.8,73.84,geometric_exposure,0.35
+861,uf:road:tiger:1102325650160-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,44.6,100,geometric_exposure,0.35
+862,uf:road:tiger:1102323757318-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,44.6,100,geometric_exposure,0.35
+863,uf:road:tiger:1101842386702-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,44.6,100,geometric_exposure,0.35
+864,uf:road:tiger:1101842229734-0,Glenhurst Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,44.5,12.68,geometric_exposure,0.35
+865,uf:road:tiger:1104485826409-0,S Fwy,S1640,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,44.1,53.22,geometric_exposure,0.35
+866,uf:road:tiger:1102429571835-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,44,100,geometric_exposure,0.35
+867,uf:road:tiger:1101841943792-0,Redbud,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,43.5,100,geometric_exposure,0.35
+868,uf:road:tiger:1102429790274-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,43.1,100,geometric_exposure,0.35
+869,uf:road:tiger:1102323772422-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,42.5,100,geometric_exposure,0.35
+870,uf:road:tiger:1102325647318-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,42.2,100,geometric_exposure,0.35
+871,uf:road:tiger:1102429813120-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,42.1,100,geometric_exposure,0.35
+872,uf:road:tiger:1102429711165-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,41.2,100,geometric_exposure,0.35
+873,uf:road:tiger:1101842234973-0,Vinearbor St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,41.2,48.85,geometric_exposure,0.35
+874,uf:road:tiger:1101842234191-0,Southwind St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,40.6,6.97,geometric_exposure,0.35
+875,uf:road:tiger:1103425772508-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,39.5,100,geometric_exposure,0.35
+876,uf:road:tiger:1103691570312-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,38.4,100,geometric_exposure,0.35
+877,uf:road:tiger:1101842392093-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,38.3,100,geometric_exposure,0.35
+878,uf:road:tiger:1103691570313-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,38.1,100,geometric_exposure,0.35
+879,uf:road:tiger:1102325647493-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,37.8,41.48,geometric_exposure,0.35
+880,uf:road:tiger:1105319783029-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,37.2,100,geometric_exposure,0.35
+881,uf:road:tiger:1102431027180-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,37.2,100,geometric_exposure,0.35
+882,uf:road:tiger:1101842386104-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,37.1,100,geometric_exposure,0.35
+883,uf:road:tiger:1101842393514-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,37.1,100,geometric_exposure,0.35
+884,uf:road:tiger:1101842390875-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,37,92.2,geometric_exposure,0.35
+885,uf:road:tiger:1101842097493-0,Kennedy St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,36.6,30.97,geometric_exposure,0.35
+886,uf:road:tiger:1102429398841-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,35.9,47.38,geometric_exposure,0.35
+887,uf:road:tiger:1102429813086-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,35.7,100,geometric_exposure,0.35
+888,uf:road:tiger:1102429790358-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,35.6,100,geometric_exposure,0.35
+889,uf:road:tiger:1103580304602-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,35.4,100,geometric_exposure,0.35
+890,uf:road:tiger:1103691567322-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,35.3,48,geometric_exposure,0.35
+891,uf:road:tiger:1103691567334-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,34.7,100,geometric_exposure,0.35
+892,uf:road:tiger:1101841668440-0,Bryan St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,34.3,28.85,geometric_exposure,0.35
+893,uf:road:tiger:1101842222015-0,Linkwood Dr,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,34,100,geometric_exposure,0.35
+894,uf:road:tiger:1102431019501-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,33.7,100,geometric_exposure,0.35
+895,uf:road:tiger:1102431019499-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,33.5,100,geometric_exposure,0.35
+896,uf:road:tiger:1102431024107-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,33.5,100,geometric_exposure,0.35
+897,uf:road:tiger:1102429571872-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,33.4,100,geometric_exposure,0.35
+898,uf:road:tiger:1101842389148-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,33.3,100,geometric_exposure,0.35
+899,uf:road:tiger:1102429670633-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,33.2,69.02,geometric_exposure,0.35
+900,uf:road:tiger:1102324345467-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,33.1,100,geometric_exposure,0.35
+901,uf:road:tiger:1106092819115-0,Sunflower,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,32.9,100,geometric_exposure,0.35
+902,uf:road:tiger:1102430879596-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,32.7,100,geometric_exposure,0.35
+903,uf:road:tiger:1102431019502-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,32.3,100,geometric_exposure,0.35
+904,uf:road:tiger:1102430817021-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,32,100,geometric_exposure,0.35
+905,uf:road:tiger:1106040352635-0,Fannin Station N,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,31.7,39.51,geometric_exposure,0.35
+906,uf:road:tiger:1101842392101-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,31.6,22.88,geometric_exposure,0.35
+907,uf:road:tiger:1101841942175-0,Makalu St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,31.6,100,geometric_exposure,0.35
+908,uf:road:tiger:1101842386106-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,31.4,100,geometric_exposure,0.35
+909,uf:road:tiger:1102430817061-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,31.1,100,geometric_exposure,0.35
+910,uf:road:tiger:1102429530609-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,30.8,100,geometric_exposure,0.35
+911,uf:road:tiger:1104486122129-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,30.6,100,geometric_exposure,0.35
+912,uf:road:tiger:1101842396787-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,30.3,100,geometric_exposure,0.35
+913,uf:road:tiger:1101842396328-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,30.3,100,geometric_exposure,0.35
+914,uf:road:tiger:1104486123653-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,30.1,100,geometric_exposure,0.35
+915,uf:road:tiger:1101842390941-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,29.8,100,geometric_exposure,0.35
+916,uf:road:tiger:1101842386475-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,29.7,100,geometric_exposure,0.35
+917,uf:road:tiger:1103580302663-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,29.5,100,geometric_exposure,0.35
+918,uf:road:tiger:1102431017632-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,29.5,100,geometric_exposure,0.35
+919,uf:road:tiger:1101842210839-0,Bellfort St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,29,4.46,geometric_exposure,0.35
+920,uf:road:tiger:1102429670860-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,28.7,29.42,geometric_exposure,0.35
+921,uf:road:tiger:1103691567336-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,28.5,100,geometric_exposure,0.35
+922,uf:road:tiger:1102430851841-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,28,100,geometric_exposure,0.35
+923,uf:road:tiger:1101842396750-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,28,100,geometric_exposure,0.35
+924,uf:road:tiger:1101842396008-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,27.5,100,geometric_exposure,0.35
+925,uf:road:tiger:1102430036751-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,27.4,100,geometric_exposure,0.35
+926,uf:road:tiger:1102429530862-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,27.1,100,geometric_exposure,0.35
+927,uf:road:tiger:1102429530779-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,26.9,100,geometric_exposure,0.35
+928,uf:road:tiger:1102325650491-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,26.3,100,geometric_exposure,0.35
+929,uf:road:tiger:1101841596923-0,N Main St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,26.1,0.68,geometric_exposure,0.35
+930,uf:road:tiger:1101841772654-0,Naomi,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,25.8,100,geometric_exposure,0.35
+931,uf:road:tiger:1102430851709-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,25.4,100,geometric_exposure,0.35
+932,uf:road:tiger:1102323731171-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,25.4,100,geometric_exposure,0.35
+933,uf:road:tiger:1102429711181-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,25.1,100,geometric_exposure,0.35
+934,uf:road:tiger:1102323803774-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,24.8,100,geometric_exposure,0.35
+935,uf:road:tiger:1101842396319-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,24.8,100,geometric_exposure,0.35
+936,uf:road:tiger:1108476129489-0,,S1780,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,24.7,100,geometric_exposure,0.35
+937,uf:road:tiger:1102431026291-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,24.5,100,geometric_exposure,0.35
+938,uf:road:tiger:1102323711472-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,24.4,18.62,geometric_exposure,0.35
+939,uf:road:tiger:1101842389149-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,24.2,100,geometric_exposure,0.35
+940,uf:road:tiger:1102431019505-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,23.9,100,geometric_exposure,0.35
+941,uf:road:tiger:1101842241587-0,Springhill St,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,23.8,2.63,geometric_exposure,0.35
+942,uf:road:tiger:1101842396791-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,23.7,100,geometric_exposure,0.35
+943,uf:road:tiger:1102429441790-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,23.5,100,geometric_exposure,0.35
+944,uf:road:tiger:11039085312522-0,Buffalo Speedway,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,23,1.43,geometric_exposure,0.35
+945,uf:road:tiger:1102431024108-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,22.8,100,geometric_exposure,0.35
+946,uf:road:tiger:1101842392027-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,22.8,100,geometric_exposure,0.35
+947,uf:road:tiger:1101841942161-0,Magnet,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,22.7,100,geometric_exposure,0.35
+948,uf:road:tiger:1101842396749-0,,S1630,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,21.7,100,geometric_exposure,0.35
+949,uf:road:tiger:1102325650492-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,21.3,100,geometric_exposure,0.35
+950,uf:road:tiger:1102430851769-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,21.1,100,geometric_exposure,0.35
+951,uf:road:tiger:1102429711179-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,20.7,100,geometric_exposure,0.35
+952,uf:road:tiger:1102323714005-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,20.6,100,geometric_exposure,0.35
+953,uf:road:tiger:1102325650350-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,19.9,100,geometric_exposure,0.35
+954,uf:road:tiger:1105319771748-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,19.9,100,geometric_exposure,0.35
+955,uf:road:tiger:1101842396318-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,19.9,100,geometric_exposure,0.35
+956,uf:road:tiger:1102430816952-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,19.3,100,geometric_exposure,0.35
+957,uf:road:tiger:1101842392015-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,19.1,100,geometric_exposure,0.35
+958,uf:road:tiger:1101842253029-0,Twisted Pine Ct,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,19.1,9.97,geometric_exposure,0.35
+959,uf:road:tiger:1102429439524-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.9,100,geometric_exposure,0.35
+960,uf:road:tiger:1101842386705-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.8,100,geometric_exposure,0.35
+961,uf:road:tiger:1102429711183-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.7,100,geometric_exposure,0.35
+962,uf:road:tiger:1102429813110-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.7,100,geometric_exposure,0.35
+963,uf:road:tiger:1101842391909-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.7,100,geometric_exposure,0.35
+964,uf:road:tiger:1102430858549-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.6,100,geometric_exposure,0.35
+965,uf:road:tiger:1102430907287-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.6,100,geometric_exposure,0.35
+966,uf:road:tiger:1102430036706-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.5,100,geometric_exposure,0.35
+967,uf:road:tiger:1102429671312-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.5,100,geometric_exposure,0.35
+968,uf:road:tiger:1102429670686-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,18.2,100,geometric_exposure,0.35
+969,uf:road:tiger:1102430816984-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,17.5,100,geometric_exposure,0.35
+970,uf:road:tiger:1102429530795-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,17.4,100,geometric_exposure,0.35
+971,uf:road:tiger:1102430851880-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,17.2,100,geometric_exposure,0.35
+972,uf:road:tiger:1102325663331-0,,S1740,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,17.2,100,geometric_exposure,0.35
+973,uf:road:tiger:1102430891691-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.8,100,geometric_exposure,0.35
+974,uf:road:tiger:1102431027893-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.5,100,geometric_exposure,0.35
+975,uf:road:tiger:1101842383794-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.5,100,geometric_exposure,0.35
+976,uf:road:tiger:1101841528453-0,Cary St,S1400,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,16.4,22.4,geometric_exposure,0.35
+977,uf:road:tiger:1102429530503-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.4,100,geometric_exposure,0.35
+978,uf:road:tiger:1102430720428-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.4,100,geometric_exposure,0.35
+979,uf:road:tiger:1102323714330-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.3,100,geometric_exposure,0.35
+980,uf:road:tiger:1101842391679-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.3,100,geometric_exposure,0.35
+981,uf:road:tiger:1102429671364-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16.2,100,geometric_exposure,0.35
+982,uf:road:tiger:1102323929887-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,16,100,geometric_exposure,0.35
+983,uf:road:tiger:1102430720406-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,15.6,100,geometric_exposure,0.35
+984,uf:road:tiger:1101841650070-0,Anice St,S1400,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,15.5,5.46,geometric_exposure,0.35
+985,uf:road:tiger:1101842391045-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,15.3,10.79,geometric_exposure,0.35
+986,uf:road:tiger:1102429530529-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,15.3,100,geometric_exposure,0.35
+987,uf:road:tiger:1102430879654-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,15.2,100,geometric_exposure,0.35
+988,uf:road:tiger:1102430858453-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,14.3,100,geometric_exposure,0.35
+989,uf:road:tiger:1102429398814-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,13.4,7.15,geometric_exposure,0.35
+990,uf:road:tiger:1102430720353-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,12.6,100,geometric_exposure,0.35
+991,uf:road:tiger:1101842396320-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,12.2,100,geometric_exposure,0.35
+992,uf:road:tiger:1101842391711-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,11.8,100,geometric_exposure,0.35
+993,uf:road:tiger:1102325650345-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,11.7,2.77,geometric_exposure,0.35
+994,uf:road:tiger:1102429789636-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,11.3,100,geometric_exposure,0.35
+995,uf:road:tiger:1101842392022-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,9.9,38.21,geometric_exposure,0.35
+996,uf:road:tiger:1101841965960-0,Vasser Rd,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,9.8,2.68,geometric_exposure,0.35
+997,uf:road:tiger:1102429571077-0,,S1750,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,9.7,15.65,geometric_exposure,0.35
+998,uf:road:tiger:1101842397490-0,,S1630,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,9.5,8.74,geometric_exposure,0.35
+999,uf:road:tiger:1102323788364-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,9.5,100,geometric_exposure,0.35
+1000,uf:road:tiger:1102430985386-0,,S1740,uf:flood_area:noaa:1266362-buffer,reported_location_buffer,9,52.45,geometric_exposure,0.35
+1001,uf:road:tiger:1101842262378-0,Belgard,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,8.6,100,geometric_exposure,0.35
+1002,uf:road:tiger:1102323771586-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,8.6,100,geometric_exposure,0.35
+1003,uf:road:tiger:1106040352618-0,Fannin Station E,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,5.7,7.47,geometric_exposure,0.35
+1004,uf:road:tiger:1103578760930-0,,S1400,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,2.2,5.15,geometric_exposure,0.35
+1005,uf:road:tiger:1102429670702-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1.5,0.77,geometric_exposure,0.35
+1006,uf:road:tiger:1102431024054-0,,S1740,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,1,0.7,geometric_exposure,0.35

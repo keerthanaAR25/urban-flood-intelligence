@@ -1,0 +1,735 @@
+{
+  "experiment_id": "20261017T151511Z-d45fa9",
+  "config": {
+    "workloads": [
+      "ev_filter_mongo",
+      "ev_type_agg_mongo",
+      "ev_text_mongo"
+    ],
+    "scales": [
+      1.0
+    ],
+    "warmup": 2,
+    "repetitions": 10
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "run_mode": "full",
+    "captured_at": "2026-10-17T15:15:11.596479+00:00",
+    "databases": {
+      "postgres": {
+        "status": "up",
+        "version": "PostgreSQL 18.4 on x86_64-windows",
+        "postgis": "3.6.2",
+        "schema_version": 2
+      },
+      "mongodb": {
+        "status": "up",
+        "version": "9.0.4",
+        "collections": [
+          "storm_events",
+          "bench_scratch"
+        ]
+      },
+      "influxdb": {
+        "status": "up",
+        "version": "v2.9.1"
+      },
+      "neo4j": {
+        "status": "up",
+        "name": "Neo4j Kernel",
+        "version": "5.26.32",
+        "edition": "community"
+      }
+    },
+    "postgres_counts": {
+      "roads": 94480,
+      "facilities": 572,
+      "hospitals": 123,
+      "shelters": 449,
+      "population_estimates": 1115,
+      "population_areas_with_geometry": 1115,
+      "boundaries": 1115,
+      "flood_extents": 23,
+      "flood_extents_in_study_area": 3,
+      "stations": 5,
+      "stations_with_coordinates": 0,
+      "exposed_roads": 1001,
+      "exposed_facilities": 33,
+      "estimated_exposed_population": 46479.48259445863
+    },
+    "postgres_indexes": [
+      "accessibility_pkey",
+      "event_station_links_pkey",
+      "facility_access_roads_pkey",
+      "facility_exposure_pkey",
+      "facility_population_area_pkey",
+      "impact_scores_pkey",
+      "population_exposure_pkey",
+      "ranking_runs_pkey",
+      "road_exposure_pkey",
+      "graph_edges_pkey",
+      "ix_bench_edges_dst",
+      "ix_bench_exp",
+      "results_pkey",
+      "ix_bench_docs_time",
+      "ix_bench_docs_type",
+      "storm_event_docs_pkey",
+      "water_observations_pkey",
+      "boundaries_pkey",
+      "ix_bnd_geom",
+      "facilities_canonical_id_key",
+      "facilities_pkey",
+      "facilities_source_system_source_id_key",
+      "ix_fac_geog",
+      "ix_fac_geom",
+      "ix_fac_props",
+      "ix_fac_type",
+      "flood_extents_canonical_id_key",
+      "flood_extents_pkey",
+      "ix_flood_event",
+      "ix_flood_geog",
+      "ix_flood_geom",
+      "ix_sta_geom",
+      "monitoring_stations_canonical_id_key",
+      "monitoring_stations_pkey",
+      "ix_pop_geoid",
+      "population_estimates_pkey",
+      "ix_roads_geog",
+      "ix_roads_geom",
+      "ix_roads_mtfcc",
+      "ix_roads_name_trgm",
+      "roads_canonical_id_key",
+      "roads_linearid_segment_no_key",
+      "roads_pkey",
+      "canonical_entities_pkey",
+      "canonical_entities_source_system_source_id_entity_type_key",
+      "ix_canon_geom",
+      "ix_canon_type",
+      "event_locations_pkey",
+      "ix_evloc_geom",
+      "ix_evloc_time",
+      "integration_errors_pkey",
+      "ix_interr_run",
+      "integration_runs_pkey",
+      "reconciliation_pkey",
+      "source_files_pkey",
+      "source_files_source_rel_path_key",
+      "sync_status_pkey"
+    ],
+    "mongo_stats": {
+      "count": 31,
+      "size_bytes": 74778,
+      "storage_bytes": 69632,
+      "index_bytes": 233472
+    },
+    "mongo_indexes": [
+      "_id_",
+      "event_id_1",
+      "episode_id_1",
+      "event_type_1_begin_time_utc_-1",
+      "begin_time_utc_1",
+      "state_1_cz_name_1",
+      "damage_property_usd_1",
+      "location_2dsphere",
+      "narrative_text"
+    ],
+    "neo4j_stats": {
+      "nodes": [
+        {
+          "label": "Road",
+          "n": 3727
+        },
+        {
+          "label": "PopulationArea",
+          "n": 1115
+        },
+        {
+          "label": "Facility",
+          "n": 957
+        },
+        {
+          "label": "Shelter",
+          "n": 834
+        },
+        {
+          "label": "Hospital",
+          "n": 123
+        },
+        {
+          "label": "Station",
+          "n": 5
+        },
+        {
+          "label": "FloodArea",
+          "n": 3
+        },
+        {
+          "label": "StormEvent",
+          "n": 3
+        },
+        {
+          "label": "FloodEvent",
+          "n": 3
+        }
+      ],
+      "relationships": [
+        {
+          "type": "CONNECTS_TO",
+          "n": 3515
+        },
+        {
+          "type": "PROVIDES_ACCESS_TO",
+          "n": 2509
+        },
+        {
+          "type": "INTERSECTS",
+          "n": 1007
+        },
+        {
+          "type": "LOCATED_IN",
+          "n": 485
+        },
+        {
+          "type": "AFFECTS",
+          "n": 33
+        },
+        {
+          "type": "EXPOSES",
+          "n": 33
+        },
+        {
+          "type": "OBSERVED_AT",
+          "n": 29
+        },
+        {
+          "type": "ASSOCIATED_WITH",
+          "n": 3
+        }
+      ],
+      "facility_degree": {
+        "avg_in_degree": 2.656217345872519,
+        "max_in_degree": 38,
+        "isolated_facilities": 497
+      }
+    }
+  },
+  "summaries": [
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "category": "document",
+      "comparable_group": "ev_filter",
+      "description": "Filter events by type and time range",
+      "semantics_note": "",
+      "scale": 1.0,
+      "executed": true,
+      "note": null,
+      "rows_returned": 14,
+      "trials_attempted": 10,
+      "failure_rate": 0.0,
+      "throughput_rows_per_s": 4328.8035495845215,
+      "latency_ms_n": 10,
+      "latency_ms_mean": 3.3321699999760312,
+      "latency_ms_median": 3.234150000025693,
+      "latency_ms_std": 0.4389888585819001,
+      "latency_ms_min": 2.968499999951746,
+      "latency_ms_max": 4.483300000174495,
+      "latency_ms_p50": 3.234150000025693,
+      "latency_ms_p90": 3.6240700002053923,
+      "latency_ms_p95": null,
+      "latency_ms_p99": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "category": "document",
+      "comparable_group": "ev_type_agg",
+      "description": "Count + damage by event type",
+      "semantics_note": "",
+      "scale": 1.0,
+      "executed": true,
+      "note": null,
+      "rows_returned": 7,
+      "trials_attempted": 10,
+      "failure_rate": 0.0,
+      "throughput_rows_per_s": 2197.0434073049228,
+      "latency_ms_n": 10,
+      "latency_ms_mean": 3.068139999959385,
+      "latency_ms_median": 3.18609999999353,
+      "latency_ms_std": 0.5424561267126652,
+      "latency_ms_min": 2.1542999998018786,
+      "latency_ms_max": 3.7498000001505716,
+      "latency_ms_p50": 3.18609999999353,
+      "latency_ms_p90": 3.567009999824222,
+      "latency_ms_p95": null,
+      "latency_ms_p99": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "category": "document",
+      "comparable_group": "ev_text",
+      "description": "Narrative full-text search",
+      "semantics_note": "MongoDB text index (stemmed, OR semantics) vs PostgreSQL to_tsvector/plainto_tsquery (AND semantics): result sets can differ; latency only, not result equality.",
+      "scale": 1.0,
+      "executed": true,
+      "note": null,
+      "rows_returned": 5,
+      "trials_attempted": 10,
+      "failure_rate": 0.0,
+      "throughput_rows_per_s": 2280.8658167389135,
+      "latency_ms_n": 10,
+      "latency_ms_mean": 2.277229999890551,
+      "latency_ms_median": 2.192149999928006,
+      "latency_ms_std": 0.2846551209198601,
+      "latency_ms_min": 2.0049999998263957,
+      "latency_ms_max": 2.7501999998094107,
+      "latency_ms_p50": 2.192149999928006,
+      "latency_ms_p90": 2.6708199998665805,
+      "latency_ms_p95": null,
+      "latency_ms_p99": null
+    }
+  ],
+  "comparisons": [],
+  "trials": [
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 0,
+      "is_warmup": true,
+      "latency_ms": 14.302199999747245,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 1,
+      "is_warmup": true,
+      "latency_ms": 4.271099999641592,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 2,
+      "is_warmup": false,
+      "latency_ms": 4.483300000174495,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 3,
+      "is_warmup": false,
+      "latency_ms": 3.528600000208826,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 4,
+      "is_warmup": false,
+      "latency_ms": 3.2675999996172322,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 5,
+      "is_warmup": false,
+      "latency_ms": 3.253800000038609,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 6,
+      "is_warmup": false,
+      "latency_ms": 3.1625999999960186,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 7,
+      "is_warmup": false,
+      "latency_ms": 2.968499999951746,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 8,
+      "is_warmup": false,
+      "latency_ms": 3.0994999997346895,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 9,
+      "is_warmup": false,
+      "latency_ms": 3.37149999995745,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 10,
+      "is_warmup": false,
+      "latency_ms": 3.2145000000127766,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_filter_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 11,
+      "is_warmup": false,
+      "latency_ms": 2.9718000000684697,
+      "rows_returned": 14,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 0,
+      "is_warmup": true,
+      "latency_ms": 3.6860000000160653,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 1,
+      "is_warmup": true,
+      "latency_ms": 3.5101000003123772,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 2,
+      "is_warmup": false,
+      "latency_ms": 3.5375000002204615,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 3,
+      "is_warmup": false,
+      "latency_ms": 3.3405999997739855,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 4,
+      "is_warmup": false,
+      "latency_ms": 3.546699999787961,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 5,
+      "is_warmup": false,
+      "latency_ms": 3.7498000001505716,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 6,
+      "is_warmup": false,
+      "latency_ms": 3.2099999998536077,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 7,
+      "is_warmup": false,
+      "latency_ms": 2.8698000000986212,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 8,
+      "is_warmup": false,
+      "latency_ms": 3.1622000001334527,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 9,
+      "is_warmup": false,
+      "latency_ms": 2.1542999998018786,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 10,
+      "is_warmup": false,
+      "latency_ms": 2.8947999999218155,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_type_agg_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 11,
+      "is_warmup": false,
+      "latency_ms": 2.215699999851495,
+      "rows_returned": 7,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 0,
+      "is_warmup": true,
+      "latency_ms": 17.966599999908794,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 1,
+      "is_warmup": true,
+      "latency_ms": 2.6557999999567983,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 2,
+      "is_warmup": false,
+      "latency_ms": 2.0214999999552674,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 3,
+      "is_warmup": false,
+      "latency_ms": 2.0629000000553788,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 4,
+      "is_warmup": false,
+      "latency_ms": 2.0230999998602783,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 5,
+      "is_warmup": false,
+      "latency_ms": 2.0049999998263957,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 6,
+      "is_warmup": false,
+      "latency_ms": 2.4549999998271232,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 7,
+      "is_warmup": false,
+      "latency_ms": 2.0478999999795633,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 8,
+      "is_warmup": false,
+      "latency_ms": 2.4232999999185267,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 9,
+      "is_warmup": false,
+      "latency_ms": 2.321399999800633,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 10,
+      "is_warmup": false,
+      "latency_ms": 2.6619999998729327,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261017T151511Z-d45fa9",
+      "workload": "ev_text_mongo",
+      "database": "mongodb",
+      "scale": 1.0,
+      "trial_no": 11,
+      "is_warmup": false,
+      "latency_ms": 2.7501999998094107,
+      "rows_returned": 5,
+      "succeeded": true,
+      "error": null
+    }
+  ]
+}

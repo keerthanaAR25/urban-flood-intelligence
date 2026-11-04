@@ -1,0 +1,72 @@
+{
+  "run_id": "797bd94be103",
+  "stage": "ingest",
+  "source": "osm_facilities",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:33:25.950664+00:00",
+  "duration_s": 1.126,
+  "counts": {
+    "input": 957,
+    "accepted": 572,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 89,
+    "loaded": 572,
+    "failed": 0,
+    "excluded_non_emergency_shelter": 385,
+    "stale_removed": 385,
+    "cross_file_duplicates_flagged": 0
+  },
+  "issues": [
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=public_transport)",
+      "count": 56
+    },
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=picnic_shelter)",
+      "count": 131
+    },
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=weather_shelter)",
+      "count": 4
+    },
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=gazebo)",
+      "count": 141
+    },
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=wildlife_hide)",
+      "count": 2
+    },
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=pergola)",
+      "count": 10
+    },
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=sun_shelter)",
+      "count": 32
+    },
+    {
+      "kind": "excluded_non_emergency_shelter",
+      "message": "not an emergency facility (shelter_type=bicycle_parking)",
+      "count": 9
+    }
+  ],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "files": [
+      "hospital.geojson",
+      "shelter.geojson"
+    ]
+  },
+  "dead_letters_sample": []
+}

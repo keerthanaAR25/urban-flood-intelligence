@@ -1,0 +1,27 @@
+{
+  "run_id": "67c647a4bb01",
+  "stage": "ingest",
+  "source": "tiger_roads",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:30:29.352915+00:00",
+  "duration_s": 171.496,
+  "counts": {
+    "input": 94480,
+    "accepted": 94480,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 94480,
+    "loaded": 94480,
+    "failed": 0
+  },
+  "issues": [],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "files": [
+      "tl_2025_48201_roads.shp"
+    ]
+  },
+  "dead_letters_sample": []
+}

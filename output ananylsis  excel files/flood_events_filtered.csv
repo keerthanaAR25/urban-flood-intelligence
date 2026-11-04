@@ -1,0 +1,32 @@
+_id,type,begin_utc,county/zone,damage_usd,deaths,narrative
+uf:storm_event:noaa:1296585,Tornado,2025-11-24T19:41:00+00:00,HARRIS,,"{'direct': 0, 'indirect': 0}","Tornado formed just north of Louetta Rd near the intersection with Old Louetta Rd. It moved northeasterly through the Colony Creek Village, Memorial Northwest, "
+uf:storm_event:noaa:1296584,Tornado,2025-11-24T19:23:00+00:00,HARRIS,,"{'direct': 0, 'indirect': 0}",NWS storm survey teams investigated an areas of damage across the Riata Ranch area in northwest Harris County after a tornadic storm moved through the area. Sur
+uf:storm_event:noaa:1293773,Thunderstorm Wind,2025-10-25T09:33:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}","Emergency Manager reported downed tree limbs located at the intersection of Kingwood Dr. and Forest Shores Dr. in Kingwood, TX."
+uf:storm_event:noaa:1293772,Thunderstorm Wind,2025-10-25T08:55:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",AWOS station KMCJ Houston Univ measured a 59 mph wind gust.
+uf:storm_event:noaa:1293771,Thunderstorm Wind,2025-10-25T08:54:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",ASOS station KHOU Houston Hobby measured a 63 mph wind gust.
+uf:storm_event:noaa:1293766,Thunderstorm Wind,2025-10-25T08:10:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}","Emergency Manager reported downed fences in the Northern Point subdivision in Tomball, TX."
+uf:storm_event:noaa:1281249,Flash Flood,2025-08-31T19:05:00+00:00,HARRIS,75000.0,"{'direct': 0, 'indirect': 0}",Fire Department preformed over 10 different water rescues across the Houston area.||TxDOT also reported flash flooding near I-45 and I-610. Areas west of I-45 f
+uf:storm_event:noaa:1281246,Thunderstorm Wind,2025-08-19T13:18:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Photo sent by Harris County Pct 4 employee showing trees down on Waller Spring Creek  Rd. Time estimated from radar. Wind speeds were estimated at 60 mph.
+uf:storm_event:noaa:1281243,Hail,2025-08-19T01:36:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",An mPING reported indicated 1.25 inch hail in the area.
+uf:storm_event:noaa:1281242,Hail,2025-08-19T01:08:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}","An mPING report was received in the area, indicating 1.25 inch hail."
+uf:storm_event:noaa:1281241,Hail,2025-08-19T00:40:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Fort Bend emergency manager reported golf ball size hail in Champions Forest.
+uf:storm_event:noaa:1281240,Hail,2025-08-19T00:40:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Storm spotter reported marble to quarter size hail near FM 1960 and Veterans Memorial  Drive.
+uf:storm_event:noaa:1269924,Thunderstorm Wind,2025-08-04T15:55:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",AWOS station KMCJ Houston Univ measured a 63 mph wind gust.
+uf:storm_event:noaa:1266362,Flood,2025-06-12T10:32:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Storm chaser shared video on social media showing ponding on I-69 frontage road.
+uf:storm_event:noaa:1266262,Hail,2025-06-09T10:52:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Broadcast media shared photos in slack of a hailstone around 1.25-1.5 inches in size.
+uf:storm_event:noaa:1266223,Flash Flood,2025-06-04T21:35:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Traffic cameras showed road closure due to high water along frontage roads along I-10 E at Jensen. Broadcast media also reported submerged cars in the underpass
+uf:storm_event:noaa:1256293,Thunderstorm Wind,2025-05-27T05:48:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Mesonet station LHFT2 in Lake Houston at FM 1960 measured a 58 mph wind gust.
+uf:storm_event:noaa:1256276,Thunderstorm Wind,2025-05-27T05:30:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",A member of the public reported trees blown down near Kingwood.
+uf:storm_event:noaa:1256287,Thunderstorm Wind,2025-05-27T05:26:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",ASOS station KIAH at Bush Intercontinental Airport measured a 60 mph wind gust.
+uf:storm_event:noaa:1256273,Thunderstorm Wind,2025-05-27T05:24:00+00:00,HARRIS,,"{'direct': 0, 'indirect': 0}",Law enforcement reported that a tree had blown down onto a home near Willowbrook.
+uf:storm_event:noaa:1256263,Thunderstorm Wind,2025-05-27T05:09:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",A Trained storm spotter estimated wind gusts up to 60 mph in Spring.
+uf:storm_event:noaa:1255634,Hail,2025-05-02T20:00:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",A member of the public reported 1 inch hail east of Kingwood through mPING.
+uf:storm_event:noaa:1255609,Hail,2025-05-02T19:58:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",A member of the public reported 1 inch hail near Kingwood through mPING.
+uf:storm_event:noaa:1255606,Hail,2025-05-02T17:26:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",An emergency manager reported 1.25 inch hail near Huffman at FM 1960 and FM2100.
+uf:storm_event:noaa:1240919,Thunderstorm Wind,2025-03-24T08:21:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",KHOU ASOS station recorded a 61 mph wind gust.
+uf:storm_event:noaa:1240918,Thunderstorm Wind,2025-03-24T08:20:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Mesonet station 9221D at Morgan's Point measured a 58 mph wind gust.
+uf:storm_event:noaa:1235574,High Wind,2025-03-04T21:28:00+00:00,COASTAL HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Mesonet station WNJ30 at Johnson Space Center measured a 58 MPH non-thunderstorm wind gust.
+uf:storm_event:noaa:1235573,High Wind,2025-03-04T21:18:00+00:00,INLAND HARRIS,0.0,"{'direct': 0, 'indirect': 0}","Law enforcement reported downed trees and branches on powerlines across the area from Spring Branch, Stafford and Midtown. These resulted in sporadic power outa"
+uf:storm_event:noaa:1235565,Thunderstorm Wind,2025-03-04T16:08:00+00:00,HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Mesonet station HCFT2 at Harris County Flood Control at B measured a 79 MPH wind gust.
+uf:storm_event:noaa:1231473,Winter Storm,2025-01-21T00:00:00+00:00,COASTAL HARRIS,0.0,"{'direct': 0, 'indirect': 0}",Numerous snowfall measurements were reported across the coastal area of Harris country on the 21st in the aftermath of a winter storm. Measurements taken by mem
+uf:storm_event:noaa:1231497,Winter Storm,2025-01-21T00:00:00+00:00,INLAND HARRIS,0.0,"{'direct': 1, 'indirect': 1}",Countless reports of winter precipitation were received throughout the inland Harris county area during strong winter storm. The storm began on the evening on t

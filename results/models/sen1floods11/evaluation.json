@@ -1,0 +1,178 @@
+{
+  "generated_at": "2026-10-15T20:54:56.889830+00:00",
+  "run_mode": "full",
+  "chips_total": 20,
+  "chips_labelled_compatible": 20,
+  "pairing_problems": [],
+  "seed": 42,
+  "methods": {
+    "M0": "per-chip Otsu threshold on VV (dB)",
+    "M1": "global VV threshold tuned on train (max water F1), reported on test"
+  },
+  "split": {
+    "method": "chip_level_fallback (fewer than 3 events: spatial leakage between chips is possible)",
+    "test": [
+      "USA_232060",
+      "USA_11422",
+      "USA_211406",
+      "USA_1082482"
+    ],
+    "val": [
+      "USA_179917",
+      "USA_198411",
+      "USA_217598",
+      "USA_231124"
+    ],
+    "train": [
+      "USA_114964",
+      "USA_19225",
+      "USA_225017",
+      "USA_181263",
+      "USA_1039203",
+      "USA_181503",
+      "USA_1049586",
+      "USA_224165",
+      "USA_115033",
+      "USA_170264",
+      "USA_1010394",
+      "USA_1068362"
+    ]
+  },
+  "M1_tuning": {
+    "train_threshold_db": -18.5,
+    "train_f1": 0.5330849835069355,
+    "val_selected_threshold_db": -17.75,
+    "val_f1": 0.6575702116650537
+  },
+  "test_M0_otsu": {
+    "confusion_matrix": {
+      "labels": [
+        "not_water",
+        "water"
+      ],
+      "rows=true,cols=pred": [
+        [
+          684496,
+          322935
+        ],
+        [
+          3356,
+          37713
+        ]
+      ]
+    },
+    "not_water": {
+      "precision": 0.9951210434802835,
+      "recall": 0.6794470291265605,
+      "f1": 0.8075300702006686,
+      "iou": 0.6771911391816475,
+      "support": 1007431
+    },
+    "water": {
+      "precision": 0.10457010714048047,
+      "recall": 0.9182838637415082,
+      "f1": 0.18775904430233226,
+      "iou": 0.10360600432962275,
+      "support": 41069
+    },
+    "accuracy": 0.6888020982355746,
+    "mean_iou": 0.39039857175563514,
+    "per_chip_water": {
+      "USA_232060": {
+        "precision": 0.0139882491186839,
+        "recall": 0.8686514886164624,
+        "f1": 0.02753312116053586,
+        "iou": 0.013958724202626642,
+        "support": 1713
+      },
+      "USA_11422": {
+        "precision": 0.4979820627802691,
+        "recall": 0.9249028317601332,
+        "f1": 0.647396035755927,
+        "iou": 0.4786294088068386,
+        "support": 36020
+      },
+      "USA_211406": {
+        "precision": 0.011913609933108906,
+        "recall": 0.9646017699115044,
+        "f1": 0.02353652479972361,
+        "iou": 0.011908403618406678,
+        "support": 1130
+      },
+      "USA_1082482": {
+        "precision": 0.018981862934262263,
+        "recall": 0.8250226654578422,
+        "f1": 0.037109912628584825,
+        "iou": 0.018905751711386042,
+        "support": 2206
+      }
+    }
+  },
+  "test_M1_tuned_threshold": {
+    "confusion_matrix": {
+      "labels": [
+        "not_water",
+        "water"
+      ],
+      "rows=true,cols=pred": [
+        [
+          986410,
+          21021
+        ],
+        [
+          12498,
+          28571
+        ]
+      ]
+    },
+    "not_water": {
+      "precision": 0.9874883372642926,
+      "recall": 0.9791340548384951,
+      "f1": 0.9832934514057695,
+      "iou": 0.9671359476983202,
+      "support": 1007431
+    },
+    "water": {
+      "precision": 0.5761211485723504,
+      "recall": 0.6956828751613139,
+      "f1": 0.6302820396863039,
+      "iou": 0.46015461426960863,
+      "support": 41069
+    },
+    "accuracy": 0.9680314735336194,
+    "mean_iou": 0.7136452809839644,
+    "per_chip_water": {
+      "USA_232060": {
+        "precision": 0.11441144114411442,
+        "recall": 0.4249854057209574,
+        "f1": 0.1802872709262011,
+        "iou": 0.09907457811649428,
+        "support": 1713
+      },
+      "USA_11422": {
+        "precision": 0.7852054957827914,
+        "recall": 0.7314269850083287,
+        "f1": 0.7573627700401017,
+        "iou": 0.6094801859948643,
+        "support": 36020
+      },
+      "USA_211406": {
+        "precision": 0.11548117154811716,
+        "recall": 0.6106194690265486,
+        "f1": 0.19422941590429277,
+        "iou": 0.10756040530007795,
+        "support": 1130
+      },
+      "USA_1082482": {
+        "precision": 0.21804917589840583,
+        "recall": 0.3658204895738894,
+        "f1": 0.2732351447435246,
+        "iou": 0.15823529411764706,
+        "support": 2206
+      }
+    }
+  },
+  "exported_masks": 20,
+  "polygons_loaded": 20,
+  "sar_extents_in_study_area": 0
+}

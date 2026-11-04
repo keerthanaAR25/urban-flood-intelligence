@@ -1,0 +1,91 @@
+﻿,flood_area,extent_type,facility,name,type,via,road,distance_m,conf
+0,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677239,Gazebo,shelter_unverified,direct,,1608.87600729,0.35
+1,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/567813747,Baylor College of Medicine McNair Campus,hospital,direct,,1703.8707554,0.35
+2,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/129131939,The Woman's Hospital of Texas,hospital,direct,,780.88066403,0.35
+3,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/426628324,Shriners Hospitals for Children — Houston,hospital,direct,,1919.01762803,0.35
+4,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/1532501246,,shelter_unverified,direct,,1836.93734369,0.35
+5,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/567855233,Sun Behavioral Houston,hospital,direct,,782.96802372,0.35
+6,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/2164854065,,shelter_unverified,direct,,605.06981487,0.35
+7,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/567866262,Texas Orthopedic Hospital,hospital,direct,,1405.62077951,0.35
+8,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/1093818893,,shelter_unverified,direct,,1851.36683696,0.35
+9,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/567813753,Michael E. DeBakey VA Medical Center,hospital,direct,,1968.8198233,0.35
+10,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677594,,shelter_unverified,direct,,1699.02936391,0.35
+11,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677592,,shelter_unverified,direct,,1673.07884371,0.35
+12,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677595,,shelter_unverified,direct,,1698.65889601,0.35
+13,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677593,,shelter_unverified,direct,,1703.74540169,0.35
+14,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763107,,shelter_unverified,direct,,743.98789328,0.35
+15,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931983,,shelter_unverified,direct,,513.02679433,0.35
+16,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/588485519,,shelter_unverified,direct,,810.36454348,0.35
+17,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628440,,shelter_unverified,direct,,1720.40853266,0.35
+18,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530588,,shelter_unverified,direct,,677.94612217,0.35
+19,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763106,,shelter_unverified,direct,,654.38861562,0.35
+20,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530587,,shelter_unverified,direct,,678.45703803,0.35
+21,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/589111755,,shelter_unverified,direct,,434.19436733,0.35
+22,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,direct,,678.38616477,0.35
+23,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/628566849,Nau Family Pavilion,shelter_unverified,direct,,1569.48474515,0.35
+24,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628441,,shelter_unverified,direct,,1632.45204478,0.35
+25,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,direct,,759.5646478,0.35
+26,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/589065835,,shelter_unverified,direct,,1094.76488662,0.35
+27,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931986,,shelter_unverified,direct,,575.49886077,0.35
+28,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931984,,shelter_unverified,direct,,544.81031588,0.35
+29,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931987,,shelter_unverified,direct,,573.60747403,0.35
+30,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931985,,shelter_unverified,direct,,525.31973251,0.35
+31,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/592199029,,shelter_unverified,direct,,534.50960044,0.35
+32,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/749857053,,shelter_unverified,direct,,1300.11160096,0.35
+33,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044373,,shelter_unverified,exposed_access_road,Main St,1.35663879,0.34683450949
+34,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044374,,shelter_unverified,exposed_access_road,Main St,1.40438382,0.34672310442
+35,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/536951679,,shelter_unverified,exposed_access_road,Harrisburg Blvd,4.34859604,0.33985327590666664
+36,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/537048602,,shelter_unverified,exposed_access_road,Harrisburg Blvd,5.23648864,0.33778152650666665
+37,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530588,,shelter_unverified,exposed_access_road,N Main St,21.14036057,0.30067249200333335
+38,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677239,Gazebo,shelter_unverified,exposed_access_road,US Hwy 90 Alt,22.98994006,0.2963568065266666
+39,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628440,,shelter_unverified,exposed_access_road,Hutchins St,25.62643158,0.29020499297999997
+40,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530587,,shelter_unverified,exposed_access_road,N Main St,28.99359037,0.28234828913666665
+41,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,exposed_access_road,La Branch St,30.34144717,0.27920328993666665
+42,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/749857053,,shelter_unverified,exposed_access_road,McKinney St,34.6793673,0.26908147629999996
+43,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/356816038,Plaza Specialty Hospital,hospital,exposed_access_road,Austin St,37.83535674,0.26171750093999996
+44,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677239,Gazebo,shelter_unverified,exposed_access_road,US Hwy 90 Alt,39.00876822,0.25897954081999996
+45,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/229203752,US Pain & Spine Hospital,hospital,exposed_access_road,La Branch St,40.06032491,0.25652590854333335
+46,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628441,,shelter_unverified,exposed_access_road,Hutchins St,43.69816063,0.24803762519666664
+47,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/207815845,Kindred Hospital Houston Medical Center,hospital,exposed_access_road,Main St,50.56112664,0.23202403784
+48,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/567613307,Park Plaza Hospital,hospital,exposed_access_road,Austin St,54.21131416,0.22350693362666663
+49,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/567866262,Texas Orthopedic Hospital,hospital,exposed_access_road,Main St,57.25803313,0.21639792269666666
+50,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,exposed_access_road,McKinney St,57.91963646,0.21485418159333333
+51,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/597306771,Houston Methodist Hospital,hospital,exposed_access_road,Fannin St,59.0616918,0.2121893858
+52,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,exposed_access_road,Lamar St,62.35181087,0.2045124413033333
+53,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/207815845,Kindred Hospital Houston Medical Center,hospital,exposed_access_road,Fannin St,63.04926158,0.2028850563133333
+54,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/426628324,Shriners Hospitals for Children — Houston,hospital,exposed_access_road,Main St,66.40033502,0.19506588495333335
+55,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,exposed_access_road,Austin St,70.22516263,0.18614128719666667
+56,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677592,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,71.34948811,0.18351786107666665
+57,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677592,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,87.67971802,0.14541399128666666
+58,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763106,,shelter_unverified,exposed_access_road,N Main St,101.06881603,0.11417276259666669
+59,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044373,,shelter_unverified,exposed_access_road,Travis St,101.37387146,0.11346096659333331
+60,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044374,,shelter_unverified,exposed_access_road,Travis St,102.00390752,0.11199088245333334
+61,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/13290749148,,hospital,exposed_access_road,I- 610,102.45886615,0.11092931231666665
+62,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044374,,shelter_unverified,exposed_access_road,Fannin St,103.21651613,0.10916146236333332
+63,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044373,,shelter_unverified,exposed_access_road,Fannin St,103.23152005,0.10912645321666664
+64,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5927464174,,shelter_unverified,exposed_access_road,I- 610,106.3588696,0.10182930426666664
+65,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5927464175,,shelter_unverified,exposed_access_road,I- 610,106.7684377,0.10087364536666663
+66,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873390,,shelter_unverified,exposed_access_road,I- 610,108.3215479,0.09724972156666666
+67,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873391,,shelter_unverified,exposed_access_road,I- 610,108.57664824,0.09665448743999999
+68,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677595,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,113.85759916,0.08433226862666664
+69,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677594,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,116.08518209,0.07913457512333333
+70,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763107,,shelter_unverified,exposed_access_road,Heights Hike and Bike Trl,118.1659432,0.07427946586666667
+71,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873392,,shelter_unverified,exposed_access_road,I- 610,146.11717852,0.06999999999999999
+72,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873393,,shelter_unverified,exposed_access_road,I- 610,146.38120738,0.06999999999999999
+73,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873390,,shelter_unverified,exposed_access_road,I- 610,132.11669179,0.06999999999999999
+74,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5927464175,,shelter_unverified,exposed_access_road,I- 610,129.65726423,0.06999999999999999
+75,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873391,,shelter_unverified,exposed_access_road,I- 610,132.26344384,0.06999999999999999
+76,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5927464174,,shelter_unverified,exposed_access_road,I- 610,129.18230012,0.06999999999999999
+77,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/874801357,Woodland Field Station,shelter_unverified,exposed_access_road,I- 610,121.56456175,0.06999999999999999
+78,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/13290749148,,hospital,exposed_access_road,I- 610,125.53838746,0.06999999999999999
+79,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/567813747,Baylor College of Medicine McNair Campus,hospital,exposed_access_road,Cambridge St,135.04695417,0.06999999999999999
+80,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677593,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,136.39715113,0.06999999999999999
+81,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677594,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,132.17102284,0.06999999999999999
+82,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677595,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,129.97028486,0.06999999999999999
+83,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873392,,shelter_unverified,exposed_access_road,I- 610,121.34674954,0.06999999999999999
+84,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:node/5903873393,,shelter_unverified,exposed_access_road,I- 610,121.69857805,0.06999999999999999
+85,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/874801357,Woodland Field Station,shelter_unverified,exposed_access_road,I- 610,141.37728389,0.06999999999999999
+86,uf:flood_area:noaa:1281249-buffer,reported_location_buffer,uf:facility:osm:way/544677593,,shelter_unverified,exposed_access_road,US Hwy 90 Alt,120.29814802,0.06999999999999999
+87,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/229203752,US Pain & Spine Hospital,hospital,exposed_access_road,Austin St,138.54939927,0.06999999999999999
+88,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/356816038,Plaza Specialty Hospital,hospital,exposed_access_road,La Branch St,134.81328549,0.06999999999999999
+89,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,exposed_access_road,Dallas St,145.44451508,0.06999999999999999

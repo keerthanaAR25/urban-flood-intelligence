@@ -1,0 +1,35 @@
+﻿,facility,name,type,n_areas,exposed_access_roads
+0,uf:facility:osm:way/426628324,Shriners Hospitals for Children — Houston,hospital,2,1
+1,uf:facility:osm:way/567866262,Texas Orthopedic Hospital,hospital,2,1
+2,uf:facility:osm:way/535044374,,shelter_unverified,1,3
+3,uf:facility:osm:way/535044373,,shelter_unverified,1,3
+4,uf:facility:osm:node/2538903786,,shelter_unverified,1,3
+5,uf:facility:osm:way/207815845,Kindred Hospital Houston Medical Center,hospital,1,2
+6,uf:facility:osm:way/229203752,US Pain & Spine Hospital,hospital,1,2
+7,uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,1,2
+8,uf:facility:osm:node/356816038,Plaza Specialty Hospital,hospital,1,2
+9,uf:facility:osm:node/13290749148,,hospital,1,2
+10,uf:facility:osm:way/544677239,Gazebo,shelter_unverified,1,2
+11,uf:facility:osm:way/544677592,,shelter_unverified,1,2
+12,uf:facility:osm:way/544677593,,shelter_unverified,1,2
+13,uf:facility:osm:way/544677594,,shelter_unverified,1,2
+14,uf:facility:osm:way/544677595,,shelter_unverified,1,2
+15,uf:facility:osm:way/874801357,Woodland Field Station,shelter_unverified,1,2
+16,uf:facility:osm:node/5903873390,,shelter_unverified,1,2
+17,uf:facility:osm:node/5903873391,,shelter_unverified,1,2
+18,uf:facility:osm:node/5903873392,,shelter_unverified,1,2
+19,uf:facility:osm:node/5903873393,,shelter_unverified,1,2
+20,uf:facility:osm:node/5927464174,,shelter_unverified,1,2
+21,uf:facility:osm:node/5927464175,,shelter_unverified,1,2
+22,uf:facility:osm:way/536951679,,shelter_unverified,1,1
+23,uf:facility:osm:way/537048602,,shelter_unverified,1,1
+24,uf:facility:osm:way/328763107,,shelter_unverified,1,1
+25,uf:facility:osm:way/567613307,Park Plaza Hospital,hospital,1,1
+26,uf:facility:osm:way/567813747,Baylor College of Medicine McNair Campus,hospital,1,1
+27,uf:facility:osm:way/398628441,,shelter_unverified,1,1
+28,uf:facility:osm:way/597306771,Houston Methodist Hospital,hospital,1,1
+29,uf:facility:osm:way/328763106,,shelter_unverified,1,1
+30,uf:facility:osm:way/398628440,,shelter_unverified,1,1
+31,uf:facility:osm:way/563530587,,shelter_unverified,1,1
+32,uf:facility:osm:way/563530588,,shelter_unverified,1,1
+33,uf:facility:osm:way/749857053,,shelter_unverified,1,1

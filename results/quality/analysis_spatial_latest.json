@@ -1,0 +1,32 @@
+{
+  "run_id": "4c937338d9bb",
+  "stage": "analysis",
+  "source": "spatial",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:55:47.744953+00:00",
+  "duration_s": 28.235,
+  "counts": {
+    "input": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 0,
+    "loaded": 0,
+    "failed": 0,
+    "road_exposure_rows": 1007,
+    "facility_exposure_rows": 33,
+    "population_exposure_rows": 33,
+    "facility_access_road_rows": 2509,
+    "accessibility_rows": 460,
+    "road_graph_nodes": 135997,
+    "road_graph_edges": 92758
+  },
+  "issues": [],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "buffer_m": 2000
+  },
+  "dead_letters_sample": []
+}

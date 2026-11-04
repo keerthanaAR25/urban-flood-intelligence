@@ -1,0 +1,4169 @@
+{
+  "data_root": "C:\\flood_data",
+  "exists": true,
+  "generated_at": "2026-10-15T20:40:51.777401+00:00",
+  "run_mode": "sample",
+  "file_count": 62,
+  "total_bytes": 257512627,
+  "duplicates": [
+    [
+      "roads-PostreSQL/tl_2025_48201_roads.cpg",
+      "tracts/tl_2025_48_tract.cpg"
+    ],
+    [
+      "roads-PostreSQL/tl_2025_48201_roads.prj",
+      "tracts/tl_2025_48_tract.prj"
+    ]
+  ],
+  "files": [
+    {
+      "path": "ACS_Population_SQL/ACSDT5Y2024.B01003-Column-Metadata.csv",
+      "folder": "ACS_Population_SQL",
+      "name": "ACSDT5Y2024.B01003-Column-Metadata.csv",
+      "extension": ".csv",
+      "size_bytes": 144,
+      "modified_utc": "2026-10-15T16:25:44.421373+00:00",
+      "info": {
+        "kind": "table",
+        "issues": [],
+        "comment_lines": 0,
+        "format": "csv",
+        "delimiter": ",",
+        "columns": [
+          "Column Name",
+          "Label"
+        ],
+        "sampled_rows": 4,
+        "preview": [
+          {
+            "Column Name": "GEO_ID",
+            "Label": "Geography"
+          },
+          {
+            "Column Name": "NAME",
+            "Label": "Geographic Area Name"
+          },
+          {
+            "Column Name": "B01003_001E",
+            "Label": "Estimate!!Total"
+          },
+          {
+            "Column Name": "B01003_001M",
+            "Label": "Margin of Error!!Total"
+          }
+        ],
+        "missing_fraction": {
+          "Column Name": 0.0,
+          "Label": 0.0
+        },
+        "row_count_estimate": 4
+      },
+      "source": "acs_metadata",
+      "target_database": "documentation",
+      "coverage": {
+        "method": null,
+        "in_study_area": null,
+        "detail": null
+      },
+      "sha256": "f8be60b72c1f02ad2e1d65885fb162a3f167f2654fc3e2d816211cefa8fbd380",
+      "duplicate_of": null
+    },
+    {
+      "path": "ACS_Population_SQL/ACSDT5Y2024.B01003-Data.csv",
+      "folder": "ACS_Population_SQL",
+      "name": "ACSDT5Y2024.B01003-Data.csv",
+      "extension": ".csv",
+      "size_bytes": 90805,
+      "modified_utc": "2026-10-15T16:25:44.391426+00:00",
+      "info": {
+        "kind": "table",
+        "issues": [],
+        "comment_lines": 0,
+        "format": "csv",
+        "delimiter": ",",
+        "columns": [
+          "GEO_ID",
+          "NAME",
+          "B01003_001E",
+          "B01003_001M",
+          "Unnamed: 4"
+        ],
+        "sampled_rows": 1116,
+        "census_label_row": true,
+        "column_labels": {
+          "GEO_ID": "Geography",
+          "NAME": "Geographic Area Name",
+          "B01003_001E": "Estimate!!Total",
+          "B01003_001M": "Margin of Error!!Total",
+          "Unnamed: 4": NaN
+        },
+        "preview": [
+          {
+            "GEO_ID": "1400000US48201100001",
+            "NAME": "Census Tract 1000.01; Harris County; Texas",
+            "B01003_001E": "5869",
+            "B01003_001M": "917",
+            "Unnamed: 4": ""
+          },
+          {
+            "GEO_ID": "1400000US48201210400",
+            "NAME": "Census Tract 2104; Harris County; Texas",
+            "B01003_001E": "3628",
+            "B01003_001M": "585",
+            "Unnamed: 4": ""
+          },
+          {
+            "GEO_ID": "1400000US48201210500",
+            "NAME": "Census Tract 2105; Harris County; Texas",
+            "B01003_001E": "4767",
+            "B01003_001M": "585",
+            "Unnamed: 4": ""
+          },
+          {
+            "GEO_ID": "1400000US48201210600",
+            "NAME": "Census Tract 2106; Harris County; Texas",
+            "B01003_001E": "5415",
+            "B01003_001M": "1589",
+            "Unnamed: 4": ""
+          },
+          {
+            "GEO_ID": "1400000US48201210700",
+            "NAME": "Census Tract 2107; Harris County; Texas",
+            "B01003_001E": "2208",
+            "B01003_001M": "410",
+            "Unnamed: 4": ""
+          }
+        ],
+        "missing_fraction": {
+          "GEO_ID": 0.0,
+          "NAME": 0.0,
+          "B01003_001E": 0.0,
+          "B01003_001M": 0.0,
+          "Unnamed: 4": 1.0
+        },
+        "row_count_estimate": 1116
+      },
+      "source": "acs_b01003",
+      "target_database": "postgres",
+      "coverage": {
+        "method": "geoid_prefix",
+        "in_study_area": true,
+        "detail": null,
+        "sample_geoids": [
+          "1400000US48201100001",
+          "1400000US48201210400",
+          "1400000US48201210500",
+          "1400000US48201210600",
+          "1400000US48201210700"
+        ]
+      },
+      "sha256": "5142b7e45074e4b45a793129e49d63bdf303e5b052d9a5d7fd1b0cd4585661a8",
+      "duplicate_of": null
+    },
+    {
+      "path": "ACS_Population_SQL/ACSDT5Y2024.B01003-Table-Notes.txt",
+      "folder": "ACS_Population_SQL",
+      "name": "ACSDT5Y2024.B01003-Table-Notes.txt",
+      "extension": ".txt",
+      "size_bytes": 11368,
+      "modified_utc": "2026-10-15T16:25:44.433939+00:00",
+      "info": {
+        "kind": "text",
+        "issues": [],
+        "head": "\n\n=============================================================================================================\nKey Table Information\n=============================================================================================================\n\nTable Title\n\n  Total Population\n  \n-------------------------------------------------------------------------------------------------------------\n\nTable ID\n\n  ACSDT5Y2024.B01003\n  \n-------------------------------------------------------------------------------------------------------------\n\nSurvey/Program\n\n  American Community Survey\n  \n-------------------------------------------------------------------------------------------------------------\n\nYear\n\n  2024\n  \n-------------------------------------------------------------------------------------------------------------\n\nDataset\n\n  ACS 5-Year Estimates Detailed Tables\n  \n-------------------------------------------------------------------------------------------------------------\n\nSource\n\n  U.S. Census Bureau, 2024 American Community Survey, 5-Year Estimates\n  \n-------------------------------------------------------------------------------------------------------------\n\nDataset Universe\n\n  The dataset universe of the American Community Survey (ACS) is the U.S. resident population and housing. For more information about ACS residence rules, see the <a href=\\\"https://www.census.gov/programs-surveys/acs/methodology/design-and-methodology.html\\\">ACS Design and Methodology Report<\\/a>. Note that each table describes the specific universe of interest for that set of estimates.<br/><br/>\n  \n-------------------------------------------------------------------------------------------------------------\n\n=============================================================================================================\nMethodology\n=============================================================================================================\n\nUnit(s) of Observation\n\n  American Community Survey (ACS) data are collected from individuals living in housing units and group quarters, and about housing units whether occupied or vacant. For more information about ACS sampling and data collection, see the <a href=\\\"https://www.census.gov/programs-surveys/acs/methodology/design-and-methodology.html\\\">ACS Design and Methodology Report<\\/a>.<br/><br/>\n  \n-------------------------------------------------------------------------------------------------------------\n\nGeography Coverage\n\n  ACS data generally reflect the geographic boundaries of legal and statistical areas as of January 1 of the estimate year. For more information, see <a href=\\\"https://www.census.gov/programs-surveys/acs/geography-acs/geography-boundaries-by-year.html\\\"> Geography Boundaries by Year<\\/a>.<br /><br />Estimates of urban and rural populations, housing units, and characteristics reflect boundaries of urban areas defined based on 2020 Census data. As a result, data for urban and rural areas from the ACS do not necessar"
+      },
+      "source": "acs_table_notes",
+      "target_database": "documentation",
+      "coverage": {
+        "method": null,
+        "in_study_area": null,
+        "detail": null
+      },
+      "sha256": "a75643927fad173159fc8d3884edff2f4058155fce1853ec6dda2d5f15bae370",
+      "duplicate_of": null
+    },
+    {
+      "path": "OpenStreetMap-SQL(hospital)/hospital.geojson",
+      "folder": "OpenStreetMap-SQL(hospital)",
+      "name": "hospital.geojson",
+      "extension": ".geojson",
+      "size_bytes": 254930,
+      "modified_utc": "2026-08-30T20:22:14.264089+00:00",
+      "info": {
+        "kind": "json",
+        "issues": [],
+        "format": "geojson",
+        "feature_count": 123,
+        "geometry_types": {
+          "Polygon": 89,
+          "Point": 34
+        },
+        "features_without_geometry": 0,
+        "property_keys": {
+          "@id": 123,
+          "amenity": 123,
+          "healthcare": 123,
+          "name": 119,
+          "addr:city": 112,
+          "addr:housenumber": 112,
+          "addr:postcode": 112,
+          "website": 112,
+          "addr:street": 111,
+          "phone": 103,
+          "operator": 93,
+          "emergency": 85,
+          "addr:state": 77,
+          "beds": 77,
+          "opening_hours": 55,
+          "operator:wikidata": 47,
+          "gnis:feature_id": 41,
+          "healthcare:speciality": 31,
+          "wikidata": 20,
+          "check_date": 19,
+          "operator:type": 18,
+          "old_name": 16,
+          "building": 14,
+          "wikipedia": 12,
+          "wheelchair": 5,
+          "source": 4,
+          "short_name": 4,
+          "operator:wikipedia": 4,
+          "alt_name": 3,
+          "layer": 2,
+          "height": 2,
+          "operator:short": 2,
+          "contact:facebook": 2,
+          "type": 1,
+          "name_1": 1,
+          "social_facility": 1,
+          "social_facility:for": 1,
+          "contact:phone": 1,
+          "contact:website": 1,
+          "ele": 1,
+          "access": 1,
+          "healthcare:for": 1,
+          "name:en": 1,
+          "addr:unit": 1,
+          "contact:linkedin": 1,
+          "fixme": 1,
+          "email": 1,
+          "image": 1,
+          "start_date": 1,
+          "mapillary": 1
+        },
+        "crs": "EPSG:4326 (GeoJSON default)",
+        "bounds": [
+          -95.7902518,
+          29.5069913,
+          -94.9029286,
+          30.2075727
+        ],
+        "preview": [
+          {
+            "@id": "relation/20380489",
+            "addr:city": "Houston",
+            "addr:housenumber": "6411",
+            "addr:postcode": "77030",
+            "addr:state": "TX",
+            "addr:street": "Fannin Street",
+            "amenity": "hospital",
+            "beds": "1098",
+            "building": "hospital",
+            "emergency": "yes",
+            "gnis:feature_id": "1337641",
+            "healthcare": "hospital",
+            "layer": "1",
+            "name": "Memorial Hermann-Texas Medical Center",
+            "opening_hours": "24/7",
+            "phone": "+1 713 704 4000",
+            "type": "multipolygon",
+            "website": "https://www.memorialhermann.org/locations/texas-medical-center/",
+            "wikidata": "Q6815447",
+            "wikipedia": "en:Memorial Hermann\u2013Texas Medical Center"
+          },
+          {
+            "@id": "way/43035587",
+            "addr:city": "Houston",
+            "addr:housenumber": "1504",
+            "addr:postcode": "77030",
+            "addr:state": "TX",
+            "addr:street": "Taub Loop",
+            "amenity": "hospital",
+            "beds": "444",
+            "building": "hospital",
+            "check_date": "2025-10-09",
+            "emergency": "yes",
+            "gnis:feature_id": "2015846",
+            "healthcare": "hospital",
+            "name": "Ben Taub General Hospital",
+            "opening_hours": "24/7",
+            "operator": "Harris Health",
+            "phone": "+1 713 873 2000",
+            "website": "https://www.harrishealth.org/locations-hh/Pages/ben-taub.aspx",
+            "wikidata": "Q4886546",
+            "wikipedia": "en:Ben Taub Hospital"
+          },
+          {
+            "@id": "way/48727031",
+            "addr:city": "Sugar Land",
+            "addr:housenumber": "17500",
+            "addr:postcode": "77479",
+            "addr:state": "TX",
+            "addr:street": "West Grand Parkway South",
+            "amenity": "hospital",
+            "beds": "149",
+            "emergency": "yes",
+            "healthcare": "hospital",
+            "name": "Memorial Hermann Sugar Land Hospital",
+            "opening_hours": "24/7",
+            "operator": "Memorial Hermann",
+            "phone": "+1 281 725 5000",
+            "website": "https://www.memorialhermann.org/locations/sugar-land/",
+            "wheelchair": "yes"
+          },
+          {
+            "@id": "way/51812681",
+            "addr:city": "Houston",
+            "addr:housenumber": "6411",
+            "addr:postcode": "77030",
+            "addr:state": "TX",
+            "addr:street": "Fannin Street",
+            "amenity": "hospital",
+            "beds": "310",
+            "building": "hospital",
+            "check_date": "2025-10-09",
+            "emergency": "yes",
+            "healthcare": "hospital",
+            "healthcare:speciality": "paediatrics",
+            "name": "Children's Memorial Hermann Hospital",
+            "opening_hours": "24/7",
+            "phone": "+1 713 704 5437",
+            "website": "http://childrens.memorialhermann.org/"
+          },
+          {
+            "@id": "way/51815686",
+            "addr:city": "Houston",
+            "addr:housenumber": "1515",
+            "addr:postcode": "77030",
+            "addr:state": "TX",
+            "addr:street": "Holcombe Boulevard",
+            "alt_name": "MD Anderson",
+            "amenity": "hospital",
+            "beds": "710",
+            "building": "hospital",
+            "emergency": "no",
+            "healthcare": "hospital",
+            "healthcare:speciality": "oncology",
+            "height": "30",
+            "name": "University of Texas MD Anderson Cancer Center",
+            "operator": "UT MD Anderson",
+            "operator:wikidata": "Q140421781",
+            "website": "https://www.mdanderson.org/about-md-anderson/our-locations/texas-medical-center.html",
+            "wikidata": "Q1525831",
+            "wikipedia": "en:MD Anderson Cancer Center"
+          }
+        ]
+      },
+      "source": "osm_facilities",
+      "target_database": "postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": true,
+        "detail": null,
+        "overlap_fraction": 0.9606431172737381
+      },
+      "sha256": "3732913154676d75cfaae924e86a5de7296958e590e1679a6b8c8f3ff462e7cd",
+      "duplicate_of": null
+    },
+    {
+      "path": "OpenStreetMap-SQL(hospital)/shelter.geojson",
+      "folder": "OpenStreetMap-SQL(hospital)",
+      "name": "shelter.geojson",
+      "extension": ".geojson",
+      "size_bytes": 311501,
+      "modified_utc": "2026-08-30T20:24:27.444945+00:00",
+      "info": {
+        "kind": "json",
+        "issues": [],
+        "format": "geojson",
+        "feature_count": 834,
+        "geometry_types": {
+          "Point": 834
+        },
+        "features_without_geometry": 0,
+        "property_keys": {
+          "@id": 834,
+          "amenity": 834,
+          "@geometry": 754,
+          "building": 619,
+          "shelter_type": 460,
+          "layer": 74,
+          "name": 48,
+          "bench": 42,
+          "bin": 26,
+          "source": 18,
+          "roof:shape": 15,
+          "ref": 13,
+          "roof:colour": 12,
+          "operator": 11,
+          "lit": 8,
+          "website": 5,
+          "check_date": 4,
+          "access": 4,
+          "description": 4,
+          "weather_protection": 4,
+          "building:levels": 3,
+          "wikidata": 3,
+          "fireplace": 3,
+          "covered": 3,
+          "wheelchair": 2,
+          "operator:wikidata": 2,
+          "type": 1,
+          "roof:material": 1,
+          "official_name": 1,
+          "area": 1,
+          "place": 1,
+          "amenity_1": 1,
+          "leisure": 1,
+          "start_date": 1,
+          "camera:mount": 1,
+          "camera:type": 1,
+          "shelter": 1,
+          "surveillance": 1,
+          "lockable": 1,
+          "picnic_table": 1,
+          "wikimedia_commons": 1
+        },
+        "crs": "EPSG:4326 (GeoJSON default)",
+        "bounds": [
+          -95.7996892,
+          29.5004695,
+          -95.0057948,
+          30.0999867
+        ],
+        "preview": [
+          {
+            "@id": "relation/5421067",
+            "amenity": "shelter",
+            "building": "roof",
+            "shelter_type": "public_transport",
+            "type": "multipolygon",
+            "@geometry": "center"
+          },
+          {
+            "@id": "way/46354132",
+            "amenity": "shelter",
+            "building": "roof",
+            "layer": "1",
+            "shelter_type": "public_transport",
+            "@geometry": "center"
+          },
+          {
+            "@id": "way/46725652",
+            "amenity": "shelter",
+            "building": "roof",
+            "layer": "1",
+            "shelter_type": "public_transport",
+            "@geometry": "center"
+          },
+          {
+            "@id": "way/51815374",
+            "amenity": "shelter",
+            "building": "roof",
+            "layer": "1",
+            "shelter_type": "public_transport",
+            "@geometry": "center"
+          },
+          {
+            "@id": "way/53171895",
+            "amenity": "shelter",
+            "building": "roof",
+            "layer": "1",
+            "shelter_type": "public_transport",
+            "@geometry": "center"
+          }
+        ]
+      },
+      "source": "osm_facilities",
+      "target_database": "postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": true,
+        "detail": null,
+        "overlap_fraction": 1.0
+      },
+      "sha256": "d9c22e16e413be017defc111ae518cf087bb3cc6a5876a81e537edc514b4dde0",
+      "duplicate_of": null
+    },
+    {
+      "path": "roads-PostreSQL/tl_2025_48201_roads.cpg",
+      "folder": "roads-PostreSQL",
+      "name": "tl_2025_48201_roads.cpg",
+      "extension": ".cpg",
+      "size_bytes": 5,
+      "modified_utc": "2026-08-30T20:02:58.299974+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "duplicate_of": null
+    },
+    {
+      "path": "roads-PostreSQL/tl_2025_48201_roads.dbf",
+      "folder": "roads-PostreSQL",
+      "name": "tl_2025_48201_roads.dbf",
+      "extension": ".dbf",
+      "size_bytes": 12188082,
+      "modified_utc": "2026-08-30T20:02:58.357968+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "6bc960a99c7d3321db993bf1c65f64d9b35f867649a7aa06d12637577bbf7a9b",
+      "duplicate_of": null
+    },
+    {
+      "path": "roads-PostreSQL/tl_2025_48201_roads.prj",
+      "folder": "roads-PostreSQL",
+      "name": "tl_2025_48201_roads.prj",
+      "extension": ".prj",
+      "size_bytes": 165,
+      "modified_utc": "2026-08-30T20:02:58.375550+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd",
+      "duplicate_of": null
+    },
+    {
+      "path": "roads-PostreSQL/tl_2025_48201_roads.shp",
+      "folder": "roads-PostreSQL",
+      "name": "tl_2025_48201_roads.shp",
+      "extension": ".shp",
+      "size_bytes": 18694052,
+      "modified_utc": "2026-08-30T20:02:58.525569+00:00",
+      "info": {
+        "kind": "vector",
+        "format": "shapefile",
+        "issues": [],
+        "sidecars_present": [
+          ".cpg",
+          ".dbf",
+          ".prj",
+          ".shp",
+          ".shx"
+        ],
+        "feature_count": 94480,
+        "geometry_type": "LineString",
+        "crs": "EPSG:4269",
+        "fields": [
+          "LINEARID",
+          "FULLNAME",
+          "RTTYP",
+          "MTFCC"
+        ],
+        "bounds_native": [
+          -95.957642,
+          29.497732,
+          -94.909723,
+          30.170279
+        ],
+        "bounds": [
+          -95.957642,
+          29.497732,
+          -94.909723,
+          30.170279
+        ],
+        "invalid_geometries_in_sample": 0,
+        "empty_geometries_in_sample": 0,
+        "preview": [
+          {
+            "LINEARID": "1101841944671",
+            "FULLNAME": "S Shaver St Exd",
+            "RTTYP": "M",
+            "MTFCC": "S1400"
+          },
+          {
+            "LINEARID": "1101842245566",
+            "FULLNAME": "Jacintoport Blvd Exd",
+            "RTTYP": "M",
+            "MTFCC": "S1400"
+          },
+          {
+            "LINEARID": "1101842208518",
+            "FULLNAME": "Solomon Rd Exd",
+            "RTTYP": "M",
+            "MTFCC": "S1400"
+          },
+          {
+            "LINEARID": "1101841528212",
+            "FULLNAME": "Carl Rd Exd",
+            "RTTYP": "M",
+            "MTFCC": "S1400"
+          },
+          {
+            "LINEARID": "1101842208519",
+            "FULLNAME": "Solomon Rd Exn",
+            "RTTYP": "M",
+            "MTFCC": "S1400"
+          }
+        ]
+      },
+      "source": "tiger_roads",
+      "target_database": "postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": true,
+        "detail": null,
+        "overlap_fraction": 1.0
+      },
+      "sha256": "5f0d7ca6cd7ee546f562e6914cc010e62dfe947624649e2590650773200db257",
+      "duplicate_of": null
+    },
+    {
+      "path": "roads-PostreSQL/tl_2025_48201_roads.shp.ea.iso.xml",
+      "folder": "roads-PostreSQL",
+      "name": "tl_2025_48201_roads.shp.ea.iso.xml",
+      "extension": ".xml",
+      "size_bytes": 21866,
+      "modified_utc": "2026-08-30T20:02:58.533568+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "3ca7e4276188c763547b3d1febcc333e8ec9e2397e4dfdcd155808441b183ef7",
+      "duplicate_of": null
+    },
+    {
+      "path": "roads-PostreSQL/tl_2025_48201_roads.shp.iso.xml",
+      "folder": "roads-PostreSQL",
+      "name": "tl_2025_48201_roads.shp.iso.xml",
+      "extension": ".xml",
+      "size_bytes": 50342,
+      "modified_utc": "2026-08-30T20:02:58.543569+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "35b39e8fdb71880f47b497b32e95bceef7b334596caed81114ccb704995e60e6",
+      "duplicate_of": null
+    },
+    {
+      "path": "roads-PostreSQL/tl_2025_48201_roads.shx",
+      "folder": "roads-PostreSQL",
+      "name": "tl_2025_48201_roads.shx",
+      "extension": ".shx",
+      "size_bytes": 755940,
+      "modified_utc": "2026-08-30T20:02:58.556570+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "dee3478ccc3060b2131cef444b6faff6f744f248fbbb4467fbb74d8677ef966e",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1010394_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_1010394_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1852,
+      "modified_utc": "2026-10-15T14:45:27.139486+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.02307210193568,
+          38.772724967053136,
+          -94.97707835938876,
+          38.818718709600056
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.02307210193568,
+          38.772724967053136,
+          -94.97707835938876,
+          38.818718709600056
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.005767822265625
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.02307210193568, 38.772724967053136, -94.97707835938876, 38.818718709600056] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "db7eff663a64d2cb7c890f1190d65739248066c7492323f42791e5d319021355",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1039203_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_1039203_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1769,
+      "modified_utc": "2026-10-15T14:46:01.314608+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.16105332957645,
+          38.63474373941237,
+          -95.11505958702952,
+          38.6807374819593
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.16105332957645,
+          38.63474373941237,
+          -95.11505958702952,
+          38.6807374819593
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.005859375
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.16105332957645, 38.63474373941237, -95.11505958702952, 38.6807374819593] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "70429f95dbcc4399c6b09e0fe7bfd196a3ca098ac2d1048b680d79f53f601922",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1049586_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_1049586_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1826,
+      "modified_utc": "2026-10-15T14:46:05.687752+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -94.97707835938877,
+          39.09468116488158,
+          -94.93108461684184,
+          39.1406749074285
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -94.97707835938877,
+          39.09468116488158,
+          -94.93108461684184,
+          39.1406749074285
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.0075836181640625
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.97707835938877, 39.09468116488158, -94.93108461684184, 39.1406749074285] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "abbee43f946828278436402fa5f8bc63ee9047f60f2e2a0b152a2ebcb927593f",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1068362_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_1068362_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 7009,
+      "modified_utc": "2026-10-15T14:46:08.619774+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -94.70111590410725,
+          39.370643620163094,
+          -94.65512216156033,
+          39.41663736271001
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -94.70111590410725,
+          39.370643620163094,
+          -94.65512216156033,
+          39.41663736271001
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.11865234375
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.70111590410725, 39.370643620163094, -94.65512216156033, 39.41663736271001] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "7cc38de430cf6908daa96a8800857f0b23c6aaa0377fbf04bcc5676f91dd15db",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1082482_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_1082482_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1929,
+      "modified_utc": "2026-10-15T14:46:11.182076+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.25304081467029,
+          38.81871870960005,
+          -95.20704707212336,
+          38.864712452146975
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.25304081467029,
+          38.81871870960005,
+          -95.20704707212336,
+          38.864712452146975
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.00823974609375
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.25304081467029, 38.81871870960005, -95.20704707212336, 38.864712452146975] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "751a265fa4ca723bfb765c8cf7543a06d6d8f0ef0736fcf644e82de18e69eea4",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_11422_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_11422_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 5381,
+      "modified_utc": "2026-10-15T14:46:14.958322+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -94.7931033892011,
+          39.14067490742849,
+          -94.74710964665417,
+          39.18666864997542
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -94.7931033892011,
+          39.14067490742849,
+          -94.74710964665417,
+          39.18666864997542
+        ],
+        "band1_stats": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.13720703125
+        },
+        "band1_unique_values": [
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.7931033892011, 39.14067490742849, -94.74710964665417, 39.18666864997542] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "8a87cf3ca5407973a8a038a731280234f6e1d3360e9baaeb3d487005195b6c6e",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_114964_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_114964_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1299,
+      "modified_utc": "2026-10-15T14:46:17.752629+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.11505958702952,
+          39.416637362710006,
+          -95.0690658444826,
+          39.46263110525693
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.11505958702952,
+          39.416637362710006,
+          -95.0690658444826,
+          39.46263110525693
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.0013580322265625
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.11505958702952, 39.416637362710006, -95.0690658444826, 39.46263110525693] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "63aab4213e55f0f5a8b096d3e316fc69a0a11a63712b72122158344d2243d747",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_115033_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_115033_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 2055,
+      "modified_utc": "2026-10-15T14:46:22.258951+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.16105332957645,
+          38.864712452146975,
+          -95.11505958702952,
+          38.910706194693894
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.16105332957645,
+          38.864712452146975,
+          -95.11505958702952,
+          38.910706194693894
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.00860595703125
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.16105332957645, 38.864712452146975, -95.11505958702952, 38.910706194693894] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "dace72713d774e31f82007b974e64c0622c2f13cc9a9b48e7a57001a67d35573",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_170264_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_170264_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 6226,
+      "modified_utc": "2026-10-15T14:46:25.760735+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.2990345572172,
+          38.58874999686546,
+          -95.25304081467027,
+          38.63474373941238
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.2990345572172,
+          38.58874999686546,
+          -95.25304081467027,
+          38.63474373941238
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.1648101806640625
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.2990345572172, 38.58874999686546, -95.25304081467027, 38.63474373941238] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "04dbbbe8fcc47a87426d1fde3391e4f9e84b566ccb6503446b49470131b26af5",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_179917_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_179917_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1284,
+      "modified_utc": "2026-10-15T14:46:28.454116+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -94.65512216156033,
+          38.95669993724081,
+          -94.6091284190134,
+          39.00269367978773
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -94.65512216156033,
+          38.95669993724081,
+          -94.6091284190134,
+          39.00269367978773
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.0017852783203125
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.65512216156033, 38.95669993724081, -94.6091284190134, 39.00269367978773] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "83c561041bb456908f569eb96a118bb8ed6e00b5967c01dc2cd57b890ed9e836",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_181263_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_181263_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 2015,
+      "modified_utc": "2026-10-15T14:46:31.290812+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.2990345572172,
+          38.40477502667778,
+          -95.25304081467027,
+          38.4507687692247
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.2990345572172,
+          38.40477502667778,
+          -95.25304081467027,
+          38.4507687692247
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": -0.2027740478515625
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.2990345572172, 38.40477502667778, -95.25304081467027, 38.4507687692247] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "9efce1ea17cb6ea46695116ee4e9c3230aab5a94e3060d3d6e120297e5d0375b",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_181503_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_181503_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1732,
+      "modified_utc": "2026-10-15T14:46:56.348815+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -94.70111590410725,
+          39.78458730308536,
+          -94.65512216156033,
+          39.830581045632286
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -94.70111590410725,
+          39.78458730308536,
+          -94.65512216156033,
+          39.830581045632286
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.004425048828125
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.70111590410725, 39.78458730308536, -94.65512216156033, 39.830581045632286] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "93fd7b3e75eb5a9a6f1e835a622e8e3952e4c1a79b107250b86ff7548ed1d3bc",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_19225_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_19225_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1752,
+      "modified_utc": "2026-10-15T14:46:59.602643+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.43701578485796,
+          38.63474373941237,
+          -95.39102204231104,
+          38.6807374819593
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.43701578485796,
+          38.63474373941237,
+          -95.39102204231104,
+          38.6807374819593
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.0051727294921875
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.43701578485796, 38.63474373941237, -95.39102204231104, 38.6807374819593] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "f0621c9070e0ad11fc3cd8bc19cf2c8215b011a0a2fbfd7805f60c720dc5c43e",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_198411_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_198411_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 5241,
+      "modified_utc": "2026-10-15T14:47:02.694022+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.62099075504564,
+          38.6807374819593,
+          -95.57499701249871,
+          38.72673122450622
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.62099075504564,
+          38.6807374819593,
+          -95.57499701249871,
+          38.72673122450622
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": -0.6439208984375
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.62099075504564, 38.6807374819593, -95.57499701249871, 38.72673122450622] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "ce0eea264fc318603fdd46a0b2bccc57ecc87079a001cdd6852adc24855639e5",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_211406_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_211406_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1513,
+      "modified_utc": "2026-10-15T14:47:05.850296+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.2990345572172,
+          39.55461859035077,
+          -95.25304081467027,
+          39.60061233289769
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.2990345572172,
+          39.55461859035077,
+          -95.25304081467027,
+          39.60061233289769
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.0041656494140625
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.2990345572172, 39.55461859035077, -95.25304081467027, 39.60061233289769] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "6a8626d0db91c205380a15658972ff0ccd551a870f9b08f58fb4c7c9cf120c10",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_217598_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_217598_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 7212,
+      "modified_utc": "2026-10-15T14:47:08.242770+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.02307210193568,
+          38.450768769224695,
+          -94.97707835938876,
+          38.49676251177162
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.02307210193568,
+          38.450768769224695,
+          -94.97707835938876,
+          38.49676251177162
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.155120849609375
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.02307210193568, 38.450768769224695, -94.97707835938876, 38.49676251177162] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "fc0ef2700470dc49c861b21b193fe28195688aeda1320332160be851938ed00f",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_224165_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_224165_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1144,
+      "modified_utc": "2026-10-15T14:47:11.190271+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.20704707212336,
+          39.73859356053845,
+          -95.16105332957643,
+          39.78458730308537
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.20704707212336,
+          39.73859356053845,
+          -95.16105332957643,
+          39.78458730308537
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.0005645751953125
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.20704707212336, 39.73859356053845, -95.16105332957643, 39.78458730308537] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "1ed8582957a02107986d4af0973ef534b625824ce638606fd9acfcd305c35c34",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_225017_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_225017_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 3400,
+      "modified_utc": "2026-10-15T14:48:10.676204+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.16105332957645,
+          38.95669993724081,
+          -95.11505958702952,
+          39.00269367978773
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.16105332957645,
+          38.95669993724081,
+          -95.11505958702952,
+          39.00269367978773
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.06427001953125
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.16105332957645, 38.95669993724081, -95.11505958702952, 39.00269367978773] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "687f1336fc75f1dbea75f2500f913d2de333d843f297b3dbf1d8bef3540d7981",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_231124_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_231124_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 5546,
+      "modified_utc": "2026-10-15T14:48:16.154707+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.66698449759257,
+          38.49676251177162,
+          -95.62099075504564,
+          38.54275625431854
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.66698449759257,
+          38.49676251177162,
+          -95.62099075504564,
+          38.54275625431854
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": -0.4905853271484375
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.66698449759257, 38.49676251177162, -95.62099075504564, 38.54275625431854] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "913d7c8fcb0dc9eb87d95cff202eb0f67a64256f3347a9d12a2db550f05f43fc",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_232060_LabelHand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_LabelHand_USA_232060_LabelHand.tif",
+      "extension": ".tif",
+      "size_bytes": 1854,
+      "modified_utc": "2026-10-15T14:48:19.957524+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "nodata": null,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195857e-05,
+          8.983152841195857e-05
+        ],
+        "bounds_native": [
+          -95.11505958702952,
+          38.81871870960005,
+          -95.0690658444826,
+          38.864712452146975
+        ],
+        "band_descriptions": [
+          null
+        ],
+        "bounds": [
+          -95.11505958702952,
+          38.81871870960005,
+          -95.0690658444826,
+          38.864712452146975
+        ],
+        "band1_stats": {
+          "min": -1.0,
+          "max": 1.0,
+          "mean": 0.0064239501953125
+        },
+        "band1_unique_values": [
+          -1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.11505958702952, 38.81871870960005, -95.0690658444826, 38.864712452146975] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "e009c7025245116d408332b9b0be054103ed2737c6e7b448055f8a78eab8e416",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1010394_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_1010394_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1467469,
+      "modified_utc": "2026-10-15T14:51:14.923208+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.02307210193568,
+          38.772724967053136,
+          -94.97707835938876,
+          38.818718709600056
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.02307210193568,
+          38.772724967053136,
+          -94.97707835938876,
+          38.818718709600056
+        ],
+        "band1_stats": {
+          "min": -30.426332473754883,
+          "max": 11.018107414245605,
+          "mean": -11.496034622192383
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.02307210193568, 38.772724967053136, -94.97707835938876, 38.818718709600056] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "ea5b32388a30a837a0443ee2eae249370bcff2bb9127efd52a833a3d8216505f",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1039203_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_1039203_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1472867,
+      "modified_utc": "2026-10-15T14:51:18.778145+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.16105332957645,
+          38.63474373941238,
+          -95.11505958702952,
+          38.6807374819593
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.16105332957645,
+          38.63474373941238,
+          -95.11505958702952,
+          38.6807374819593
+        ],
+        "band1_stats": {
+          "min": -28.339847564697266,
+          "max": 6.570636749267578,
+          "mean": -11.231917381286621
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.16105332957645, 38.63474373941238, -95.11505958702952, 38.6807374819593] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "cc59687144260100f19ad9783df2f0c9fa896069f7101ee15a2401c67bd2a3dc",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1049586_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_1049586_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1470920,
+      "modified_utc": "2026-10-15T14:51:21.819838+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -94.97707835938877,
+          39.09468116488158,
+          -94.93108461684184,
+          39.1406749074285
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -94.97707835938877,
+          39.09468116488158,
+          -94.93108461684184,
+          39.1406749074285
+        ],
+        "band1_stats": {
+          "min": -27.11195182800293,
+          "max": 20.58344268798828,
+          "mean": -10.549778938293457
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.97707835938877, 39.09468116488158, -94.93108461684184, 39.1406749074285] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "6f0247e1ef023c7080a3b0777bb2a3d8bdc6c3c6e24fc72c9af6e53630d03db9",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1068362_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_1068362_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1464421,
+      "modified_utc": "2026-10-15T14:51:25.255042+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -94.70111590410725,
+          39.370643620163094,
+          -94.65512216156033,
+          39.41663736271001
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -94.70111590410725,
+          39.370643620163094,
+          -94.65512216156033,
+          39.41663736271001
+        ],
+        "band1_stats": {
+          "min": -41.9606819152832,
+          "max": 9.71751880645752,
+          "mean": -12.030914306640625
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.70111590410725, 39.370643620163094, -94.65512216156033, 39.41663736271001] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "f906e4d81f982f956163ca1ab0420cd5413e05abc862f3c7916f7b2b601bec7e",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1082482_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_1082482_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1477468,
+      "modified_utc": "2026-10-15T14:51:28.741719+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.25304081467029,
+          38.818718709600056,
+          -95.20704707212336,
+          38.864712452146975
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.25304081467029,
+          38.818718709600056,
+          -95.20704707212336,
+          38.864712452146975
+        ],
+        "band1_stats": {
+          "min": -28.130992889404297,
+          "max": 9.89206600189209,
+          "mean": -10.182416915893555
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.25304081467029, 38.818718709600056, -95.20704707212336, 38.864712452146975] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "6aadb19cd4603a351b73009e7a2d7027558d2b52d1a57be92eefa8f029571810",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_11422_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_11422_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1474460,
+      "modified_utc": "2026-10-15T14:51:31.108292+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -94.7931033892011,
+          39.1406749074285,
+          -94.74710964665417,
+          39.18666864997542
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -94.7931033892011,
+          39.1406749074285,
+          -94.74710964665417,
+          39.18666864997542
+        ],
+        "band1_stats": {
+          "min": -34.795082092285156,
+          "max": 9.968461990356445,
+          "mean": -11.779558181762695
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.7931033892011, 39.1406749074285, -94.74710964665417, 39.18666864997542] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "e51aee8cf102f3b0c3267c7ba41b0e8aca6b2269d5d116cca332d4daa41fa4f9",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_114964_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_114964_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1462650,
+      "modified_utc": "2026-10-15T14:51:34.744104+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.11505958702952,
+          39.41663736271001,
+          -95.0690658444826,
+          39.46263110525693
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.11505958702952,
+          39.41663736271001,
+          -95.0690658444826,
+          39.46263110525693
+        ],
+        "band1_stats": {
+          "min": -26.413724899291992,
+          "max": 8.881864547729492,
+          "mean": -10.470762252807617
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.11505958702952, 39.41663736271001, -95.0690658444826, 39.46263110525693] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "0170f32d1dfa5c9d2e404372c5bf01edab052db6235542f625d62e74853ca157",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_115033_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_115033_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1472140,
+      "modified_utc": "2026-10-15T14:51:38.431526+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.16105332957645,
+          38.864712452146975,
+          -95.11505958702952,
+          38.910706194693894
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.16105332957645,
+          38.864712452146975,
+          -95.11505958702952,
+          38.910706194693894
+        ],
+        "band1_stats": {
+          "min": -26.540998458862305,
+          "max": 7.917611122131348,
+          "mean": -10.963903427124023
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.16105332957645, 38.864712452146975, -95.11505958702952, 38.910706194693894] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "6371abb66a90f977f80ca7b2d9ad6bc0cdd1857a8d0ed5005f6ac76c261d59ad",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_170264_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_170264_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1488371,
+      "modified_utc": "2026-10-15T14:51:43.369025+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.2990345572172,
+          38.58874999686546,
+          -95.25304081467027,
+          38.63474373941238
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.2990345572172,
+          38.58874999686546,
+          -95.25304081467027,
+          38.63474373941238
+        ],
+        "band1_stats": {
+          "min": -39.849124908447266,
+          "max": 15.369280815124512,
+          "mean": -11.487327575683594
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.2990345572172, 38.58874999686546, -95.25304081467027, 38.63474373941238] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "f7ca7d56b0f55b946fb7a73bc7d8134f7f99f994760c9b94af3e099ea9b57dda",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_179917_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_179917_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1476060,
+      "modified_utc": "2026-10-15T14:51:46.378692+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -94.65512216156033,
+          38.95669993724081,
+          -94.6091284190134,
+          39.00269367978773
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -94.65512216156033,
+          38.95669993724081,
+          -94.6091284190134,
+          39.00269367978773
+        ],
+        "band1_stats": {
+          "min": -26.631702423095703,
+          "max": 16.228240966796875,
+          "mean": -9.944302558898926
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.65512216156033, 38.95669993724081, -94.6091284190134, 39.00269367978773] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "301e0a420014596c731fc66250b0b5a8a32048b1feb1222ad28e9b4f9b5f173f",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_181263_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_181263_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1168245,
+      "modified_utc": "2026-10-15T14:51:49.357408+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.2990345572172,
+          38.40477502667778,
+          -95.25304081467027,
+          38.4507687692247
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.2990345572172,
+          38.40477502667778,
+          -95.25304081467027,
+          38.4507687692247
+        ],
+        "band1_stats": {
+          "min": -27.646055221557617,
+          "max": 5.108686923980713,
+          "mean": -11.857090950012207
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.2990345572172, 38.40477502667778, -95.25304081467027, 38.4507687692247] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "c75aaea84b0658e1e89a765a052f12ef34af66aa9d5c437f05f046165926b7a5",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_181503_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_181503_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1450163,
+      "modified_utc": "2026-10-15T14:51:52.694505+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -94.70111590410725,
+          39.78458730308537,
+          -94.65512216156033,
+          39.830581045632286
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -94.70111590410725,
+          39.78458730308537,
+          -94.65512216156033,
+          39.830581045632286
+        ],
+        "band1_stats": {
+          "min": -29.465534210205078,
+          "max": 5.635262966156006,
+          "mean": -11.889097213745117
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-94.70111590410725, 39.78458730308537, -94.65512216156033, 39.830581045632286] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "c6922a142dcf5d6c0f33960e0b204092d43eb1617ea7c28f2bba9f5639da9e12",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_19225_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_19225_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1476446,
+      "modified_utc": "2026-10-15T14:51:55.892457+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.43701578485796,
+          38.63474373941238,
+          -95.39102204231104,
+          38.6807374819593
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.43701578485796,
+          38.63474373941238,
+          -95.39102204231104,
+          38.6807374819593
+        ],
+        "band1_stats": {
+          "min": -31.91257667541504,
+          "max": 11.043879508972168,
+          "mean": -11.142457962036133
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.43701578485796, 38.63474373941238, -95.39102204231104, 38.6807374819593] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "d3040e0208eddaf0b48e62ef381b0c0bd6ccae8b77c34a1b65b769cdc9ce495a",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_198411_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_198411_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 503694,
+      "modified_utc": "2026-10-15T14:52:00.299465+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.62099075504564,
+          38.6807374819593,
+          -95.57499701249871,
+          38.72673122450622
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.62099075504564,
+          38.6807374819593,
+          -95.57499701249871,
+          38.72673122450622
+        ],
+        "band1_stats": {
+          "min": -39.54983901977539,
+          "max": 3.373091697692871,
+          "mean": -11.924225807189941
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.62099075504564, 38.6807374819593, -95.57499701249871, 38.72673122450622] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "2f5e04cd476e8f0ed2751d1a760ace8129f3cedaacbbbb2befd695956c4db1d4",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_211406_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_211406_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1461049,
+      "modified_utc": "2026-10-15T14:52:06.275930+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.2990345572172,
+          39.55461859035077,
+          -95.25304081467027,
+          39.60061233289769
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.2990345572172,
+          39.55461859035077,
+          -95.25304081467027,
+          39.60061233289769
+        ],
+        "band1_stats": {
+          "min": -31.350284576416016,
+          "max": 13.165712356567383,
+          "mean": -10.64395523071289
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.2990345572172, 39.55461859035077, -95.25304081467027, 39.60061233289769] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "48c2ff5364efbbc3b7c10d01b7c59aef12fca28448fb77a4aba4045afeb860ce",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_217598_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_217598_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1456769,
+      "modified_utc": "2026-10-15T14:52:11.558599+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.02307210193568,
+          38.4507687692247,
+          -94.97707835938876,
+          38.49676251177162
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.02307210193568,
+          38.4507687692247,
+          -94.97707835938876,
+          38.49676251177162
+        ],
+        "band1_stats": {
+          "min": -39.549774169921875,
+          "max": 11.508469581604004,
+          "mean": -12.425064086914062
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.02307210193568, 38.4507687692247, -94.97707835938876, 38.49676251177162] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "d22a985119caad30f1ac18622e81d653e1b0ae65149f06e6737e594942e0eba6",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_224165_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_224165_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1456868,
+      "modified_utc": "2026-10-15T14:52:17.901187+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.20704707212336,
+          39.73859356053845,
+          -95.16105332957643,
+          39.78458730308537
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.20704707212336,
+          39.73859356053845,
+          -95.16105332957643,
+          39.78458730308537
+        ],
+        "band1_stats": {
+          "min": -24.2385311126709,
+          "max": 12.098051071166992,
+          "mean": -9.748916625976562
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.20704707212336, 39.73859356053845, -95.16105332957643, 39.78458730308537] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "2d430ee862fb2cb7cdd0f6ddd4778c7cdf9feced59517fb614b20384adf2e27b",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_225017_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_225017_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1474692,
+      "modified_utc": "2026-10-15T14:52:21.984488+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.16105332957645,
+          38.95669993724081,
+          -95.11505958702952,
+          39.00269367978773
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.16105332957645,
+          38.95669993724081,
+          -95.11505958702952,
+          39.00269367978773
+        ],
+        "band1_stats": {
+          "min": -30.23320770263672,
+          "max": 10.868279457092285,
+          "mean": -11.014860153198242
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.16105332957645, 38.95669993724081, -95.11505958702952, 39.00269367978773] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "176c511768b44662a50cdbc04bcbe1d01e7c4c1a608e9edf2a45d53b8a086e4d",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_231124_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_231124_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 761603,
+      "modified_utc": "2026-10-15T14:52:24.713881+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.66698449759257,
+          38.49676251177162,
+          -95.62099075504564,
+          38.54275625431854
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.66698449759257,
+          38.49676251177162,
+          -95.62099075504564,
+          38.54275625431854
+        ],
+        "band1_stats": {
+          "min": -26.058134078979492,
+          "max": 10.253461837768555,
+          "mean": -10.69995403289795
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.66698449759257, 38.49676251177162, -95.62099075504564, 38.54275625431854] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "16aa90d3723a6d0e8d8f1665da730c1d7721138850697b23a2c378e6acf71ea1",
+      "duplicate_of": null
+    },
+    {
+      "path": "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_232060_S1Hand.tif",
+      "folder": "S1hand-satellite-MLDL",
+      "name": "v1.1_data_flood_events_HandLabeled_S1Hand_USA_232060_S1Hand.tif",
+      "extension": ".tif",
+      "size_bytes": 1467836,
+      "modified_utc": "2026-10-15T14:53:39.575035+00:00",
+      "info": {
+        "kind": "raster",
+        "issues": [],
+        "driver": "GTiff",
+        "width": 512,
+        "height": 512,
+        "count": 2,
+        "dtypes": [
+          "float32",
+          "float32"
+        ],
+        "nodata": NaN,
+        "crs": "EPSG:4326",
+        "resolution": [
+          8.983152841195215e-05,
+          8.983152841195215e-05
+        ],
+        "bounds_native": [
+          -95.11505958702952,
+          38.818718709600056,
+          -95.0690658444826,
+          38.864712452146975
+        ],
+        "band_descriptions": [
+          "VV",
+          "VH"
+        ],
+        "bounds": [
+          -95.11505958702952,
+          38.818718709600056,
+          -95.0690658444826,
+          38.864712452146975
+        ],
+        "band1_stats": {
+          "min": -25.736650466918945,
+          "max": 6.097775459289551,
+          "mean": -11.380374908447266
+        }
+      },
+      "source": "sen1floods11",
+      "target_database": "satellite pipeline -> postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": false,
+        "detail": "bounds [-95.11505958702952, 38.818718709600056, -95.0690658444826, 38.864712452146975] do not intersect study area bbox [-95.97, 29.49, -94.9, 30.18]",
+        "overlap_fraction": 0.0
+      },
+      "sha256": "f6be0b36a32afd681eb1a76136356f74beaf9c850c099224b440d60b6bc73841",
+      "duplicate_of": null
+    },
+    {
+      "path": "StormEvents_details-MongoDB/StormEvents_details-ftp_v1.0_d2025_c20260819.csv",
+      "folder": "StormEvents_details-MongoDB",
+      "name": "StormEvents_details-ftp_v1.0_d2025_c20260819.csv",
+      "extension": ".csv",
+      "size_bytes": 71101206,
+      "modified_utc": "2026-08-19T22:22:28+00:00",
+      "info": {
+        "kind": "table",
+        "issues": [],
+        "comment_lines": 0,
+        "format": "csv",
+        "delimiter": ",",
+        "columns": [
+          "BEGIN_YEARMONTH",
+          "BEGIN_DAY",
+          "BEGIN_TIME",
+          "END_YEARMONTH",
+          "END_DAY",
+          "END_TIME",
+          "EPISODE_ID",
+          "EVENT_ID",
+          "STATE",
+          "STATE_FIPS",
+          "YEAR",
+          "MONTH_NAME",
+          "EVENT_TYPE",
+          "CZ_TYPE",
+          "CZ_FIPS",
+          "CZ_NAME",
+          "WFO",
+          "BEGIN_DATE_TIME",
+          "CZ_TIMEZONE",
+          "END_DATE_TIME",
+          "INJURIES_DIRECT",
+          "INJURIES_INDIRECT",
+          "DEATHS_DIRECT",
+          "DEATHS_INDIRECT",
+          "DAMAGE_PROPERTY",
+          "DAMAGE_CROPS",
+          "SOURCE",
+          "MAGNITUDE",
+          "MAGNITUDE_TYPE",
+          "FLOOD_CAUSE",
+          "CATEGORY",
+          "TOR_F_SCALE",
+          "TOR_LENGTH",
+          "TOR_WIDTH",
+          "TOR_OTHER_WFO",
+          "TOR_OTHER_CZ_STATE",
+          "TOR_OTHER_CZ_FIPS",
+          "TOR_OTHER_CZ_NAME",
+          "BEGIN_RANGE",
+          "BEGIN_AZIMUTH",
+          "BEGIN_LOCATION",
+          "END_RANGE",
+          "END_AZIMUTH",
+          "END_LOCATION",
+          "BEGIN_LAT",
+          "BEGIN_LON",
+          "END_LAT",
+          "END_LON",
+          "EPISODE_NARRATIVE",
+          "EVENT_NARRATIVE",
+          "DATA_SOURCE"
+        ],
+        "sampled_rows": 2000,
+        "preview": [
+          {
+            "BEGIN_YEARMONTH": "202503",
+            "BEGIN_DAY": "31",
+            "BEGIN_TIME": "1104",
+            "END_YEARMONTH": "202503",
+            "END_DAY": "31",
+            "END_TIME": "1106",
+            "EPISODE_ID": "201366",
+            "EVENT_ID": "1252415",
+            "STATE": "GEORGIA",
+            "STATE_FIPS": "13",
+            "YEAR": "2025",
+            "MONTH_NAME": "March",
+            "EVENT_TYPE": "Thunderstorm Wind",
+            "CZ_TYPE": "C",
+            "CZ_FIPS": "45",
+            "CZ_NAME": "CARROLL",
+            "WFO": "FFC",
+            "BEGIN_DATE_TIME": "31-MAR-25 11:04:00",
+            "CZ_TIMEZONE": "EST-5",
+            "END_DATE_TIME": "31-MAR-25 11:06:00",
+            "INJURIES_DIRECT": "0",
+            "INJURIES_INDIRECT": "0",
+            "DEATHS_DIRECT": "0",
+            "DEATHS_INDIRECT": "0",
+            "DAMAGE_PROPERTY": "1.00K",
+            "DAMAGE_CROPS": "",
+            "SOURCE": "Emergency Manager",
+            "MAGNITUDE": "52.00",
+            "MAGNITUDE_TYPE": "EG",
+            "FLOOD_CAUSE": "",
+            "CATEGORY": "",
+            "TOR_F_SCALE": "",
+            "TOR_LENGTH": "",
+            "TOR_WIDTH": "",
+            "TOR_OTHER_WFO": "",
+            "TOR_OTHER_CZ_STATE": "",
+            "TOR_OTHER_CZ_FIPS": "",
+            "TOR_OTHER_CZ_NAME": "",
+            "BEGIN_RANGE": "2.22",
+            "BEGIN_AZIMUTH": "W",
+            "BEGIN_LOCATION": "TYUS",
+            "END_RANGE": "2.22",
+            "END_AZIMUTH": "W",
+            "END_LOCATION": "TYUS",
+            "BEGIN_LAT": "33.4757",
+            "BEGIN_LON": "-85.238",
+            "END_LAT": "33.4757",
+            "END_LON": "-85.238",
+            "EPISODE_NARRATIVE": "A cold-front initiated a line of thunderstorms across north and central GA through the afternoon hours of the 31st. Storms brought damaging winds along the I20 corridor and south as well as six quick spin-up tornadoes. The strongest being an EF1 between McDonough and Stockbridge crossing Hwy 75. There were also a couple reports of quarter size hail southeast of Macon.",
+            "EVENT_NARRATIVE": "Tree down at the intersection of highway 5 and old columbus road.",
+            "DATA_SOURCE": "CSV"
+          },
+          {
+            "BEGIN_YEARMONTH": "202503",
+            "BEGIN_DAY": "30",
+            "BEGIN_TIME": "1552",
+            "END_YEARMONTH": "202503",
+            "END_DAY": "30",
+            "END_TIME": "1555",
+            "EPISODE_ID": "200337",
+            "EVENT_ID": "1241136",
+            "STATE": "MICHIGAN",
+            "STATE_FIPS": "26",
+            "YEAR": "2025",
+            "MONTH_NAME": "March",
+            "EVENT_TYPE": "Tornado",
+            "CZ_TYPE": "C",
+            "CZ_FIPS": "27",
+            "CZ_NAME": "CASS",
+            "WFO": "IWX",
+            "BEGIN_DATE_TIME": "30-MAR-25 15:52:00",
+            "CZ_TIMEZONE": "EST-5",
+            "END_DATE_TIME": "30-MAR-25 15:55:00",
+            "INJURIES_DIRECT": "0",
+            "INJURIES_INDIRECT": "0",
+            "DEATHS_DIRECT": "0",
+            "DEATHS_INDIRECT": "0",
+            "DAMAGE_PROPERTY": "100.00K",
+            "DAMAGE_CROPS": "0.00K",
+            "SOURCE": "NWS Storm Survey",
+            "MAGNITUDE": "",
+            "MAGNITUDE_TYPE": "",
+            "FLOOD_CAUSE": "",
+            "CATEGORY": "",
+            "TOR_F_SCALE": "EF1",
+            "TOR_LENGTH": "2.59",
+            "TOR_WIDTH": "100",
+            "TOR_OTHER_WFO": "",
+            "TOR_OTHER_CZ_STATE": "",
+            "TOR_OTHER_CZ_FIPS": "",
+            "TOR_OTHER_CZ_NAME": "",
+            "BEGIN_RANGE": "1.24",
+            "BEGIN_AZIMUTH": "SW",
+            "BEGIN_LOCATION": "EDWARDSBURG",
+            "END_RANGE": "1.47",
+            "END_AZIMUTH": "NNE",
+            "END_LOCATION": "EDWARDSBURG",
+            "BEGIN_LAT": "41.79",
+            "BEGIN_LON": "-86.1",
+            "END_LAT": "41.82",
+            "END_LON": "-86.07",
+            "EPISODE_NARRATIVE": "A cold front pushed into the area during the afternoon and evening hours, interacting with  decent shear and MLCAPE to allow for numerous thunderstorm development. Pockets of damaging winds occurred along with a total of six confirmed tornadoes (three in far southern Lower Michigan and three in northern Indiana).",
+            "EVENT_NARRATIVE": "A brief EF-1 tornado was confirmed in Edwardsburg, MI on March 30th, 2025. The tornado started in a field west of Conrad Rd, snapping and uprooting trees as it moved northeast towards the Edwardsburg Primary School, where EF-0 damage was noted. The tornado continued to the northeast and intensified, where several homes and businesses sustained damage on the east side of Pleasant Lake. The Starboard Choice Marina building sustained roof damage, a boat lift and dock were removed from the lake and flipped over, and a few boats were damaged as well, including one that was flipped and lifted over a fence. The most intense damage was seen along Dailey Road, where numerous large trees were snapped and uprooted, with estimated peak wind speeds of 90 mph. Overall, the tornado was on the ground for 3 minutes and had a peak intensity of EF-1. There were also areas of straight-line wind damage noted throughout Edwardsburg, indicative that the tornado was likely embedded within the line of storms that moved through.",
+            "DATA_SOURCE": "CSV"
+          },
+          {
+            "BEGIN_YEARMONTH": "202501",
+            "BEGIN_DAY": "5",
+            "BEGIN_TIME": "1800",
+            "END_YEARMONTH": "202501",
+            "END_DAY": "6",
+            "END_TIME": "2227",
+            "EPISODE_ID": "197733",
+            "EVENT_ID": "1222851",
+            "STATE": "VIRGINIA",
+            "STATE_FIPS": "51",
+            "YEAR": "2025",
+            "MONTH_NAME": "January",
+            "EVENT_TYPE": "Winter Storm",
+            "CZ_TYPE": "Z",
+            "CZ_FIPS": "56",
+            "CZ_NAME": "SPOTSYLVANIA",
+            "WFO": "LWX",
+            "BEGIN_DATE_TIME": "05-JAN-25 18:00:00",
+            "CZ_TIMEZONE": "EST-5",
+            "END_DATE_TIME": "06-JAN-25 22:27:00",
+            "INJURIES_DIRECT": "0",
+            "INJURIES_INDIRECT": "0",
+            "DEATHS_DIRECT": "0",
+            "DEATHS_INDIRECT": "0",
+            "DAMAGE_PROPERTY": "",
+            "DAMAGE_CROPS": "",
+            "SOURCE": "Trained Spotter",
+            "MAGNITUDE": "",
+            "MAGNITUDE_TYPE": "",
+            "FLOOD_CAUSE": "",
+            "CATEGORY": "",
+            "TOR_F_SCALE": "",
+            "TOR_LENGTH": "",
+            "TOR_WIDTH": "",
+            "TOR_OTHER_WFO": "",
+            "TOR_OTHER_CZ_STATE": "",
+            "TOR_OTHER_CZ_FIPS": "",
+            "TOR_OTHER_CZ_NAME": "",
+            "BEGIN_RANGE": "",
+            "BEGIN_AZIMUTH": "",
+            "BEGIN_LOCATION": "",
+            "END_RANGE": "",
+            "END_AZIMUTH": "",
+            "END_LOCATION": "",
+            "BEGIN_LAT": "",
+            "BEGIN_LON": "",
+            "END_LAT": "",
+            "END_LON": "",
+            "EPISODE_NARRATIVE": "An area of low pressure tracked across southern Virginia bringing the first widespread accumulating snow of the season. Snow overspread the area during the late evening hours of January 5th into the overnight. Snow overspread the area during the late evening hours of January 5th into the overnight. This continued steady through mid-morning. A lull occurred during the afternoon with a few snow showers. Another round of snow on the back side of the upper level low moved in during the evening bringing additional accumulations. This resulted in a swath of 6 to 12 inches of snow, with the higher totals in the northern Shenandoah Valley east towards Prince William County. Winds gusted to 45 mph resulting in blowing snow at the end of the storm.",
+            "EVENT_NARRATIVE": "",
+            "DATA_SOURCE": "CSV"
+          },
+          {
+            "BEGIN_YEARMONTH": "202501",
+            "BEGIN_DAY": "3",
+            "BEGIN_TIME": "1300",
+            "END_YEARMONTH": "202501",
+            "END_DAY": "3",
+            "END_TIME": "1900",
+            "EPISODE_ID": "197761",
+            "EVENT_ID": "1223112",
+            "STATE": "MARYLAND",
+            "STATE_FIPS": "24",
+            "YEAR": "2025",
+            "MONTH_NAME": "January",
+            "EVENT_TYPE": "Winter Weather",
+            "CZ_TYPE": "Z",
+            "CZ_FIPS": "506",
+            "CZ_NAME": "CENTRAL AND SOUTHEAST HOWARD",
+            "WFO": "LWX",
+            "BEGIN_DATE_TIME": "03-JAN-25 13:00:00",
+            "CZ_TIMEZONE": "EST-5",
+            "END_DATE_TIME": "03-JAN-25 19:00:00",
+            "INJURIES_DIRECT": "0",
+            "INJURIES_INDIRECT": "0",
+            "DEATHS_DIRECT": "0",
+            "DEATHS_INDIRECT": "0",
+            "DAMAGE_PROPERTY": "",
+            "DAMAGE_CROPS": "",
+            "SOURCE": "Trained Spotter",
+            "MAGNITUDE": "",
+            "MAGNITUDE_TYPE": "",
+            "FLOOD_CAUSE": "",
+            "CATEGORY": "",
+            "TOR_F_SCALE": "",
+            "TOR_LENGTH": "",
+            "TOR_WIDTH": "",
+            "TOR_OTHER_WFO": "",
+            "TOR_OTHER_CZ_STATE": "",
+            "TOR_OTHER_CZ_FIPS": "",
+            "TOR_OTHER_CZ_NAME": "",
+            "BEGIN_RANGE": "",
+            "BEGIN_AZIMUTH": "",
+            "BEGIN_LOCATION": "",
+            "END_RANGE": "",
+            "END_AZIMUTH": "",
+            "END_LOCATION": "",
+            "BEGIN_LAT": "",
+            "BEGIN_LON": "",
+            "END_LAT": "",
+            "END_LON": "",
+            "EPISODE_NARRATIVE": "An area of low pressure moved off into New England bringing a cold front through Maryland. Upslope snow showers and squalls ensued in western Maryland bringing accumulations of six to ten inches. Snow showers and squalls along the front impacted portions of the rest of the state bringing accumulations of a coating to two inches.",
+            "EVENT_NARRATIVE": "",
+            "DATA_SOURCE": "CSV"
+          },
+          {
+            "BEGIN_YEARMONTH": "202501",
+            "BEGIN_DAY": "3",
+            "BEGIN_TIME": "1300",
+            "END_YEARMONTH": "202501",
+            "END_DAY": "3",
+            "END_TIME": "1900",
+            "EPISODE_ID": "197761",
+            "EVENT_ID": "1223113",
+            "STATE": "MARYLAND",
+            "STATE_FIPS": "24",
+            "YEAR": "2025",
+            "MONTH_NAME": "January",
+            "EVENT_TYPE": "Winter Weather",
+            "CZ_TYPE": "Z",
+            "CZ_FIPS": "504",
+            "CZ_NAME": "CENTRAL AND SOUTHEAST MONTGOMERY",
+            "WFO": "LWX",
+            "BEGIN_DATE_TIME": "03-JAN-25 13:00:00",
+            "CZ_TIMEZONE": "EST-5",
+            "END_DATE_TIME": "03-JAN-25 19:00:00",
+            "INJURIES_DIRECT": "0",
+            "INJURIES_INDIRECT": "0",
+            "DEATHS_DIRECT": "0",
+            "DEATHS_INDIRECT": "0",
+            "DAMAGE_PROPERTY": "",
+            "DAMAGE_CROPS": "",
+            "SOURCE": "Trained Spotter",
+            "MAGNITUDE": "",
+            "MAGNITUDE_TYPE": "",
+            "FLOOD_CAUSE": "",
+            "CATEGORY": "",
+            "TOR_F_SCALE": "",
+            "TOR_LENGTH": "",
+            "TOR_WIDTH": "",
+            "TOR_OTHER_WFO": "",
+            "TOR_OTHER_CZ_STATE": "",
+            "TOR_OTHER_CZ_FIPS": "",
+            "TOR_OTHER_CZ_NAME": "",
+            "BEGIN_RANGE": "",
+            "BEGIN_AZIMUTH": "",
+            "BEGIN_LOCATION": "",
+            "END_RANGE": "",
+            "END_AZIMUTH": "",
+            "END_LOCATION": "",
+            "BEGIN_LAT": "",
+            "BEGIN_LON": "",
+            "END_LAT": "",
+            "END_LON": "",
+            "EPISODE_NARRATIVE": "An area of low pressure moved off into New England bringing a cold front through Maryland. Upslope snow showers and squalls ensued in western Maryland bringing accumulations of six to ten inches. Snow showers and squalls along the front impacted portions of the rest of the state bringing accumulations of a coating to two inches.",
+            "EVENT_NARRATIVE": "",
+            "DATA_SOURCE": "CSV"
+          }
+        ],
+        "missing_fraction": {
+          "BEGIN_YEARMONTH": 0.0,
+          "BEGIN_DAY": 0.0,
+          "BEGIN_TIME": 0.0,
+          "END_YEARMONTH": 0.0,
+          "END_DAY": 0.0,
+          "END_TIME": 0.0,
+          "EPISODE_ID": 0.0,
+          "EVENT_ID": 0.0,
+          "STATE": 0.0,
+          "STATE_FIPS": 0.0,
+          "YEAR": 0.0,
+          "MONTH_NAME": 0.0,
+          "EVENT_TYPE": 0.0,
+          "CZ_TYPE": 0.0,
+          "CZ_FIPS": 0.0,
+          "CZ_NAME": 0.0,
+          "WFO": 0.0,
+          "BEGIN_DATE_TIME": 0.0,
+          "CZ_TIMEZONE": 0.0,
+          "END_DATE_TIME": 0.0,
+          "INJURIES_DIRECT": 0.0,
+          "INJURIES_INDIRECT": 0.0,
+          "DEATHS_DIRECT": 0.0,
+          "DEATHS_INDIRECT": 0.0,
+          "DAMAGE_PROPERTY": 0.3685,
+          "DAMAGE_CROPS": 0.388,
+          "SOURCE": 0.0,
+          "MAGNITUDE": 0.44,
+          "MAGNITUDE_TYPE": 0.5495,
+          "FLOOD_CAUSE": 0.8645,
+          "CATEGORY": 1.0,
+          "TOR_F_SCALE": 0.9845,
+          "TOR_LENGTH": 0.9845,
+          "TOR_WIDTH": 0.9845,
+          "TOR_OTHER_WFO": 0.9985,
+          "TOR_OTHER_CZ_STATE": 0.9985,
+          "TOR_OTHER_CZ_FIPS": 0.9985,
+          "TOR_OTHER_CZ_NAME": 0.9985,
+          "BEGIN_RANGE": 0.389,
+          "BEGIN_AZIMUTH": 0.389,
+          "BEGIN_LOCATION": 0.389,
+          "END_RANGE": 0.389,
+          "END_AZIMUTH": 0.389,
+          "END_LOCATION": 0.389,
+          "BEGIN_LAT": 0.389,
+          "BEGIN_LON": 0.389,
+          "END_LAT": 0.389,
+          "END_LON": 0.389,
+          "EPISODE_NARRATIVE": 0.0,
+          "EVENT_NARRATIVE": 0.1235,
+          "DATA_SOURCE": 0.0
+        },
+        "row_count_estimate": 72360
+      },
+      "source": "noaa_storm_events",
+      "target_database": "mongodb",
+      "coverage": {
+        "method": "attribute_filter_at_ingest",
+        "in_study_area": null,
+        "detail": "filtered to STATE=TEXAS and CZ_NAME in ['HARRIS'] during ingestion (scope configurable)"
+      },
+      "sha256": "304b6383dbfab939834746c76de161c0699d464b4082950c1a505e31415ebbe7",
+      "duplicate_of": null
+    },
+    {
+      "path": "TimeseriesUSGS-InfluxDB/continuous.csv",
+      "folder": "TimeseriesUSGS-InfluxDB",
+      "name": "continuous.csv",
+      "extension": ".csv",
+      "size_bytes": 73065818,
+      "modified_utc": "2026-08-30T19:45:50.655957+00:00",
+      "info": {
+        "kind": "table",
+        "issues": [],
+        "comment_lines": 0,
+        "format": "csv",
+        "delimiter": ",",
+        "columns": [
+          "id",
+          "approval_status",
+          "last_modified",
+          "monitoring_location_id",
+          "parameter_code",
+          "qualifier",
+          "statistic_id",
+          "time",
+          "time_series_id",
+          "unit_of_measure",
+          "value",
+          "x",
+          "y"
+        ],
+        "sampled_rows": 2000,
+        "preview": [
+          {
+            "id": "20841d1d-548a-41cf-a6f1-0530cee73d22",
+            "approval_status": "Approved",
+            "last_modified": "2025-09-29T18:37:16.298471+00:00",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "qualifier": "",
+            "statistic_id": "00011",
+            "time": "2025-01-01T00:00:00+00:00",
+            "time_series_id": "603f1e8d83d34afca4b4d282457913a1",
+            "unit_of_measure": "ft",
+            "value": "2.21",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "3a8184a3-aa25-4b6b-a7a7-cb6be533b231",
+            "approval_status": "Approved",
+            "last_modified": "2025-09-29T18:37:16.298471+00:00",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "qualifier": "",
+            "statistic_id": "00011",
+            "time": "2025-01-01T00:15:00+00:00",
+            "time_series_id": "603f1e8d83d34afca4b4d282457913a1",
+            "unit_of_measure": "ft",
+            "value": "2.21",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "714e897d-d6ff-4f50-bfcf-df76878af3c5",
+            "approval_status": "Approved",
+            "last_modified": "2025-09-29T18:37:16.298471+00:00",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "qualifier": "",
+            "statistic_id": "00011",
+            "time": "2025-01-01T00:30:00+00:00",
+            "time_series_id": "603f1e8d83d34afca4b4d282457913a1",
+            "unit_of_measure": "ft",
+            "value": "2.21",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "8dc00653-1745-4f1f-82cc-717cdfb031b1",
+            "approval_status": "Approved",
+            "last_modified": "2025-09-29T18:37:16.298471+00:00",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "qualifier": "",
+            "statistic_id": "00011",
+            "time": "2025-01-01T00:45:00+00:00",
+            "time_series_id": "603f1e8d83d34afca4b4d282457913a1",
+            "unit_of_measure": "ft",
+            "value": "2.22",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "7ef8296e-03a6-448f-973d-75856b49b94b",
+            "approval_status": "Approved",
+            "last_modified": "2025-09-29T18:37:16.298471+00:00",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "qualifier": "",
+            "statistic_id": "00011",
+            "time": "2025-01-01T01:00:00+00:00",
+            "time_series_id": "603f1e8d83d34afca4b4d282457913a1",
+            "unit_of_measure": "ft",
+            "value": "2.22",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          }
+        ],
+        "missing_fraction": {
+          "id": 0.0,
+          "approval_status": 0.0,
+          "last_modified": 0.0,
+          "monitoring_location_id": 0.0,
+          "parameter_code": 0.0,
+          "qualifier": 1.0,
+          "statistic_id": 0.0,
+          "time": 0.0,
+          "time_series_id": 0.0,
+          "unit_of_measure": 0.0,
+          "value": 0.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "row_count_estimate": 314728
+      },
+      "source": "usgs_timeseries",
+      "target_database": "influxdb",
+      "coverage": {
+        "method": null,
+        "in_study_area": null,
+        "detail": null
+      },
+      "sha256": "06d4e48b90d38b9cdcc6a1ecdd675cdfbf6281c2fbdb51e76aa4a23c46c1c1f3",
+      "duplicate_of": null
+    },
+    {
+      "path": "TimeseriesUSGS-InfluxDB/time-series-metadata.csv",
+      "folder": "TimeseriesUSGS-InfluxDB",
+      "name": "time-series-metadata.csv",
+      "extension": ".csv",
+      "size_bytes": 19995,
+      "modified_utc": "2026-08-30T19:45:50.664963+00:00",
+      "info": {
+        "kind": "table",
+        "issues": [],
+        "comment_lines": 0,
+        "format": "csv",
+        "delimiter": ",",
+        "columns": [
+          "id",
+          "begin",
+          "begin_utc",
+          "computation_identifier",
+          "computation_period_identifier",
+          "data_gap_interval",
+          "end",
+          "end_utc",
+          "hydrologic_unit_code",
+          "last_modified",
+          "monitoring_location_id",
+          "parameter_code",
+          "parameter_description",
+          "parameter_name",
+          "parent_time_series_id",
+          "primary",
+          "state_name",
+          "statistic_id",
+          "sublocation_identifier",
+          "thresholds",
+          "unit_of_measure",
+          "web_description",
+          "x",
+          "y"
+        ],
+        "sampled_rows": 32,
+        "preview": [
+          {
+            "id": "41d82c83eea94c59942f7eaf9a9221aa",
+            "begin": "1987-07-10T00:00:00.000001",
+            "begin_utc": "1987-07-10T05:00:00+00:00",
+            "computation_identifier": "Mean",
+            "computation_period_identifier": "Daily",
+            "data_gap_interval": "",
+            "end": "2026-08-28T00:00:00.000001",
+            "end_utc": "2026-08-28T05:00:00+00:00",
+            "hydrologic_unit_code": "120401040305",
+            "last_modified": "2026-08-30T06:34:31.986740",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "parameter_description": "Gage height, feet",
+            "parameter_name": "Gage height",
+            "parent_time_series_id": "603f1e8d83d34afca4b4d282457913a1",
+            "primary": "Primary",
+            "state_name": "Texas",
+            "statistic_id": "00003",
+            "sublocation_identifier": "",
+            "thresholds": "[]",
+            "unit_of_measure": "ft",
+            "web_description": "",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "603f1e8d83d34afca4b4d282457913a1",
+            "begin": "2007-10-01T06:00:00.000001",
+            "begin_utc": "2007-10-01T11:00:00+00:00",
+            "computation_identifier": "Instantaneous",
+            "computation_period_identifier": "Points",
+            "data_gap_interval": "PT1H12M",
+            "end": "2026-08-30T07:15:00.000001",
+            "end_utc": "2026-08-30T12:15:00+00:00",
+            "hydrologic_unit_code": "120401040305",
+            "last_modified": "2026-08-30T07:32:32.888807",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "parameter_description": "Gage height, feet",
+            "parameter_name": "Gage height",
+            "parent_time_series_id": "",
+            "primary": "Primary",
+            "state_name": "Texas",
+            "statistic_id": "00011",
+            "sublocation_identifier": "",
+            "thresholds": "[{'Name':'NWS Flood Stage','Type':'None','Periods':[{'EndTime':'9999-12-31T23:59:59.9999999+00:00','StartTime':'2016-11-21T00:00:00.0000000-06:00','AppliedTime':'2017-05-17T23:19:31.8817333Z','SuppressData':false,'ReferenceValue':23}],'Severity':0,'Description':'Display reference value','DisplayColor':'#00CCFF','ReferenceCode':'NWISWeb ref level - Public','ProcessingOrder':'Suppression'},{'Name':'Operational limit (maximum)','Type':'ThresholdAbove','Periods':[{'EndTime':'9999-12-31T23:59:59.9999999+00:00','StartTime':'2016-11-21T00:00:00.0000000-06:00','AppliedTime':'2017-05-17T23:19:31.6341739Z','SuppressData':true,'ReferenceValue':50,'SecondaryReferenceValue':45}],'Severity':0,'Description':'Values above a specified threshold limit','DisplayColor':'#CCCCCC','ReferenceCode':'Operational limit - high-Public','ProcessingOrder':'Suppression'},{'Name':'Operational limit (minimum)','Type':'ThresholdBelow','Periods':[{'EndTime':'9999-12-31T23:59:59.9999999+00:00','StartTime':'2016-11-21T00:00:00.0000000-06:00','AppliedTime':'2017-05-17T23:19:31.8955433Z','SuppressData':true,'ReferenceValue':-5,'SecondaryReferenceValue':-4.8}],'Severity':0,'Description':'Values below a specified threshold limit','DisplayColor':'#666666','ReferenceCode':'Operational limit - low-Public','ProcessingOrder':'Suppression'}]",
+            "unit_of_measure": "ft",
+            "web_description": "Primary Sensor",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "770199f56b994f6f87ed89a7c61120ae",
+            "begin": "1929-05-31T00:00:00.000001",
+            "begin_utc": "1929-05-31T05:00:00+00:00",
+            "computation_identifier": "Max At Event Time",
+            "computation_period_identifier": "Water Year",
+            "data_gap_interval": "",
+            "end": "2025-01-27T00:00:00.000001",
+            "end_utc": "2025-01-27T06:00:00+00:00",
+            "hydrologic_unit_code": "120401040305",
+            "last_modified": "2026-08-25T13:11:00.073078",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00065",
+            "parameter_description": "Gage height, feet",
+            "parameter_name": "Gage height",
+            "parent_time_series_id": "603f1e8d83d34afca4b4d282457913a1",
+            "primary": "Primary",
+            "state_name": "Texas",
+            "statistic_id": "",
+            "sublocation_identifier": "",
+            "thresholds": "[]",
+            "unit_of_measure": "ft",
+            "web_description": "",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "84245222714043d0903f8923ed43bac7",
+            "begin": "1929-05-31T00:00:00.000001",
+            "begin_utc": "1929-05-31T05:00:00+00:00",
+            "computation_identifier": "Max At Event Time",
+            "computation_period_identifier": "Water Year",
+            "data_gap_interval": "",
+            "end": "2025-01-27T00:00:00.000001",
+            "end_utc": "2025-01-27T06:00:00+00:00",
+            "hydrologic_unit_code": "120401040305",
+            "last_modified": "2026-08-25T13:11:32.586702",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00060",
+            "parameter_description": "Discharge, cubic feet per second",
+            "parameter_name": "Discharge",
+            "parent_time_series_id": "9b32e92b096a4e17befff2cd7309082f",
+            "primary": "Primary",
+            "state_name": "Texas",
+            "statistic_id": "",
+            "sublocation_identifier": "",
+            "thresholds": "[]",
+            "unit_of_measure": "ft^3/s",
+            "web_description": "",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          },
+          {
+            "id": "b32069124ff24bc0887e92567cffce37",
+            "begin": "1936-06-01T00:00:00.000001",
+            "begin_utc": "1936-06-01T05:00:00+00:00",
+            "computation_identifier": "Mean",
+            "computation_period_identifier": "Daily",
+            "data_gap_interval": "",
+            "end": "2026-07-18T00:00:00.000001",
+            "end_utc": "2026-07-18T05:00:00+00:00",
+            "hydrologic_unit_code": "120401040305",
+            "last_modified": "2026-08-25T13:16:00.541972",
+            "monitoring_location_id": "USGS-08074000",
+            "parameter_code": "00060",
+            "parameter_description": "Discharge, cubic feet per second",
+            "parameter_name": "Discharge",
+            "parent_time_series_id": "9b32e92b096a4e17befff2cd7309082f",
+            "primary": "Primary",
+            "state_name": "Texas",
+            "statistic_id": "00003",
+            "sublocation_identifier": "",
+            "thresholds": "[]",
+            "unit_of_measure": "ft^3/s",
+            "web_description": "",
+            "x": "-95.4085504835729",
+            "y": "29.760228293141"
+          }
+        ],
+        "missing_fraction": {
+          "id": 0.0,
+          "begin": 0.0,
+          "begin_utc": 0.0,
+          "computation_identifier": 0.0,
+          "computation_period_identifier": 0.0,
+          "data_gap_interval": 0.7188,
+          "end": 0.0,
+          "end_utc": 0.0,
+          "hydrologic_unit_code": 0.0,
+          "last_modified": 0.0,
+          "monitoring_location_id": 0.0,
+          "parameter_code": 0.0,
+          "parameter_description": 0.0,
+          "parameter_name": 0.0,
+          "parent_time_series_id": 0.1562,
+          "primary": 0.0,
+          "state_name": 0.0,
+          "statistic_id": 0.1562,
+          "sublocation_identifier": 1.0,
+          "thresholds": 0.0,
+          "unit_of_measure": 0.0,
+          "web_description": 0.9688,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "row_count_estimate": 32
+      },
+      "source": "usgs_metadata",
+      "target_database": "postgres+influxdb",
+      "coverage": {
+        "method": null,
+        "in_study_area": null,
+        "detail": null
+      },
+      "sha256": "c313ad36dabca00807b25355f736f1ebe4bf3ddc2a1e91abc9de9fe7e65db12e",
+      "duplicate_of": null
+    },
+    {
+      "path": "tracts/tl_2025_48_tract.cpg",
+      "folder": "tracts",
+      "name": "tl_2025_48_tract.cpg",
+      "extension": ".cpg",
+      "size_bytes": 5,
+      "modified_utc": "2026-10-15T16:48:27.653697+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "duplicate_of": "roads-PostreSQL/tl_2025_48201_roads.cpg"
+    },
+    {
+      "path": "tracts/tl_2025_48_tract.dbf",
+      "folder": "tracts",
+      "name": "tl_2025_48_tract.dbf",
+      "extension": ".dbf",
+      "size_bytes": 876242,
+      "modified_utc": "2026-10-15T16:48:27.673149+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "4f67b0f477f13faa34a80f3ea3a13e9ba3a89fe7b2092e32c19fc38b0ce1707c",
+      "duplicate_of": null
+    },
+    {
+      "path": "tracts/tl_2025_48_tract.prj",
+      "folder": "tracts",
+      "name": "tl_2025_48_tract.prj",
+      "extension": ".prj",
+      "size_bytes": 165,
+      "modified_utc": "2026-10-15T16:48:27.679091+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd",
+      "duplicate_of": "roads-PostreSQL/tl_2025_48201_roads.prj"
+    },
+    {
+      "path": "tracts/tl_2025_48_tract.shp",
+      "folder": "tracts",
+      "name": "tl_2025_48_tract.shp",
+      "extension": ".shp",
+      "size_bytes": 52474228,
+      "modified_utc": "2026-10-15T16:48:28.128890+00:00",
+      "info": {
+        "kind": "vector",
+        "format": "shapefile",
+        "issues": [],
+        "sidecars_present": [
+          ".cpg",
+          ".dbf",
+          ".prj",
+          ".shp",
+          ".shx"
+        ],
+        "feature_count": 6896,
+        "geometry_type": "Polygon",
+        "crs": "EPSG:4269",
+        "fields": [
+          "STATEFP",
+          "COUNTYFP",
+          "TRACTCE",
+          "GEOID",
+          "GEOIDFQ",
+          "NAME",
+          "NAMELSAD",
+          "MTFCC",
+          "FUNCSTAT",
+          "ALAND",
+          "AWATER",
+          "INTPTLAT",
+          "INTPTLON"
+        ],
+        "bounds_native": [
+          -106.645646,
+          25.837048,
+          -93.508039,
+          36.500704
+        ],
+        "bounds": [
+          -106.645646,
+          25.837048,
+          -93.508039,
+          36.500704
+        ],
+        "invalid_geometries_in_sample": 0,
+        "empty_geometries_in_sample": 0,
+        "preview": [
+          {
+            "STATEFP": "48",
+            "COUNTYFP": "201",
+            "TRACTCE": "342001",
+            "GEOID": "48201342001",
+            "GEOIDFQ": "1400000US48201342001",
+            "NAME": "3420.01",
+            "NAMELSAD": "Census Tract 3420.01",
+            "MTFCC": "G5020",
+            "FUNCSTAT": "S",
+            "ALAND": "5053185",
+            "AWATER": "772",
+            "INTPTLAT": "+29.6406328",
+            "INTPTLON": "-095.1261843"
+          },
+          {
+            "STATEFP": "48",
+            "COUNTYFP": "201",
+            "TRACTCE": "421101",
+            "GEOID": "48201421101",
+            "GEOIDFQ": "1400000US48201421101",
+            "NAME": "4211.01",
+            "NAMELSAD": "Census Tract 4211.01",
+            "MTFCC": "G5020",
+            "FUNCSTAT": "S",
+            "ALAND": "1238555",
+            "AWATER": "0",
+            "INTPTLAT": "+29.7222779",
+            "INTPTLON": "-095.4700803"
+          },
+          {
+            "STATEFP": "48",
+            "COUNTYFP": "201",
+            "TRACTCE": "423301",
+            "GEOID": "48201423301",
+            "GEOIDFQ": "1400000US48201423301",
+            "NAME": "4233.01",
+            "NAMELSAD": "Census Tract 4233.01",
+            "MTFCC": "G5020",
+            "FUNCSTAT": "S",
+            "ALAND": "1654036",
+            "AWATER": "22924",
+            "INTPTLAT": "+29.6704175",
+            "INTPTLON": "-095.5186283"
+          },
+          {
+            "STATEFP": "48",
+            "COUNTYFP": "381",
+            "TRACTCE": "020400",
+            "GEOID": "48381020400",
+            "GEOIDFQ": "1400000US48381020400",
+            "NAME": "204",
+            "NAMELSAD": "Census Tract 204",
+            "MTFCC": "G5020",
+            "FUNCSTAT": "S",
+            "ALAND": "1498424",
+            "AWATER": "0",
+            "INTPTLAT": "+35.1783553",
+            "INTPTLON": "-101.8585068"
+          },
+          {
+            "STATEFP": "48",
+            "COUNTYFP": "029",
+            "TRACTCE": "171926",
+            "GEOID": "48029171926",
+            "GEOIDFQ": "1400000US48029171926",
+            "NAME": "1719.26",
+            "NAMELSAD": "Census Tract 1719.26",
+            "MTFCC": "G5020",
+            "FUNCSTAT": "S",
+            "ALAND": "3301430",
+            "AWATER": "1475",
+            "INTPTLAT": "+29.4445229",
+            "INTPTLON": "-098.6447992"
+          }
+        ]
+      },
+      "source": "tiger_tracts",
+      "target_database": "postgres",
+      "coverage": {
+        "method": "bounding_box",
+        "in_study_area": true,
+        "detail": null,
+        "overlap_fraction": 0.00526999830530627
+      },
+      "sha256": "67119ccbf2d55b0f7ce0068b21a9bfc3851fa5403b8eead19a6502499f785076",
+      "duplicate_of": null
+    },
+    {
+      "path": "tracts/tl_2025_48_tract.shp.ea.iso.xml",
+      "folder": "tracts",
+      "name": "tl_2025_48_tract.shp.ea.iso.xml",
+      "extension": ".xml",
+      "size_bytes": 23137,
+      "modified_utc": "2026-10-15T16:48:28.136657+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "0bbe4f65e96c9f6db5371452218c7863912af04df34ab9b9b3ae16ca82b4aec6",
+      "duplicate_of": null
+    },
+    {
+      "path": "tracts/tl_2025_48_tract.shp.iso.xml",
+      "folder": "tracts",
+      "name": "tl_2025_48_tract.shp.iso.xml",
+      "extension": ".xml",
+      "size_bytes": 51133,
+      "modified_utc": "2026-10-15T16:48:28.142756+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "85255f1e6337bd1575e234c4202ad548e9ecb067b8fc03106d2c2bdeda1b2fc2",
+      "duplicate_of": null
+    },
+    {
+      "path": "tracts/tl_2025_48_tract.shx",
+      "folder": "tracts",
+      "name": "tl_2025_48_tract.shx",
+      "extension": ".shx",
+      "size_bytes": 55268,
+      "modified_utc": "2026-10-15T16:48:28.152297+00:00",
+      "info": {
+        "kind": "sidecar",
+        "issues": []
+      },
+      "source": "sidecar",
+      "target_database": null,
+      "coverage": null,
+      "sha256": "5e92b210de769def0df3f8a35329e11413ebade79f5148d6bbc13d86c04b2de3",
+      "duplicate_of": null
+    }
+  ],
+  "sources": {
+    "acs_metadata": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 144,
+      "files": [
+        "ACS_Population_SQL/ACSDT5Y2024.B01003-Column-Metadata.csv"
+      ],
+      "target_database": "documentation",
+      "issues": [],
+      "notes": []
+    },
+    "acs_b01003": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 90805,
+      "files": [
+        "ACS_Population_SQL/ACSDT5Y2024.B01003-Data.csv"
+      ],
+      "target_database": "postgres",
+      "issues": [],
+      "notes": [
+        "geography summary levels in sample: ['census tract']"
+      ]
+    },
+    "acs_table_notes": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 11368,
+      "files": [
+        "ACS_Population_SQL/ACSDT5Y2024.B01003-Table-Notes.txt"
+      ],
+      "target_database": "documentation",
+      "issues": [],
+      "notes": []
+    },
+    "osm_facilities": {
+      "status": "READY",
+      "file_count": 2,
+      "bytes": 566431,
+      "files": [
+        "OpenStreetMap-SQL(hospital)/hospital.geojson",
+        "OpenStreetMap-SQL(hospital)/shelter.geojson"
+      ],
+      "target_database": "postgres",
+      "issues": [],
+      "notes": []
+    },
+    "tiger_roads": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 18694052,
+      "files": [
+        "roads-PostreSQL/tl_2025_48201_roads.shp"
+      ],
+      "target_database": "postgres",
+      "issues": [],
+      "notes": [
+        "TIGER roads are line features without turn restrictions/one-way data: network analysis is limited to topological connectivity (estimated, not verified accessibility)"
+      ]
+    },
+    "sen1floods11": {
+      "status": "OUTSIDE_STUDY_AREA",
+      "file_count": 40,
+      "bytes": 27466230,
+      "files": [
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1010394_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1039203_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1049586_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1068362_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_1082482_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_11422_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_114964_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_115033_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_170264_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_179917_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_181263_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_181503_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_19225_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_198411_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_211406_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_217598_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_224165_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_225017_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_231124_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_LabelHand_USA_232060_LabelHand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1010394_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1039203_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1049586_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1068362_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_1082482_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_11422_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_114964_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_115033_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_170264_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_179917_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_181263_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_181503_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_19225_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_198411_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_211406_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_217598_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_224165_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_225017_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_231124_S1Hand.tif",
+        "S1hand-satellite-MLDL/v1.1_data_flood_events_HandLabeled_S1Hand_USA_232060_S1Hand.tif"
+      ],
+      "target_database": "satellite pipeline -> postgres",
+      "issues": [],
+      "notes": [
+        "no file of this source intersects the Harris County study area; it can be used for method development/validation only and is excluded from Harris County impact analysis",
+        "S1 images: 20, hand labels: 20, paired chips: 20",
+        "events present: ['USA']"
+      ]
+    },
+    "noaa_storm_events": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 71101206,
+      "files": [
+        "StormEvents_details-MongoDB/StormEvents_details-ftp_v1.0_d2025_c20260819.csv"
+      ],
+      "target_database": "mongodb",
+      "issues": [],
+      "notes": []
+    },
+    "usgs_timeseries": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 73065818,
+      "files": [
+        "TimeseriesUSGS-InfluxDB/continuous.csv"
+      ],
+      "target_database": "influxdb",
+      "issues": [],
+      "notes": []
+    },
+    "usgs_metadata": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 19995,
+      "files": [
+        "TimeseriesUSGS-InfluxDB/time-series-metadata.csv"
+      ],
+      "target_database": "postgres+influxdb",
+      "issues": [],
+      "notes": []
+    },
+    "tiger_tracts": {
+      "status": "READY",
+      "file_count": 1,
+      "bytes": 52474228,
+      "files": [
+        "tracts/tl_2025_48_tract.shp"
+      ],
+      "target_database": "postgres",
+      "issues": [],
+      "notes": []
+    }
+  },
+  "study_area": "Harris County, Texas"
+}

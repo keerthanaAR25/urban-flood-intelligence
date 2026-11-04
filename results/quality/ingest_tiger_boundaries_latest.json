@@ -1,0 +1,33 @@
+{
+  "run_id": "6c488da271c6",
+  "stage": "ingest",
+  "source": "tiger_boundaries",
+  "status": "succeeded",
+  "run_mode": "full",
+  "started_at": "2026-10-15T21:33:20.951509+00:00",
+  "duration_s": 4.629,
+  "counts": {
+    "input": 6896,
+    "accepted": 1115,
+    "rejected": 0,
+    "duplicated": 0,
+    "transformed": 6896,
+    "loaded": 1115,
+    "failed": 0
+  },
+  "issues": [
+    {
+      "kind": "filtered_outside_study_area",
+      "message": "5781 boundaries outside Harris County skipped",
+      "count": 5781
+    }
+  ],
+  "dead_letter_count": 0,
+  "message": null,
+  "params": {
+    "files": [
+      "tl_2025_48_tract.shp"
+    ]
+  },
+  "dead_letters_sample": []
+}

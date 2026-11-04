@@ -1,0 +1,7 @@
+defaults:
+  warmup: 2
+  repetitions: 10
+  timeout_s: 120
+scales:                # fraction of the loaded dataset used by scale-aware workloads
+  sample: [0.1]
+  full: [0.1, 0.25, 0.5, 1.0]

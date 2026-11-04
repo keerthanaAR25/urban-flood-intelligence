@@ -1,0 +1,50 @@
+﻿,flood_area,extent_type,facility,name,type,via,road,distance_m,conf
+0,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763107,,shelter_unverified,direct,,743.98789328,0.35
+1,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931983,,shelter_unverified,direct,,513.02679433,0.35
+2,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/588485519,,shelter_unverified,direct,,810.36454348,0.35
+3,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628440,,shelter_unverified,direct,,1720.40853266,0.35
+4,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530588,,shelter_unverified,direct,,677.94612217,0.35
+5,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763106,,shelter_unverified,direct,,654.38861562,0.35
+6,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530587,,shelter_unverified,direct,,678.45703803,0.35
+7,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/589111755,,shelter_unverified,direct,,434.19436733,0.35
+8,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,direct,,678.38616477,0.35
+9,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/628566849,Nau Family Pavilion,shelter_unverified,direct,,1569.48474515,0.35
+10,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628441,,shelter_unverified,direct,,1632.45204478,0.35
+11,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,direct,,759.5646478,0.35
+12,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/589065835,,shelter_unverified,direct,,1094.76488662,0.35
+13,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931986,,shelter_unverified,direct,,575.49886077,0.35
+14,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931984,,shelter_unverified,direct,,544.81031588,0.35
+15,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931987,,shelter_unverified,direct,,573.60747403,0.35
+16,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/5647931985,,shelter_unverified,direct,,525.31973251,0.35
+17,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/592199029,,shelter_unverified,direct,,534.50960044,0.35
+18,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/749857053,,shelter_unverified,direct,,1300.11160096,0.35
+19,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044373,,shelter_unverified,exposed_access_road,Main St,1.35663879,0.34683450949
+20,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044374,,shelter_unverified,exposed_access_road,Main St,1.40438382,0.34672310442
+21,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/536951679,,shelter_unverified,exposed_access_road,Harrisburg Blvd,4.34859604,0.33985327590666664
+22,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/537048602,,shelter_unverified,exposed_access_road,Harrisburg Blvd,5.23648864,0.33778152650666665
+23,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530588,,shelter_unverified,exposed_access_road,N Main St,21.14036057,0.30067249200333335
+24,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628440,,shelter_unverified,exposed_access_road,Hutchins St,25.62643158,0.29020499297999997
+25,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/563530587,,shelter_unverified,exposed_access_road,N Main St,28.99359037,0.28234828913666665
+26,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,exposed_access_road,La Branch St,30.34144717,0.27920328993666665
+27,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/749857053,,shelter_unverified,exposed_access_road,McKinney St,34.6793673,0.26908147629999996
+28,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/356816038,Plaza Specialty Hospital,hospital,exposed_access_road,Austin St,37.83535674,0.26171750093999996
+29,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/229203752,US Pain & Spine Hospital,hospital,exposed_access_road,La Branch St,40.06032491,0.25652590854333335
+30,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/398628441,,shelter_unverified,exposed_access_road,Hutchins St,43.69816063,0.24803762519666664
+31,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/207815845,Kindred Hospital Houston Medical Center,hospital,exposed_access_road,Main St,50.56112664,0.23202403784
+32,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/567613307,Park Plaza Hospital,hospital,exposed_access_road,Austin St,54.21131416,0.22350693362666663
+33,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/567866262,Texas Orthopedic Hospital,hospital,exposed_access_road,Main St,57.25803313,0.21639792269666666
+34,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,exposed_access_road,McKinney St,57.91963646,0.21485418159333333
+35,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/597306771,Houston Methodist Hospital,hospital,exposed_access_road,Fannin St,59.0616918,0.2121893858
+36,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,exposed_access_road,Lamar St,62.35181087,0.2045124413033333
+37,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/207815845,Kindred Hospital Houston Medical Center,hospital,exposed_access_road,Fannin St,63.04926158,0.2028850563133333
+38,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/426628324,Shriners Hospitals for Children — Houston,hospital,exposed_access_road,Main St,66.40033502,0.19506588495333335
+39,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/375963174,Saint Joseph Medical Center,hospital,exposed_access_road,Austin St,70.22516263,0.18614128719666667
+40,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763106,,shelter_unverified,exposed_access_road,N Main St,101.06881603,0.11417276259666669
+41,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044373,,shelter_unverified,exposed_access_road,Travis St,101.37387146,0.11346096659333331
+42,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044374,,shelter_unverified,exposed_access_road,Travis St,102.00390752,0.11199088245333334
+43,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044374,,shelter_unverified,exposed_access_road,Fannin St,103.21651613,0.10916146236333332
+44,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/535044373,,shelter_unverified,exposed_access_road,Fannin St,103.23152005,0.10912645321666664
+45,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/328763107,,shelter_unverified,exposed_access_road,Heights Hike and Bike Trl,118.1659432,0.07427946586666667
+46,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:way/229203752,US Pain & Spine Hospital,hospital,exposed_access_road,Austin St,138.54939927,0.06999999999999999
+47,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/356816038,Plaza Specialty Hospital,hospital,exposed_access_road,La Branch St,134.81328549,0.06999999999999999
+48,uf:flood_area:noaa:1266223-buffer,reported_location_buffer,uf:facility:osm:node/2538903786,,shelter_unverified,exposed_access_road,Dallas St,145.44451508,0.06999999999999999

@@ -1,0 +1,735 @@
+{
+  "experiment_id": "20261104T063422Z-4daf99",
+  "config": {
+    "workloads": [
+      "ts_range_influx",
+      "ts_hourly_mean_influx",
+      "ts_daily_max_all_influx"
+    ],
+    "scales": [
+      1.0
+    ],
+    "warmup": 2,
+    "repetitions": 10
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "run_mode": "full",
+    "captured_at": "2026-11-04T06:34:22.274734+00:00",
+    "databases": {
+      "postgres": {
+        "status": "up",
+        "version": "PostgreSQL 18.4 on x86_64-windows",
+        "postgis": "3.6.2",
+        "schema_version": 2
+      },
+      "mongodb": {
+        "status": "up",
+        "version": "9.0.4",
+        "collections": [
+          "storm_events",
+          "bench_scratch"
+        ]
+      },
+      "influxdb": {
+        "status": "up",
+        "version": "v2.9.1"
+      },
+      "neo4j": {
+        "status": "up",
+        "name": "Neo4j Kernel",
+        "version": "5.26.32",
+        "edition": "community"
+      }
+    },
+    "postgres_counts": {
+      "roads": 94480,
+      "facilities": 572,
+      "hospitals": 123,
+      "shelters": 449,
+      "population_estimates": 1115,
+      "population_areas_with_geometry": 1115,
+      "boundaries": 1115,
+      "flood_extents": 23,
+      "flood_extents_in_study_area": 3,
+      "stations": 5,
+      "stations_with_coordinates": 0,
+      "exposed_roads": 1001,
+      "exposed_facilities": 33,
+      "estimated_exposed_population": 46479.48259445863
+    },
+    "postgres_indexes": [
+      "accessibility_pkey",
+      "event_station_links_pkey",
+      "facility_access_roads_pkey",
+      "facility_exposure_pkey",
+      "facility_population_area_pkey",
+      "impact_scores_pkey",
+      "population_exposure_pkey",
+      "ranking_runs_pkey",
+      "road_exposure_pkey",
+      "graph_edges_pkey",
+      "ix_bench_edges_dst",
+      "ix_bench_exp",
+      "results_pkey",
+      "ix_bench_docs_time",
+      "ix_bench_docs_type",
+      "storm_event_docs_pkey",
+      "water_observations_pkey",
+      "boundaries_pkey",
+      "ix_bnd_geom",
+      "facilities_canonical_id_key",
+      "facilities_pkey",
+      "facilities_source_system_source_id_key",
+      "ix_fac_geog",
+      "ix_fac_geom",
+      "ix_fac_props",
+      "ix_fac_type",
+      "flood_extents_canonical_id_key",
+      "flood_extents_pkey",
+      "ix_flood_event",
+      "ix_flood_geog",
+      "ix_flood_geom",
+      "ix_sta_geom",
+      "monitoring_stations_canonical_id_key",
+      "monitoring_stations_pkey",
+      "ix_pop_geoid",
+      "population_estimates_pkey",
+      "ix_roads_geog",
+      "ix_roads_geom",
+      "ix_roads_mtfcc",
+      "ix_roads_name_trgm",
+      "roads_canonical_id_key",
+      "roads_linearid_segment_no_key",
+      "roads_pkey",
+      "canonical_entities_pkey",
+      "canonical_entities_source_system_source_id_entity_type_key",
+      "ix_canon_geom",
+      "ix_canon_type",
+      "event_locations_pkey",
+      "ix_evloc_geom",
+      "ix_evloc_time",
+      "integration_errors_pkey",
+      "ix_interr_run",
+      "integration_runs_pkey",
+      "reconciliation_pkey",
+      "source_files_pkey",
+      "source_files_source_rel_path_key",
+      "sync_status_pkey"
+    ],
+    "mongo_stats": {
+      "count": 31,
+      "size_bytes": 74778,
+      "storage_bytes": 69632,
+      "index_bytes": 233472
+    },
+    "mongo_indexes": [
+      "_id_",
+      "event_id_1",
+      "episode_id_1",
+      "event_type_1_begin_time_utc_-1",
+      "begin_time_utc_1",
+      "state_1_cz_name_1",
+      "damage_property_usd_1",
+      "location_2dsphere",
+      "narrative_text"
+    ],
+    "neo4j_stats": {
+      "nodes": [
+        {
+          "label": "Road",
+          "n": 3727
+        },
+        {
+          "label": "PopulationArea",
+          "n": 1115
+        },
+        {
+          "label": "Facility",
+          "n": 957
+        },
+        {
+          "label": "Shelter",
+          "n": 834
+        },
+        {
+          "label": "Hospital",
+          "n": 123
+        },
+        {
+          "label": "Station",
+          "n": 5
+        },
+        {
+          "label": "FloodArea",
+          "n": 3
+        },
+        {
+          "label": "StormEvent",
+          "n": 3
+        },
+        {
+          "label": "FloodEvent",
+          "n": 3
+        }
+      ],
+      "relationships": [
+        {
+          "type": "CONNECTS_TO",
+          "n": 3515
+        },
+        {
+          "type": "PROVIDES_ACCESS_TO",
+          "n": 2509
+        },
+        {
+          "type": "INTERSECTS",
+          "n": 1007
+        },
+        {
+          "type": "LOCATED_IN",
+          "n": 485
+        },
+        {
+          "type": "AFFECTS",
+          "n": 33
+        },
+        {
+          "type": "EXPOSES",
+          "n": 33
+        },
+        {
+          "type": "OBSERVED_AT",
+          "n": 29
+        },
+        {
+          "type": "ASSOCIATED_WITH",
+          "n": 3
+        }
+      ],
+      "facility_degree": {
+        "avg_in_degree": 2.656217345872519,
+        "max_in_degree": 38,
+        "isolated_facilities": 497
+      }
+    }
+  },
+  "summaries": [
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "category": "temporal",
+      "comparable_group": "ts_range",
+      "description": "Raw time-range retrieval, one station/parameter",
+      "semantics_note": "",
+      "scale": 1.0,
+      "executed": true,
+      "note": null,
+      "rows_returned": 40499,
+      "trials_attempted": 10,
+      "failure_rate": 0.0,
+      "throughput_rows_per_s": 36763.86986412637,
+      "latency_ms_n": 10,
+      "latency_ms_mean": 1061.176870000054,
+      "latency_ms_median": 1101.597849999962,
+      "latency_ms_std": 159.74021130999841,
+      "latency_ms_min": 703.6305999999968,
+      "latency_ms_max": 1228.502699999808,
+      "latency_ms_p50": 1101.597849999962,
+      "latency_ms_p90": 1188.889740000286,
+      "latency_ms_p95": null,
+      "latency_ms_p99": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "category": "temporal",
+      "comparable_group": "ts_hourly_mean",
+      "description": "Hourly mean (aggregateWindow), one station",
+      "semantics_note": "Flux windows are aligned to epoch; date_bin uses the same origin. Empty windows omitted in both.",
+      "scale": 1.0,
+      "executed": true,
+      "note": null,
+      "rows_returned": 10127,
+      "trials_attempted": 10,
+      "failure_rate": 0.0,
+      "throughput_rows_per_s": 28767.60211793069,
+      "latency_ms_n": 10,
+      "latency_ms_mean": 306.1411999999109,
+      "latency_ms_median": 352.02795000031983,
+      "latency_ms_std": 100.20359337565482,
+      "latency_ms_min": 155.6894999994256,
+      "latency_ms_max": 430.9560000001511,
+      "latency_ms_p50": 352.02795000031983,
+      "latency_ms_p90": 386.2197899999046,
+      "latency_ms_p95": null,
+      "latency_ms_p99": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "category": "temporal",
+      "comparable_group": "ts_daily_max_all",
+      "description": "Daily max across ALL stations",
+      "semantics_note": "",
+      "scale": 1.0,
+      "executed": true,
+      "note": null,
+      "rows_returned": 2120,
+      "trials_attempted": 10,
+      "failure_rate": 0.0,
+      "throughput_rows_per_s": 22930.23530001394,
+      "latency_ms_n": 10,
+      "latency_ms_mean": 87.21823000005315,
+      "latency_ms_median": 92.4543499995707,
+      "latency_ms_std": 22.238440662474904,
+      "latency_ms_min": 49.68339999959426,
+      "latency_ms_max": 118.04120000033436,
+      "latency_ms_p50": 92.4543499995707,
+      "latency_ms_p90": 106.62460999992618,
+      "latency_ms_p95": null,
+      "latency_ms_p99": null
+    }
+  ],
+  "comparisons": [],
+  "trials": [
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 0,
+      "is_warmup": true,
+      "latency_ms": 632.2456999996575,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 1,
+      "is_warmup": true,
+      "latency_ms": 915.933600000244,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 2,
+      "is_warmup": false,
+      "latency_ms": 1228.502699999808,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 3,
+      "is_warmup": false,
+      "latency_ms": 1047.05980000017,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 4,
+      "is_warmup": false,
+      "latency_ms": 1057.3309000001245,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 5,
+      "is_warmup": false,
+      "latency_ms": 1158.0623999998352,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 6,
+      "is_warmup": false,
+      "latency_ms": 1183.4803000001557,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 7,
+      "is_warmup": false,
+      "latency_ms": 989.7324000003209,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 8,
+      "is_warmup": false,
+      "latency_ms": 1145.8647999997993,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 9,
+      "is_warmup": false,
+      "latency_ms": 913.6164999999892,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 10,
+      "is_warmup": false,
+      "latency_ms": 703.6305999999968,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_range_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 11,
+      "is_warmup": false,
+      "latency_ms": 1184.4883000003392,
+      "rows_returned": 40499,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 0,
+      "is_warmup": true,
+      "latency_ms": 336.53789999971195,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 1,
+      "is_warmup": true,
+      "latency_ms": 310.48769999961223,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 2,
+      "is_warmup": false,
+      "latency_ms": 375.7191000004241,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 3,
+      "is_warmup": false,
+      "latency_ms": 251.27979999979289,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 4,
+      "is_warmup": false,
+      "latency_ms": 155.6894999994256,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 5,
+      "is_warmup": false,
+      "latency_ms": 328.3368000002156,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 6,
+      "is_warmup": false,
+      "latency_ms": 166.79519999979675,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 7,
+      "is_warmup": false,
+      "latency_ms": 375.750700000026,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 8,
+      "is_warmup": false,
+      "latency_ms": 214.85299999949348,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 9,
+      "is_warmup": false,
+      "latency_ms": 430.9560000001511,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 10,
+      "is_warmup": false,
+      "latency_ms": 381.2490999998772,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_hourly_mean_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 11,
+      "is_warmup": false,
+      "latency_ms": 380.7827999999063,
+      "rows_returned": 10127,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 0,
+      "is_warmup": true,
+      "latency_ms": 173.1496000002153,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 1,
+      "is_warmup": true,
+      "latency_ms": 94.8977999996714,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 2,
+      "is_warmup": false,
+      "latency_ms": 105.35609999988083,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 3,
+      "is_warmup": false,
+      "latency_ms": 93.40169999995851,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 4,
+      "is_warmup": false,
+      "latency_ms": 118.04120000033436,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 5,
+      "is_warmup": false,
+      "latency_ms": 100.01260000080947,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 6,
+      "is_warmup": false,
+      "latency_ms": 91.50699999918288,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 7,
+      "is_warmup": false,
+      "latency_ms": 87.76829999987967,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 8,
+      "is_warmup": false,
+      "latency_ms": 74.12190000013652,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 9,
+      "is_warmup": false,
+      "latency_ms": 99.86910000043281,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 10,
+      "is_warmup": false,
+      "latency_ms": 52.42100000032224,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    },
+    {
+      "experiment_id": "20261104T063422Z-4daf99",
+      "workload": "ts_daily_max_all_influx",
+      "database": "influxdb",
+      "scale": 1.0,
+      "trial_no": 11,
+      "is_warmup": false,
+      "latency_ms": 49.68339999959426,
+      "rows_returned": 2120,
+      "succeeded": true,
+      "error": null
+    }
+  ]
+}
